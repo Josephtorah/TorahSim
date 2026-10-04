@@ -1,0 +1,150 @@
+==== RUNNER cold_run_yovel.py — SPAN Lev 25:1-55, Lev 27:1-8, Lev 27:16-25 — 1330 lines, 107208 bytes
+---- DOCSTRING (head):
+cold_run_yovel.py — THE JUBILEE ENGINE (Leviticus 25, with the
+valuation table of Leviticus 27), the ninth span compiled under the
+Step-5 deliverable rule (2026-09-05, the Behar-Bechukotai sweep — the
+compile that closes Leviticus).
+
+The five motions, in order:
+ (1) code from the BARE INK of Lev 25 and 27 alone — the seven-year
+     cycle and its product (seven sabbaths of years = forty-nine, the
+     verse states the number; sanctify the fiftieth), the release day
+     (the tenth of the seventh month, the Day of Atonement), the land's
+     return (the RETURN verbs censused), the harvest-year pricing and
+     the surplus returned, the walled-city year and its perpetuity, the
+     village house reckoned as field, the Levites' perpetual redemption,
+     the unsellable pasture, the two interest nouns, the Hebrew slave's
+     hireling status and Jubilee exit with his children, the kin ladder,
+     the hireling-days reckoning, the valuation table by sex and age
+     bracket, the field's fifty per homer of seed and its deduction by
+     the remaining years, the sela of twenty gerah; anything the ink
+     does not state (the sixth, the pundion's size) is a PARAMETER;
+ (2) the Mishnah's rows collected as TEST DATA, read from the local
+     shelf with a token verified in each row's own ink;
+ (3) run;
+ (4) misses filled by NAMED recorded arguments, each labeled [MOVE]
+     with its source — this run's: the Jubilee outside the seven-year
+     cycle (Sifra Behar Section 1 6); the two-year floor from the plural
+     'years' (Section 3 10); the reckoning counterpart and the lesser
+     figure (Chapter 5 3-4; Chapter 8 5); the sanctuary's inversion
+     (Chapter 5 6); the ten-day window (Chapter 2 1) and the cessation
+     with the tribes' exile (Chapter 2 3); the pierced slave freed by
+     the Jubilee (Chapter 2 5); the six-year exit IMPORTED from Exodus
+     21:2 for the one sold to an Israelite (M-07) and denied to the one
+     sold to a gentile (Chapter 8 4); land outside overreaching from
+     'from the hand' (Section 3 1); the interest nouns defined by their
+     worked cases (Section 5 2); the boundary year counting below
+     (Bechukotai Section 3 9-11); the consecration floor (Chapter 10 7);
+ (5) the graded matrix with per-cell provenance, fractions, and EFFECTS
+     on every verdict — FOUR effects DISCOVERED in the span's own verbs
+     and registered before this run: returns_to_holding (a TRANSFER),
+     sold_in_perpetuity (a status), redemption_right (a status),
+     interest_barred (a block).
+Zero-report law: every claimed ink token is probed before anything
+runs; the answer sheet is verified in its own ink.
+
+---- CODED LINKS (import lines with THE EDGE comments):
+---- FUNCTIONS (def + first docstring line):
+  strip  
+  toks  
+  count  
+  cell  
+  cycle  A year's class inside one Jubilee period, from the ink's arithmetic.
+  jubilee  
+  field_sale  The harvest-year pricing of 25:15-16 and the surplus of 25:27.
+  house_sale  
+  overreaching  
+  interest  
+  hebrew_slave  
+  gentile_slave  
+  valuation  The fixed sums by sex and bracket; the boundary year counts BELOW.
+  field_valuation  
+  going_out  The consecrated field's route at the jubilee — the VALUE its entitlement carries (the timer to the fiftieth
+  arrival_unredeemed  Mishnah Arakhin 7:4 = Sifra Bechukotai Chapter 11 2: the jubilee arrived and it was not redeemed — three arms.
+  field_kind_by_father  Mishnah Arakhin 7:5 (Arakhin 26b:14-16; Sifra Bechukotai Chapter 11 4): the field bought from his father.
+  mishnah  
+  sabbatical  
+  tithe_naming  calls: {position: name} for the ninth, tenth, eleventh to pass under
+  owner_price  The owner adds a FIFTH (27:19) to his own valuation — a quarter of the
+  interest_scope  
+  support_duty  Lev 25:35 — 'when your brother becomes poor and his hand falters with
+  sale_manner  Lev 25:42 — 'they shall not be sold as a slave is sold' — the market form.
+  rigor_visibility  Lev 25:53 — 'he shall not rule over him with rigor IN YOUR SIGHT' —
+  law_yovel  Lev 25 + 27:2-8, 16-25 (cold_run_yovel.py — cycle, jubilee, field_sale, house_sale, overreaching, interest, hebrew_slave, valuation, field_valuation, 
+  scene  THE SCENE — Rosh Hashanah 1:1, Sheviit, Kiddushin 1:2, Arakhin 4, 7-9, Bava Metzia 4-5 and the Sifra's rows replayed on the world engine (THE COUNT EP
+  scene_counts_fork  THE FORK'S ROWS — per world: the jubilee_release values on the land (the arms named), the field's returns, the land's verdict
+  _sifra  
+  _bavli  
+---- DAEMONS (daemon_dispositions.yaml):
+  law_yovel: given_at Lev 25:1, installed_by entered_the_land, wraps yovel (Lev 25 + 27:2-8, 16-25 — the cycle, the jubilee, the field and the house, the poor brother, the slave, the valuat; watches {"entered_the_land": ["sabbath_of_the_land", "jubilee_year"], "land_sown": ["land_release", "labor_barred", "lashes", "jubilee_release", "goes_free", "returns_to_holding"], "jubilee_proclaimed": ["jubilee_holds", "jubilee_release", "returns_to_holding", "goes_free", "due_to_priest", "pays", "abandoned_field", "goes_out_in_the_jubilee"], "field_sold": ["restores", "redemption_right", "pays", "returns_to_holding", "goes_out_in_the_jubilee"], "house_sold": ["redemption_right", "sold_in_perpetuity", "goes_out_in_the_jubilee"], "brother_grew_poor": ["supports_kinsman"], "silver_lent": ["interest_ba
+---- FUNCTIONS BLOCK (registered cells, 17): cycle[WRAPPED], jubilee[WRAPPED], field_sale[WRAPPED], house_sale[WRAPPED], overreaching[WRAPPED], interest[WRAPPED], hebrew_slave[WRAPPED], valuation[WRAPPED], field_valuation[WRAPPED], sabbatical[WRAPPED], interest_scope[WRAPPED], support_duty[WRAPPED], sale_manner[WRAPPED], rigor_visibility[WRAPPED], going_out[WRAPPED], arrival_unredeemed[WRAPPED], field_kind_by_father[WRAPPED]
+---- EDGES OUT (5): what this runner calls or references
+  -> incense_shekel           REVERSE   reference  carries=value | Lev 27:3-7, 27:16 the valuations 'by the shekel of the sanctuary', 27:25 'twenty gerah shall be the shekel' — the definition of 30:13 restated at its second sea
+  -> calendar                 REVERSE   reference  carries=None | 25:4 and 25:20's seventh year is Exod 23:10-11's release; calendar calls yovel.sabbatical() — the fuller law is the home
+  -> pre_sinai                REVERSE   reference  carries=None | G1 (REVERSE — the pre-Sinai runner calls this engine live; a call back would cycle) | Lev 25:2-6 'the land shall keep a SABBATH to the LORD... a sabbath of sole
+  -> family                   REVERSE   hypothesis carries=None | G2 (REVERSE — the family runner calls the jubilee engine live; a call back would cycle) | Lev 25:46 'you may BEQUEATH them to your sons after you' (והתנחלתם) — 
+  -> tochacha                 CALL      transfer   carries=procedure | THE CLOCK SITTING (2026-09-07; CLOCK.md section 5) | the jubilee's third condition is a STATE: all the inhabitants upon the land (Lev 25:10) — the exile is Lev 
+---- EDGES IN (27): who calls this runner
+  <- calendar                 CALL      reference  carries=count
+  <- moadim                   False     none       carries=None
+  <- temurah                  CALL      reference  carries=value
+  <- vayikra5                 PARAMETER reference  carries=None
+  <- ordinances               CALL      reference  carries=verdict
+  <- family                   CALL      hypothesis carries=procedure
+  <- pre_sinai                CALL      hypothesis carries=status
+  <- negaim                   PARAMETER reference  carries=place
+  <- incense_shekel           CALL      reference  carries=value
+  <- holiness                 CALL      transfer   carries=verdict
+  <- sequence                 CALL      none       carries=procedure
+  <- exodus_story             False     none       carries=None
+  <- primeval                 VIA       reference  carries=None
+  <- mamre                    False     none       carries=None
+  <- joseph                   False     none       carries=None
+  <- zelophehad               VIA       reference  carries=None
+  <- korach                   CALL      reference  carries=verdict
+  <- refuge                   PARAMETER reference  carries=place
+  <- food_tithe               CALL      reference  carries=verdict
+  <- release_firstborn        CALL      reference  carries=verdict
+  <- persons_poor_court       CALL      reference  carries=verdict
+  <- firstfruits_ebal_curses  VIA       reference  carries=None
+  <- covenant_return_charge   CALL      reference  carries=verdict
+  <- song_charge_nebo         False     none       carries=None
+  <- place_name               False     none       carries=None
+  <- gad_reuben               PARAMETER reference  carries=place
+  <- chukat                   False     none       carries=None
+---- POINTERS (0): verses that cite elsewhere (as-when / as-written formulas)
+---- KINDS (event_vocabulary.yaml) witnessed in the span (15): the lines the tape carries here
+  slave_pierced                                        [case] the slave pierced — the case clause 'and if the slave says... his master shall pierce his ear': 'forever' voids the six-year exit, the jubilee still f
+  jubilee_proclaimed                                   [case] the jubilee proclaimed — 'you shall proclaim liberty in the land... it is a jubilee': the era-wide release of every Hebrew slave
+  silver_lent                                          [case] silver lent — the clause 'if silver you lend to My people, to the poor with you, you shall not be to him as a creditor; you shall not lay upon him int
+  land_sown                                            [case] the land sown — 'six years you shall sow your land and gather its produce, but the seventh you shall release it and let it lie, that the poor of your 
+  holy_convocation_proclaimed                          [case] a holy convocation proclaimed — 'the appointed times of the LORD, which you shall proclaim as holy convocations, these are My appointed times', 'these
+  consecrated_redeemed                                 [case] a consecrated thing redeemed — 'and if he redeems it, he shall add its fifth to the valuation', 'and if the sanctifier redeems his house, he shall add
+  field_sold                                           [case] a field of the holding sold — 'and when you sell a sale to your fellow or buy from your fellow's hand, do not wrong one another', 'by the number of ye
+  house_sold                                           [case] a house sold — 'and a man, when he sells a dwelling house in a walled city, its redemption shall be until the end of the year of its sale', 'and if it
+  brother_grew_poor                                    [case] a brother grown poor whose hand falters — 'and when your brother grows poor and his hand falters with you, you shall strengthen him': the support duty
+  brother_sold_as_slave                                [case] a brother sold as a slave — 'and when your brother grows poor with you and is sold to you, you shall not work him with a slave's work', 'as a hireling
+  person_valued                                        [case] a person's valuation vowed — the chapter's head 'a man, when he utters a vow of the valuation of souls to the LORD', 'and the valuation of the male fr
+  field_consecrated                                    [case] a field of the holding consecrated — 'and if a man sanctifies to the LORD of the field of his holding, the valuation shall be by its seed, a homer of 
+  release_law_declared                                 [statute] the release declared — 'AT THE END OF SEVEN YEARS YOU SHALL MAKE A RELEASE; and this is the manner of the release: every creditor shall release what h
+  hebrew_slave_law_declared                            [statute] the Hebrew slave's law declared — 'IF YOUR BROTHER, A HEBREW MAN OR A HEBREW WOMAN, BE SOLD TO YOU, he shall serve you six years and in the seventh ye
+  slave_hire_interest_declared                         [statute] the slave, the hire and the interest declared — 'YOU SHALL NOT DELIVER A SLAVE TO HIS MASTER who escapes to you from his master; he shall dwell with y
+---- EFFECTS (effect_vocabulary.yaml) inked in the span (16): what the laws write on ledgers
+  jubilee_release                                      [timer] the jubilee frees — a world-clock timer that overrides even the pierced slave's "forever"
+  returns_to_holding                                   [transfer] returns to his holding — the Jubilee's TRANSFER: the sold land reverts to its original holder, the sold man to his family; the ledger's seco
+  sold_in_perpetuity                                   [status] sold in perpetuity — the walled-city house's status after its unredeemed year: irrevocable, exempt from the Jubilee's return; the land itsel
+  redemption_right                                     [status] holds a redemption right — the standing option on a parcel or a person: the seller, his kin, or the sold man may buy back by the recorded re
+  interest_barred                                      [block] interest barred — the block on the lender toward his brother: no bite on money, no increase on food; the addressee list of the answer sheet 
+  supports_kinsman                                     [debit] supports the kinsman — the obligation entry on the neighbor: the faltering brother is held up before he falls, again and again; a debit the 
+  half_shekel_owed                                     [debit] the half shekel owed — the flat DEBIT the census writes on every counted man: 'this they shall give, everyone passing over to the counted: h
+  field_acquired                                       [transfer] the field acquired — the TRANSFER the purchase's record writes from the seller to the buyer: 'and the field of Ephron... was established to 
+  grave_holding                                        [status] a holding of a grave — the STATUS the purchase writes on the field: 'give me a holding of a grave among you' — the tenure word of the jubile
+  scattered_in_israel                                  [status] scattered in Israel — the STATUS the testament writes on two tribes' holdings: 'I will divide them in Jacob and scatter them in Israel' — Le
+  sabbath_of_the_land                                  [status] the sabbath of the land — the STATUS the count's timer writes on the LAND at the seventh count-year's first day (THE CLOCK SITTING: set at e
+  jubilee_year                                         [status] the year of the jubilee — the STATUS the count's timer writes on the LAND at the fiftieth count-year's first day: the year sanctified from t
+  goes_out_in_the_jubilee                              [status] goes out in the jubilee — the ENTITLEMENT the sale's timer writes on the sold field or the sold man at the fiftieth year's arrival: the retu
+  jubilee_holds                                        [status] the jubilee holds — the VERDICT the proclamation's daemon writes on the LAND after reading the three recorded conditions: the horn sounded a
+  abandoned_field                                      [status] an abandoned field — the STATUS Rabbi Eliezer's arm writes on the consecrated holding the jubilee reached UNREDEEMED: the priests neither en
+  vow_bound                                            [debit] the vow bound — the DEBIT the vow writes on the vower toward HEAVEN, its value the vow's kind and content: 'a man, when he vows a vow to the
+---- CHECKPOINTS in the sequence file naming the span chapters (0):
+---- SHELF NAMES in the runner (the test data and the teachers): Arakhin, Bava Metzia, Bekhorot, Kiddushin, Megillah, Moed Katan, Onkelos, Rosh Hashanah, Sanhedrin, Sheviit, Sifra

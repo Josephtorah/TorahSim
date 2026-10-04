@@ -1,0 +1,116 @@
+==== RUNNER cold_run_moadim.py — SPAN Lev 23:1-44 — 613 lines, 45088 bytes
+---- DOCSTRING (head):
+cold_run_moadim.py — THE APPOINTED TIMES ENGINE (Leviticus 23),
+the eighth span compiled under the Step-5 deliverable rule (2026-09-05,
+the Emor sweep — the first compile under Claude Fable 5.1).
+
+The five motions, in order:
+ (1) code from the BARE INK of Lev 23 alone — every appointed time's
+     DATE, LENGTH, and WORK-BAN CLASS read off the verse's own tokens
+     (כל מלאכה 'all work' vs מלאכת עבדה 'servile work' — two classes,
+     two token forms, counted per verse), the omer's arithmetic (seven
+     whole weeks + fifty days), the new-grain gate ('until you bring'),
+     the affliction with its two sanctions (karet at 23:29, destruction
+     at 23:30), the dwelling ('dwell seven days'), the four species'
+     grammatical numbers (singular/plural tokens at 23:40), the lulav's
+     'before the LORD seven days' vs 'on the first day';
+ (2) the Mishnah's rows collected as TEST DATA, read from the local
+     shelf with a token verified in each row's own ink;
+ (3) run;
+ (4) misses filled by NAMED recorded arguments, each labeled [MOVE]
+     with its source — this run's: the morrow-of-the-Sabbath = the
+     festival (Sifra Emor Chapter 12 1-5, four routes; Onkelos Lev
+     23:11/15 'after the festival day'); the five afflictions from
+     shabbaton = shevut (Sifra Chapter 14 4); the first day overriding
+     the Sabbath (Sifra Chapter 16 3); 'the native' excluding women
+     (Chapter 17 9); the myrtle count dispute (Chapter 16 7); the shofar
+     imported from the Jubilee (Section 11 6); the loaves' equality and
+     mutual indispensability (Chapter 13 2); the whole-day ban without
+     the Temple (R. Yehuda, Section 10 10);
+ (5) the graded matrix with per-cell provenance, fractions, and
+     EFFECTS on every verdict — three effects DISCOVERED in the span's
+     own verbs and registered before this run: counts_omer (a TIMER),
+     dwells_in_booths (a TIMER), takes_four_species (a status).
+Zero-report law: every claimed ink token is probed before anything
+runs; the answer sheet is verified in its own ink.
+
+---- CODED LINKS (import lines with THE EDGE comments):
+---- FUNCTIONS (def + first docstring line):
+  strip  
+  toks  
+  count  
+  cell  
+  work_class  Which ban a day carries, read from the verse that names it.
+  yom_kippur  
+  omer  
+  shavuot_animals  Lev 23:18-19 — the animals brought ON the bread, compiled from the two
+  two_loaves  
+  rosh_hashanah  
+  sukkot  
+  sabbath_vs_festival  
+  passover  
+  law_moadim  Lev 23 (cold_run_moadim.py — work_class, passover, yom_kippur, omer, shavuot_animals, two_loaves, rosh_hashanah, sukkot).
+  scene  THE SCENE — the appointed times replayed on the world engine on the EXODUS EPOCH (O5, 2026-09-07): the year from 1 Nisan, every
+  mishnah  
+---- DAEMONS (daemon_dispositions.yaml):
+  law_moadim: given_at Lev 23:1, installed_by called_from_the_tent, wraps moadim; watches {"holy_convocation_proclaimed": ["labor_barred", "sanctify_day", "rest_required"], "paschal_offered": ["accepted", "disqualified"], "yom_kippur_kept": ["labor_barred", "rest_required", "karet_cut_off", "destroyed"], "harvest_reaped": ["barred_from_it"], "omer_brought": ["counts_omer", "accepted"], "two_loaves_brought": ["accepted", "appearance_owed", "smoked_to_the_lord", "most_holy", "due_to_priest", "waved"], "booths_dwelt": ["dwells_in_booths", "exempt"], "four_species_taken": ["takes_four_species"]}
+---- FUNCTIONS BLOCK (registered cells, 8): work_class[WRAPPED], yom_kippur[WRAPPED], omer[WRAPPED], shavuot_animals[WRAPPED], two_loaves[WRAPPED], rosh_hashanah[WRAPPED], sukkot[WRAPPED], passover[WRAPPED]
+---- EDGES OUT (7): what this runner calls or references
+  -> calendar                 CALL      transfer   carries=verdict | the two loaves' first fruits and the harvest feast's appearing — CAL.first_fruits, CAL.pilgrimage; the 23:16 token itself is 'the seventh SABBATH' of the omer c
+  -> chatat                   VIA       reference  carries=None | 23:19's goat sin offering — its place through dispatch(outer_chatat); the tier logic of Lev 4 is not this span's question
+  -> minchah                  CALL      reference  carries=value | the omer's grain source — MIN.omer(source)
+  -> offerings                CALL      reference  carries=procedure | 23:12's lamb, 23:18's burnt offerings, 23:19's goat and the two lambs — dispatch(olah:flock / outer_chatat / communal_shelamim_and_asham)
+  -> pesach                   CALL      reference  carries=window | 23:5's Passover and 23:6's unleavened bread — PS.paschal_procedure(eating_time), PS.leaven_machine(window_bounds)
+  -> yovel                    False     none       carries=None | 23:16 'the seventh SABBATH' of the omer count, not the seventh year
+  -> pre_sinai                REVERSE   transfer   carries=None | G1 (REVERSE — the pre-Sinai runner calls this engine live; a call back would cycle) | Lev 23:3 'the seventh day a sabbath of solemn rest'; 23:32 'from evening t
+---- EDGES IN (23): who calls this runner
+  <- erection                 CALL      transfer   carries=procedure
+  <- calendar                 REVERSE   transfer   carries=None
+  <- minchah                  REVERSE   transfer   carries=None
+  <- pre_sinai                CALL      transfer   carries=procedure
+  <- pesach                   REVERSE   reference  carries=None
+  <- family                   False     none       carries=None
+  <- incense_shekel           CALL      reference  carries=verdict
+  <- yoma                     CALL      reference  carries=verdict
+  <- sequence                 CALL      none       carries=procedure
+  <- exodus_story             False     none       carries=None
+  <- mamre                    False     none       carries=None
+  <- pesach_sheni             PARAMETER reference  carries=window
+  <- beha                     CALL      reference  carries=verdict
+  <- korach                   CALL      reference  carries=verdict
+  <- second_census            False     none       carries=None
+  <- musafim                  CALL      reference  carries=window
+  <- vows                     CALL      reference  carries=value
+  <- food_tithe               CALL      reference  carries=verdict
+  <- festivals_judges         CALL      reference  carries=verdict
+  <- covenant_return_charge   CALL      reference  carries=verdict
+  <- song_charge_nebo         CALL      reference  carries=verdict
+  <- blessing_of_moses        CALL      reference  carries=verdict
+  <- shelach                  False     none       carries=None
+---- POINTERS (0): verses that cite elsewhere (as-when / as-written formulas)
+---- KINDS (event_vocabulary.yaml) witnessed in the span (15): the lines the tape carries here
+  first_fruits_brought                                 [case] the first fruits brought — 'the first of the first fruits of your land you shall bring to the house of the LORD your God' (token for token at the seco
+  holy_convocation_proclaimed                          [case] a holy convocation proclaimed — 'the appointed times of the LORD, which you shall proclaim as holy convocations, these are My appointed times', 'these
+  paschal_offered                                      [case] the Passover offered between the evenings — 'in the first month, on the fourteenth of the month, between the evenings, is the LORD's Passover': 'betwe
+  yom_kippur_kept                                      [case] the Day of Atonement kept — 'you shall afflict your souls', 'for any soul that is not afflicted on this very day shall be cut off from its people', 'a
+  harvest_reaped                                       [case] the harvest reaped in the land — the case clause 'when you come into the land which I give you and reap its harvest' with its gate 'and bread and parc
+  omer_brought                                         [case] the omer brought and the count begun — 'and you shall bring the sheaf, the first of your harvest, to the priest; and he shall wave the sheaf before th
+  two_loaves_brought                                   [case] the two loaves brought with their animals — 'from your dwellings you shall bring two loaves of waving', 'and you shall offer with the bread seven unbl
+  booths_dwelt                                         [case] dwelling in booths — 'on the fifteenth day of this seventh month is the feast of booths, seven days to the LORD' and 'in booths you shall dwell seven 
+  four_species_taken                                   [case] the four species taken — 'and you shall take for yourselves on the first day the fruit of a beautiful tree, branches of palm trees, boughs of leafy tr
+  offerings_calendar_commanded                         [speech] the offerings calendar commanded — ONE speech, 28:1 to 29:39 (the register's one verb; 30:1 the closer): 'command the children of Israel... My offerin
+  pesach_shavuot_case                                  [case] the exam's rows on Pesach's seven days and the day of firstfruits (Num 28:16-31 — Menachot 44b-45b, 84b, 65b-66a, 68b; Pesachim 77a; Chagigah 17a-17b;
+  tishri_case                                          [case] the exam's rows on the day of blowing and the tenth (Num 29:1-11 — Rosh Hashanah 16a, 32a-34a; Yoma 3a, 70a-70b, 76a; Shevuot 2a-2b, 9a-10b; Arakhin 1
+  sukkot_case                                          [case] the exam's rows on Sukkot and the eighth day (Num 29:12-38 — Sukkah 47a-51a, 55b; Taanit 2b-3a; Shabbat 103b; Menachot 87b; Zevachim 110b; Meilah 13b;
+  passover_at_the_place_declared                       [statute] the Passover at the place declared — 'OBSERVE THE MONTH OF AVIV AND KEEP THE PASSOVER to the LORD your God, for in the month of Aviv the LORD your God
+  weeks_and_booths_declared                            [statute] the feasts of weeks and of booths declared — 'SEVEN WEEKS YOU SHALL COUNT FOR YOURSELF: from the time the sickle is first put to the standing grain yo
+---- EFFECTS (effect_vocabulary.yaml) inked in the span (7): what the laws write on ledgers
+  counts_omer                                          [timer] counts the omer — the forty-nine-day count from the sheaf's morrow, each person's own timer, the fiftieth day the festival
+  dwells_in_booths                                     [timer] dwells in booths — the seven-day dwelling obligation on every native, nights as days by the installation analogy
+  takes_four_species                                   [status] takes the four species — the first day's taking, whole or nothing, of one's own
+  waved                                                [status] waved before the LORD — the offering lifted forward and back, up and down: the status written on the leper's guilt offering with its log, on
+  kindling_barred                                      [block] kindling barred — the one labor the Sabbath's law layer NAMES: 'you shall not kindle fire in all your dwellings on the Sabbath day' — read b
+  libation_owed                                        [debit] a libation owed — the DEBIT an offering that takes libations writes on its bringer: 'and he who brings his offering to the LORD shall bring 
+  musaf_owed                                           [debit] the additional offering owed — the PERIOD TIMER of the altar for each appointed day: 'the burnt offering of the Sabbath on its Sabbath, besi
+---- CHECKPOINTS in the sequence file naming the span chapters (0):
+---- SHELF NAMES in the runner (the test data and the teachers): Bikkurim, Chagigah, Keritot, Makkot, Megillah, Menachot, Onkelos, Pesachim, Rosh Hashanah, Sifra, Sukkah, Yoma, Zevachim

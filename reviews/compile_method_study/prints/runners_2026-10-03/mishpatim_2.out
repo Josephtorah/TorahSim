@@ -1,0 +1,62 @@
+guard: 13 expectations checked, every one a literal from the answer sheet [honest-pairing guard satisfied]
+probes: all 6 fired  [zero-report law satisfied]
+
+FUNCTION: the seducer's fine  (answer sheet: Mishnah Ketubot 3:4)
+  a fine exists, paid to the father    FINE      [ok]  <- INK Exod 22:15-16: "he shall surely pay a dowry... weigh money"
+  the AMOUNT: a pointer, not a number  FETCH-50  [ok]  <- INK holds only the pointer "like the dowry [4119] of the virgins"; the constant — fifty [2572] silver — lives in Deut 22:29; the link is recorded [Ketubot 29b:3 parsing the triple mention]
+  the payments table: seducer 3, rapist 4 TABLE     [ok]  <- ANSWER-KEY [Mishnah Ketubot 3:4]: humiliation, degradation, fine; the rapist adds pain
+  -> 3/3
+
+FUNCTION: the freed slave's limbs  (answer sheet: Kiddushin 24a + Mishnah Negaim 6:7)
+  EYE destroyed -> freedom             FREE      [ok]  <- INK Exod 21:26: eye [5869] + free [2670]
+  TOOTH knocked out -> freedom         FREE      [ok]  <- INK Exod 21:27: tooth [8127] + free
+  the CLASS: all limb-tips that do not regenerate CLASS-24  [ok]  <- RECORDED [Kiddushin 24a:6: "granted, a tooth and an eye are WRITTEN..." — the exemplars generalized]; the 24-member list enumerated at Mishnah Negaim 6:7
+  -> 3/3
+
+FUNCTION: the father's refusal (X5, O7 2026-09-07)  (answer sheet: Mekhilta Nezikin continuation 16; Mishnah Ketubot 3:4-5)
+  the fine stands though the father refuses FINE-STANDS [ok]  <- INK Exod 22:16: "if her father utterly refuses to give her to him, he shall weigh silver like the dowry of the virgins" — the fine is not the marriage's
+  the fatherless girl refuses for herself HERSELF-TOO [ok]  <- RECORDED [Mekhilta d'Rabbi Yishmael Nezikin continuation 16 1, Rabbi Yose HaGelili: "I have only where she has a father; where she has none? — if he UTTERLY refuses: in any case"]
+  no refusal: to him as a wife — the rapist bound, the seducer free to send her away WIFE-UNLESS-REFUSED [ok]  <- INK Exod 22:15 "to be his wife" + ANSWER-KEY [Mishnah Ketubot 3:4-5: the rapist drinks from his vessel; the seducer, if he wishes to send her away, sends]
+  -> 3/3
+
+FUNCTION: the miscarriage valuation  (answer sheet: Mishnah Bava Kamma 5:4)
+  assessment goes THROUGH THE COURT    JUDGES    [ok]  <- INK Exod 21:22: "he shall give by the judges [6414]"
+  the valuation ALGORITHM: before/after DIFF-VALUE [ok]  <- ANSWER-KEY [Mishnah Bava Kamma 5:4]: appraise her worth before the birth and after, pay the difference — with Rabban Shimon ben Gamliel's objection recorded
+  the actor class: a PERSON pays, an ox is exempt PERSON-ONLY [ok]  <- INK-PATTERN Exod 21:22 opens "when MEN strive" + ANSWER-KEY [same mishnah: the ox that struck her — exempt]
+  -> 3/3
+
+FUNCTION: THE WRAP — the daemon on the recorded cases  (answer sheet: Ketubot 3:4 + Kiddushin 24a + Bava Kamma 5:4)
+  THE SCENE on the world engine (the wrap) (1, 2, 1, 3, 1, 1, 1, 1, 0, 1, 50, 1, 0, 4, 1, 0, 1, 0, 1, 1) [ok]  <- RECORDED — the answer sheet's rows as the tape: Ketubot 3:4 (the seducer three, the rapist four), Kiddushin 24a (eye, tooth; the regenerating limb no exemplar), Bava Kamma 5:4 (the difference; the ox exempt); X5 the refusal (the fine stands, no wife; the wife where no one refuses)
+  -> 1/1
+
+WATCH COVERAGE (the wrap):
+  WATCH law_mishpatim_2        seen   9  fired   8  on: pregnant_woman_struck, slave_maimed, virgin_seduced
+
+============================================================
+PASS 2: 13/13 cells (X5 the father's refusal added at O7, 2026-09-07)
+PASS-2 FRACTIONS: INK 7 | RECORDED 3 | ROUTED/IMPORT 3
+
+EFFECTS — the state changes each cell writes:
+  seducer: FINE to the father              ->  gives_fixed_sum    [debit]  gives a fixed sum — the ink states the number (thirty shekels; the lost-time payment)
+  seducer: FETCH-50 (the pointer)          ->  — (no state change: classification, pending, or routed outside the span)
+  seducer: payments TABLE                  ->  pays               [debit]  pays — a money debt opens against the liable party
+  freed limbs: EYE -> freedom              ->  released           [status]  released by the master's hand — the sending itself
+  freed limbs: EYE -> freedom              ->  goes_free          [status]  goes free — the slave's status ends; a person-status flip
+  freed limbs: TOOTH -> freedom            ->  released           [status]  released by the master's hand — the sending itself
+  freed limbs: TOOTH -> freedom            ->  goes_free          [status]  goes free — the slave's status ends; a person-status flip
+  freed limbs: CLASS-24                    ->  — (no state change: classification, pending, or routed outside the span)
+  miscarriage: JUDGES assess               ->  fined_by_assessment [debit]  fined as the court assesses — the amount is a computed parameter
+  miscarriage: DIFF-VALUE algorithm        ->  — (no state change: classification, pending, or routed outside the span)
+  miscarriage: PERSON-ONLY (ox actor exempt) ->  exempt             [status]  exempt — no entry opens; the ledger stays clean
+  refusal: FINE-STANDS                     ->  gives_fixed_sum    [debit]  gives a fixed sum — the ink states the number (thirty shekels; the lost-time payment)
+  refusal: HERSELF-TOO                     ->  gives_fixed_sum    [debit]  gives a fixed sum — the ink states the number (thirty shekels; the lost-time payment)
+  refusal: WIFE-UNLESS-REFUSED             ->  wife_taken         [status]  the wife taken — the STATUS the marriage formula writes on the pair: 'and he took Rebekah and she became his wife, and he loved her' — 'as a wife' (le-ishah) the formula's closing token at thirty Torah seats, Gen 24:67 and 38:14 in this span (the second negated: 'she was not given to him as a wife'), Exod 22:15 the seduced virgin's Sinai seat (the Mishpatim engines by call); the four verbs of 24:67 the formula's whole (brought, took, became, loved)
+  THE SCENE (the wrap)                     ->  gives_fixed_sum    [debit]  gives a fixed sum — the ink states the number (thirty shekels; the lost-time payment)
+  THE SCENE (the wrap)                     ->  pays               [debit]  pays — a money debt opens against the liable party
+  THE SCENE (the wrap)                     ->  released           [status]  released by the master's hand — the sending itself
+  THE SCENE (the wrap)                     ->  goes_free          [status]  goes free — the slave's status ends; a person-status flip
+  THE SCENE (the wrap)                     ->  fined_by_assessment [debit]  fined as the court assesses — the amount is a computed parameter
+  THE SCENE (the wrap)                     ->  exempt             [status]  exempt — no entry opens; the ledger stays clean
+  THE SCENE (the wrap)                     ->  wife_taken         [status]  the wife taken — the STATUS the marriage formula writes on the pair: 'and he took Rebekah and she became his wife, and he loved her' — 'as a wife' (le-ishah) the formula's closing token at thirty Torah seats, Gen 24:67 and 38:14 in this span (the second negated: 'she was not given to him as a wife'), Exod 22:15 the seduced virgin's Sinai seat (the Mishpatim engines by call); the four verbs of 24:67 the formula's whole (brought, took, became, loved)
+LEDGER OPS this pass writes: debit x8, status x10
+effects: all 13 cells carry a REGISTERED effect or an honest no-change [effects law satisfied]

@@ -1,0 +1,46 @@
+guard: 23 expectations checked, every one a literal from the answer sheet [honest-pairing guard satisfied]
+[PROBES] 14/14 fired (each pattern verified against its own verse)
+[INK] linen-token census at 16:4: 4 (the four-token garment exclusion — Sifra AM Ch1 5-9)
+[INK] Azazel seats: ['16:8', '16:10', '16:26']
+[INK] lot tokens in the chapter: 5
+[INK] seven-times seats: ['16:14', '16:19']
+[INK] explicit confession verbs: ['16:21'] (one written; the bull's two derived — Sifra AM Section 2 2-3)
+
+== THE INK CELLS ==
+  [OK ] four-linen census: 4 (want 4) — four tokens = four gold garments barred [INK]
+  [OK ] azazel seats: ['16:8', '16:10', '16:26'] (want ['16:8', '16:10', '16:26']) — the three Azazel verses [INK]
+  [OK ] lot tokens: 5 (want 5) — three at 16:8, one at 16:9, one at 16:10 [INK]
+  [OK ] seven-strokes seats: ['16:14', '16:19'] (want ['16:14', '16:19']) — innermost and altar sevens [INK]
+  [OK ] explicit confessions: ['16:21'] (want ['16:21']) — one written confession; three in law [INK]
+  [OK ] dispatch effect: 'dispatched_to_wilderness' (want 'dispatched_to_wilderness') — the goat bears all iniquities away [INK]
+
+== THE ROUTING TABLE (vs the answer sheet) ==
+  [OK ] start+end knowledge: 'sliding_scale_offering' (want 'sliding_scale_offering') — Sifra AM Chapter 5 1 [RECORDED]
+  [OK ] start only: 'inner_goat_suspends' (want 'inner_goat_suspends') — the day SUSPENDS until he knows [RECORDED]
+  [OK ] end only: 'outer_goat_and_day' (want 'outer_goat_and_day') — Mishnah Shevuot 1:3 — the answer sheet row [ANSWER SHEET]
+  [OK ] neither end: 'festival_and_new_moon_goats' (want 'festival_and_new_moon_goats') — the recorded three-way dispute carried [RECORDED-DISPUTE]
+  [OK ] deliberate sanctuary: 'inner_goat_and_day' (want 'inner_goat_and_day') — Mishnah Shevuot 1:6 first half [ANSWER SHEET]
+  [OK ] all other sins: 'dispatched_goat' (want 'dispatched_goat') — Mishnah Shevuot 1:6 closing row [ANSWER SHEET]
+
+== THE FELLOW GATE (vs Mishnah Yoma 8:9) ==
+  [OK ] between man and God: 'the day atones' (want 'the day atones') — ki vayom hazeh — the day itself [INK+RECORDED]
+  [OK ] fellow unappeased: 'NONE' (want 'NONE') — no atonement entry writes [ANSWER SHEET]
+  [OK ] fellow appeased: 'atoned_forgiven' (want 'atoned_forgiven') — the precondition met [RECORDED]
+
+== THE SERVICE ORDER ==
+  [OK ] order length: 18 (want 18) — the compiled steps [INK]
+  [OK ] the one exception: '16:23' (want '16:23') — relocated late — the Sifra's order meta-rule [RECORDED]
+  [OK ] incense precedes bull blood: True (want True) — the cloud before the strokes — verse order kept [INK]
+
+== THE CALLS (the pointers into other engines, live) ==
+  [OK ] the bull and goat: inner sin offerings (CALLED offerings): 'poles+curtain+golden_altar' (want 'poles+curtain+golden_altar') — 16:14-18 — between the poles, the curtain, the golden altar: the offerings dispatcher's own Lev 16:14 import, closed as a call from this side [IMPORT]
+  [OK ] the two rams: burnt offerings (CALLED offerings): 'wholly_to_fires' (want 'wholly_to_fires') — 16:3, 16:5, 16:24 — the rams of Lev 1:10 [IMPORT]
+  [OK ] the burnt pair outside the camp (CALLED chatat): 'ash_house_defiles_garments' (want 'ash_house_defiles_garments') — 16:27-28 — as Lev 4:12 and 4:21; the burner's garments at 16:28 are the sin-offering engine's own import [IMPORT]
+  [OK ] the fast: one function at two seats (CALLED moadim): 'required/karet' (want 'required/karet') — 16:29-31 = Lev 23:27-32: afflict yourselves, the karet [IMPORT]
+
+== THE SCENE (Shevuot 1:3, 1:6; Yoma 8:9; the service in order; the calendar's daemon beside) ==
+  [OK ] the scene tuple (the Day as the TIMER): (1, 1, [10], [10], [10], [10], 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 4, 4, 11) (want (1, 1, [10], [10], [10], [10], 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 4, 4, 11)) — the routing table's six persons (two suspended, four atoned ON the Day), the fellow gate's three (the unappeased silent; the calendar's daemon writing the affliction beside), the service in verse order writing the spec's effects by call, the goat dispatched [RECORDED]
+  WATCH law_yoma               seen  28  fired  16  on: goat_dispatched, inner_service_performed, sanctuary_defiled, yom_kippur_kept
+  WATCH law_moadim             seen  28  fired   3  on: yom_kippur_kept
+
+YOM KIPPUR MACHINE: 23/23 cells (9 INK / 6 RECORDED / 3 ANSWER-SHEET / 4 IMPORT — the fractions honest)

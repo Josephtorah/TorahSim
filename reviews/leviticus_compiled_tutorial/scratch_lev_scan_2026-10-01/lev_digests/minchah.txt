@@ -1,0 +1,125 @@
+==== RUNNER cold_run_minchah.py — SPAN Lev 1:14-17, Lev 2:1-16 — 838 lines, 66397 bytes
+---- DOCSTRING (head):
+cold_run_minchah.py — THE MEAL OFFERING AND THE BIRD BURNT OFFERING
+(2026-09-05, sitting B of the audit — REVIEW_LEV1-8 item B: the two
+pieces of Leviticus 1-2 that had NO compiled function anywhere).
+
+Spans: Lev 2:1-16 (the offerer's meal offering — five kinds, the
+adjuncts, the fistful and its memorial, the remainder, the leaven and
+honey bans, the salt, the first-fruits offering) and Lev 1:14-17 (the
+bird burnt offering — the species, the pinching, the blood pressed on
+the wall, the crop to the ash place, the rending without dividing).
+Mishnah Zevachim 5's grid has no row for either (the consolidation's
+honest gap): the meal offering's answer sheet is MISHNAH MENACHOT,
+routed BY TOPIC under the union rule and read whole (93 rows, the
+ledger logic/oral_triage/menachot_topic_docket_2026-09-05.md); the
+bird's is Zevachim 6-7 (13 rows, the same ledger).
+
+The five motions, in order:
+ (1) code from the BARE INK — the five kinds counted by their own
+     tokens, the adjunct verbs censused per kind, the three oil
+     forms, the fistful's subject and measure, the memorial token
+     three times, 'most holy' twice, the salt token three times in
+     one verse, the doubled 'you shall offer' at 2:14, and the bird's
+     four verbs; every quantity a PARAMETER (the tenth, the log, the
+     sixty are the data channel — and Mishnah Menachot 12:4 labels it
+     itself: 'all the measures of the sages are so');
+ (2) the Mishnah's rows as TEST DATA, each expected value a literal
+     typed from the row (the honest-pairing guard runs first);
+ (3) run;
+ (4) misses filled by NAMED recorded arguments — the Sifra's rows
+     (this chapter's spine, verdicted 2026-09-03 and re-addressed in
+     sitting A) and the Talmud where opened, each labeled [MOVE];
+ (5) the graded matrix with per-cell provenance, fractions, and
+     EFFECTS on every verdict (eight effects discovered in this
+     sitting's verbs: azkarah_to_fire, most_holy, salted, presented,
+     pinched, crop_cast_to_ash_place — and two for the sister
+     compiles).
+
+Cross-span receipts, labeled [IMPORT] and, where a compiled callee
+exists, CALLED: Lev 5:11 (the sinner's meal offering — no oil, no
+frankincense, 'it is a sin offering') through cold_run_vayikra5's
+graded_offering(); Lev 6:16 (the priest's meal offering wholly
+burned); Lev 7:13 and 23:17 (the two leavened exceptions); Lev 23:10-11
+(the omer's land and waving); Lev 24:7 (the showbread's frankincense);
+Num 15:4 (the libation meal offering's oil); Num 5:25 (the jealousy
+offering's waving); Exod 27:20 (pure beaten oil FOR THE LIGHT);
+Lev 14:21 (the log); Lev 5:8 (the bird sin offering's 'not divide').
+
+---- CODED LINKS (import lines with THE EDGE comments):
+  import cold_run_vayikra5 as V5
+---- FUNCTIONS (def + first docstring line):
+  strip  
+  toks  
+  count  
+  pleasing  
+  cell  
+  vow  The vow parser — what a spoken vow of a meal offering obligates.
+  who_brings  
+  adjuncts  Which meal offering carries oil, frankincense, both, or neither.
+  oil_ops  
+  oil_grade  
+  oil_scaling  
+  frankincense_quantity  
+  fistful  Lev 2:2 — the priests scoop a full fist of the flour and oil, with all the frankincense.
+  remainder  
+  breaking  
+  leaven  
+  salt  
+  presentation  
+  where  
+  omer  Lev 2:14-16 — the first-fruits meal offering (the omer, by the Sifra's reading).
+  odor_classes  
+  bird  
+  law_minchah  Lev 2 + 1:14-17 (cold_run_minchah.py — the vow, the fistful, the leaven, the salt, the presentation, the omer, the bird).
+  scene  THE SCENE — the meal offering's and the bird's rows replayed on the world engine (clock unit: days).
+  load  
+  mrow  
+---- DAEMONS (daemon_dispositions.yaml):
+  law_minchah: given_at Lev 1:14, installed_by called_from_the_tent, wraps minchah (Lev 2 and the bird of 1:14-17; oil_ops writes nothing — NONE below); watches {"meal_offering_brought": ["consecrated", "not_accepted", "disqualified", "salted", "presented", "azkarah_to_fire", "due_to_priest", "most_holy"], "fistful_scooped": ["disqualified", "accepted", "not_accepted", "azkarah_to_fire"], "meal_offering_leavened": ["accepted", "barred_from_it", "lashes"], "omer_brought": ["accepted", "azkarah_to_fire", "presented", "due_to_priest"], "bird_offering_brought": ["disqualified", "pinched", "crop_cast_to_ash_place", "salted", "not_accepted", "accepted"]}
+---- FUNCTIONS BLOCK (registered cells, 9): vow[WRAPPED], who_brings[WRAPPED], fistful[WRAPPED], remainder[WRAPPED], leaven[WRAPPED], salt[WRAPPED], presentation[WRAPPED], omer[WRAPPED], bird[WRAPPED]
+---- EDGES OUT (3): what this runner calls or references
+  -> offerings                CALL      reference  carries=procedure | 1:14 and 1:17's burnt offering — the bird under Lev 1's frame: dispatch(olah:flock) disposition
+  -> moadim                   REVERSE   transfer   carries=None | 2:14's first-fruits meal offering IS the omer of Lev 23:9-14 (Sifra Emor Chapter 13 3); moadim calls minchah.omer — a call back would cycle
+  -> vayikra5                 CALL      reference  carries=verdict | O4 (the live edges filed, 2026-09-07) | Lev 5:11-13 names the sinner's MEAL OFFERING (מנחה) in Lev 2:1's nouns — the tenth of an ephah of fine flour, 'he shall 
+---- EDGES IN (20): who calls this runner
+  <- incense_shekel           CALL      reference  carries=procedure
+  <- erection                 VIA       reference  carries=None
+  <- chatat                   CALL      reference  carries=verdict
+  <- clocks                   CALL      reference  carries=place
+  <- priesthood               CALL      transfer   carries=verdict
+  <- metzora                  CALL      reference  carries=place
+  <- moadim                   CALL      reference  carries=value
+  <- tzav                     CALL      reference  carries=verdict
+  <- vayikra5                 CALL      reference  carries=place
+  <- shemini_day              CALL      reference  carries=procedure
+  <- family                   False     none       carries=None
+  <- sequence                 CALL      none       carries=procedure
+  <- primeval                 CALL      reference  carries=verdict
+  <- joseph                   False     none       carries=None
+  <- bamidbar                 OWED      reference  carries=None
+  <- naso                     CALL      reference  carries=verdict
+  <- shelach                  CALL      reference  carries=verdict
+  <- korach                   CALL      reference  carries=verdict
+  <- musafim                  CALL      reference  carries=value
+  <- beha                     OWED      reference  carries=None
+---- POINTERS (0): verses that cite elsewhere (as-when / as-written formulas)
+---- KINDS (event_vocabulary.yaml) witnessed in the span (8): the lines the tape carries here
+  omer_brought                                         [case] the omer brought and the count begun — 'and you shall bring the sheaf, the first of your harvest, to the priest; and he shall wave the sheaf before th
+  meal_offering_brought                                [case] a meal offering brought — 'and when a soul brings a meal offering to the LORD', 'and when you bring a meal offering baked in the oven', 'and you shall
+  fistful_scooped                                      [case] the fistful scooped — 'and he shall scoop from there his full fist of its flour and of its oil with all its frankincense' and at the priests' law 'and
+  meal_offering_leavened                               [case] a meal offering leavened — 'any meal offering that you bring to the LORD shall not be made leavened' and the priests' law 'it shall not be baked leave
+  bird_offering_brought                                [case] a bird burnt offering brought — 'and if his offering to the LORD is a burnt offering of birds', 'and pinch off its head and burn it on the altar, and 
+  bird_pair_brought                                    [case] a bird pair brought — 'and on the eighth day he shall take for himself two turtledoves or two young pigeons', 'and the priest shall make them, one a s
+  incense_compounded                                   [case] the incense compounded — 'and the incense which you shall make, in its formula you shall not make for yourselves, holy it shall be to you for the LORD
+  gifts_granted                                        [speech] the gifts granted — 'and the LORD spoke to Aaron: and I, behold, I have given you the watch of My terumot, of all the hallowed things of the children 
+---- EFFECTS (effect_vocabulary.yaml) inked in the span (7): what the laws write on ledgers
+  azkarah_to_fire                                      [heaven] the memorial goes to the fire — the fistful (and all the frankincense) burned on the altar as the offering's memorial portion; the heaven-si
+  most_holy                                            [status] most holy — the status flag on the remainder: eaten by Aaron and his sons only, in the holy place; the tradition's own kodesh kodashim class
+  salted                                               [body] salted — the offering's body carries the covenant salt before it goes to the fire; a body operation written on every offering
+  presented                                            [body] presented — the offering brought to the altar and touched to it before the fistful is taken; the hagashah op
+  pinched                                              [body] pinched — the bird's slaughter form: the head nipped at the nape by the priest's own hand, not a knife; the body operation that opens the bi
+  crop_cast_to_ash_place                               [destroy] the crop cast to the ash place — the bird's crop with its feathers removed and thrown beside the altar eastward, to the ash place; the one p
+  covenant_of_salt                                     [status] a covenant of salt — the STATUS the grant's close writes on Aaron: 'all the terumot of the holy things which the children of Israel lift to 
+---- CHECKPOINTS in the sequence file naming the span chapters (0):
+---- SHELF NAMES in the runner (the test data and the teachers): Menachot, Onkelos, Sifra, Zevachim

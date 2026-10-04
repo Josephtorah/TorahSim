@@ -1,0 +1,96 @@
+guard: 24 expectations checked, every one a literal from the answer sheet [honest-pairing guard satisfied]
+guard: 24 expectations checked, every one a literal from the answer sheet [honest-pairing guard satisfied]
+probes: all 26 token probes fired  [zero-report law satisfied]
+
+FUNCTION: slave-release  (answer sheet: Mishnah Kiddushin 1:2)
+  release by YEARS (the timer)       FREE-YEAR-7 [ok]  <- INK 21:2: six [8337] + seventh [7637] + free [2670] all in the verse
+  release by DEDUCTION (buy-out)     DEDUCT     [ok]  <- RECORDED [Kiddushin 16a:11]: from 21:8 "let her be redeemed" [6299], applied by comparison
+  release by JUBILEE                 FREE-AT-JUBILEE [ok]  <- IMPORT [Leviticus 25; Kiddushin 15a:19: written even for the pierced "forever"]
+  -> 3/3
+
+FUNCTION: four-damages class map  (answer sheet: Mishnah Bava Kamma 1:1)
+  class OX (case opener found)       MODULE     [ok]  <- INK: verse-initial KI + the class noun in its opener verse (21:28)
+  class PIT (case opener found)      MODULE     [ok]  <- INK: verse-initial KI + the class noun in its opener verse (21:33)
+  class GRAZING (case opener found)  MODULE     [ok]  <- INK: verse-initial KI + the class noun in its opener verse (22:4)
+  class FIRE (case opener found)     MODULE     [ok]  <- INK: verse-initial KI + the class noun in its opener verse (22:5)
+  common output: pay from the BEST   BEST-OF-LAND [ok]  <- INK 22:4 "best of his field, best of his vineyard" [4315 x2] + GENERALIZED [Bava Kamma 6b]
+  -> 5/5
+
+FUNCTION: goring-ox state machine  (answer sheet: Mishnah Bava Kamma 1:4 + 2:4)
+  innocuous state: HALF, from the body HALF-FROM-BODY [ok]  <- INK 21:35: "divide" [2673] the live ox — the split is the payment and its cap
+  forewarned state: FULL damages     FULL       [ok]  <- INK 21:36: "he shall pay [7999] ox for ox"
+  transition threshold = 3 gorings   THREE      [ok]  <- RECORDED [Bava Kamma 23b:17-18]: yesterday [8543] + day-before [8032] + "not secured" = 3; two named tokenizations (Abaye/Rava)
+  reverse transition (back to innocuous) REVERTS    [ok]  <- ANSWER-KEY [Mishnah Bava Kamma 2:4]: three days of restraint; semantics debate recorded at 24a:9
+  human victim: stoning + ransom branch STONE+RANSOM [ok]  <- INK 21:29-30: stoned [5619], owner liable, IM-branch: ransom [3724]
+  slave victim: fixed thirty shekels 30-SHEKELS [ok]  <- INK 21:32: thirty [7970] shekels [8255] — the fixed fine the Mishnah repeats
+  -> 6/6
+
+FUNCTION: injury indemnities  (answer sheet: Mishnah Bava Kamma 8:1)
+  MEDICAL costs                      PAY        [ok]  <- INK 21:19: "and healing he shall heal" [7495]
+  LOSS OF LIVELIHOOD                 PAY        [ok]  <- INK 21:19: "his idleness he shall give" [7674]
+  DAMAGE (the tariff, as money)      PAY-MONEY  [ok]  <- CALLED cold_run_lev24.talion(): resolves THROUGH the call site [Bava Kamma 83b:10, 84a:1; move M-07c EXECUTED]
+  PAIN                               PAY        [ok]  <- RECORDED [Bava Kamma 85a]: from "wound for wound" [6482], 21:25
+  HUMILIATION                        PAY        [ok]  <- IMPORT [Deuteronomy 25:11-12, the recorded source in the sugya]
+  -> 5/5
+
+FUNCTION: theft multiples  (answer sheet: Mishnah Bava Kamma 7:1)
+  DOUBLE payment (base)              X2         [ok]  <- INK 22:3: "he shall pay double" [8147]
+  FIVEFOLD for the ox                X5         [ok]  <- INK 21:37: five [2568] cattle [1241] for the ox
+  FOURFOLD for the sheep             X4         [ok]  <- INK 21:37: four [702] of the flock [6629] for the sheep
+  scope: 4/5 ONLY ox and sheep       RESTRICTED [ok]  <- INK-PATTERN 21:37: the constants attach to those two nouns alone — Mishnah 7:1 states it "as it is stated"
+  -> 4/4
+
+FUNCTION: THE WRAP — the daemon on the recorded cases  (answer sheet: Kiddushin 1:2 + Bava Kamma 1:1, 1:4, 2:4, 4:5, 7:1, 8:1)
+  THE SCENE on the world engine (the wrap) (1, 1, 1, 1, 0, 4, 250.0, 1, 1, 1, 30, 3, 1, 1, 1, 1, 1, 2, 90, 1, 20, 8) [ok]  <- RECORDED — the answer sheet's rows as the tape: Kiddushin 1:2 (years, then the buy-out CANCELS the year-7 timer — no fire), Bava Kamma 2:4 (three gorings: half, half, half + FOREWARNED), 1:4 (full), 4:5 (the slave: stoned + thirty), 8:1 (the five: three pays, the idleness sum, the tariff CALLED from Lev 24), 1:1 (pit, tooth, fire), 7:1 (five, four, double); the clock ABSOLUTE
+  -> 1/1
+
+WATCH COVERAGE (the wrap): the library daemons and the runner's own, on this scene's tape
+  WATCH law_slave_term         seen  14  fired   1  on: acquire_hebrew_slave
+  WATCH law_goring_ox          seen  14  fired   5  on: ox_gores
+  WATCH law_mishpatim          seen  14  fired   8  on: animal_stolen, field_grazed, fire_spread, men_quarrel, pit_opened, redeemed_by_deduction
+
+============================================================
+MISHPATIM PASS: 24/24 cells across 5 functions
+  + the guardians run (separate machine): 12/12
+PROVENANCE FRACTIONS (this pass): INK 15 | RECORDED 6 | ROUTED/IMPORT 3
+
+EFFECTS — the state changes each cell writes:
+  slave-release: FREE-YEAR-7           ->  term_clock         [timer]  the term runs — six years of service, freedom fires in the seventh; the simulator's first timer
+  slave-release: FREE-YEAR-7           ->  goes_free          [status]  goes free — the slave's status ends; a person-status flip
+  slave-release: DEDUCT                ->  pays               [debit]  pays — a money debt opens against the liable party
+  slave-release: DEDUCT                ->  goes_free          [status]  goes free — the slave's status ends; a person-status flip
+  slave-release: FREE-AT-JUBILEE       ->  jubilee_release    [timer]  the jubilee frees — a world-clock timer that overrides even the pierced slave's "forever"
+  slave-release: FREE-AT-JUBILEE       ->  goes_free          [status]  goes free — the slave's status ends; a person-status flip
+  four-damages: class OX               ->  — (no state change: classification, pending, or routed outside the span)
+  four-damages: class PIT              ->  — (no state change: classification, pending, or routed outside the span)
+  four-damages: class GRAZING          ->  — (no state change: classification, pending, or routed outside the span)
+  four-damages: class FIRE             ->  — (no state change: classification, pending, or routed outside the span)
+  four-damages: BEST-OF-LAND           ->  pays               [debit]  pays — a money debt opens against the liable party
+  goring-ox: HALF-FROM-BODY            ->  pays               [debit]  pays — a money debt opens against the liable party
+  goring-ox: FULL                      ->  pays               [debit]  pays — a money debt opens against the liable party
+  goring-ox: THREE (threshold)         ->  forewarned         [status]  the ox turns forewarned — the recidivism status flip that re-routes every later verdict
+  goring-ox: REVERTS                   ->  forewarned         [status]  the ox turns forewarned — the recidivism status flip that re-routes every later verdict
+  goring-ox: STONE+RANSOM              ->  stoned             [body]  stoned — the death mode named in ink; for the ox, the beast's own docket entry
+  goring-ox: STONE+RANSOM              ->  ransom_imposed     [debit]  ransom — a life-debt redeemed in money when the court imposes it
+  goring-ox: 30-SHEKELS                ->  gives_fixed_sum    [debit]  gives a fixed sum — the ink states the number (thirty shekels; the lost-time payment)
+  injuries: MEDICAL                    ->  pays               [debit]  pays — a money debt opens against the liable party
+  injuries: LIVELIHOOD                 ->  gives_fixed_sum    [debit]  gives a fixed sum — the ink states the number (thirty shekels; the lost-time payment)
+  injuries: DAMAGE (talion-as-money)   ->  substitution       [debit]  in-place-of — the talion table's operator, carried as money per the compiled law
+  injuries: PAIN                       ->  pays               [debit]  pays — a money debt opens against the liable party
+  injuries: HUMILIATION                ->  pays               [debit]  pays — a money debt opens against the liable party
+  multiples: DOUBLE                    ->  pays_double        [debit]  pays double — the theft multiple, two for one
+  multiples: FIVEFOLD ox               ->  pays_four_five     [debit]  pays fourfold or fivefold — the slaughtered-or-sold multiple
+  multiples: FOURFOLD sheep            ->  pays_four_five     [debit]  pays fourfold or fivefold — the slaughtered-or-sold multiple
+  multiples: RESTRICTED scope          ->  — (no state change: classification, pending, or routed outside the span)
+  THE SCENE (the wrap)                 ->  term_clock         [timer]  the term runs — six years of service, freedom fires in the seventh; the simulator's first timer
+  THE SCENE (the wrap)                 ->  goes_free          [status]  goes free — the slave's status ends; a person-status flip
+  THE SCENE (the wrap)                 ->  pays               [debit]  pays — a money debt opens against the liable party
+  THE SCENE (the wrap)                 ->  forewarned         [status]  the ox turns forewarned — the recidivism status flip that re-routes every later verdict
+  THE SCENE (the wrap)                 ->  stoned             [body]  stoned — the death mode named in ink; for the ox, the beast's own docket entry
+  THE SCENE (the wrap)                 ->  gives_fixed_sum    [debit]  gives a fixed sum — the ink states the number (thirty shekels; the lost-time payment)
+  THE SCENE (the wrap)                 ->  ransom_imposed     [debit]  ransom — a life-debt redeemed in money when the court imposes it
+  THE SCENE (the wrap)                 ->  substitution       [debit]  in-place-of — the talion table's operator, carried as money per the compiled law
+  THE SCENE (the wrap)                 ->  pays_four_five     [debit]  pays fourfold or fivefold — the slaughtered-or-sold multiple
+  THE SCENE (the wrap)                 ->  pays_double        [debit]  pays double — the theft multiple, two for one
+LEDGER OPS this pass writes: body x2, debit x20, status x7, timer x3
+effects: all 24 cells carry a REGISTERED effect or an honest no-change [effects law satisfied]

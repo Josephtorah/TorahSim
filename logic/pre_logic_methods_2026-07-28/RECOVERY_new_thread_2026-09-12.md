@@ -13,12 +13,12 @@ tape of events in verse order; every verse adds a line or installs a law (a daem
 EVERYTHING ELSE IN A COMPUTER PROGRAM (his frame). The repo <repo> = /Users/Shared/TorahSim, public under CC0 at
 github.com/Josephtorah/TorahSim.
 
-## 2. WHERE IT STANDS (2026-10-01; #245 + its NOTE — 22b's tail, newest)
-- DEUTERONOMY CLOSED 2026-10-01: 1:1-34:12 READ, FROZEN AND COMPILED — THE TORAH ON ONE TAPE; 1-34 PUSHED through d30a31a (22b's RUN B); the tail's records UNCOMMITTED.
-- units 251 / standing 2377, hash 8b8fff1fa28953af. 79 runners, 84 daemons; 1286 kinds / 1481 effects.
-- THE TAPE at RUN (1456, 102, 94, 0, 12, 2091, 55, 319); 10/10; MARKERS 173 — Moses' last day (40, 12, 7), 31:1; checkpoint_check 361/21 miss.
-- ⚠ THE LEAN PASS (#208): 16-34 lean; the full process OWED (COMPILE_DEBT 1-17).
-- 22b DONE (THE COMPILE OF 34 — THE LAST): the runner 23/23, the receipt 34:9 ACT, the chain SIX TIMES (the scan list; the heaven count 10 -> 11; the third killed for a reboot; the fourth red at K1 (the probe's helper at the Torah's end); the fifth at the sweep (a count moved by the reuse); the sixth from the tape, killed in the sweep on his word and resumed there ALL GREEN). NEXT: the commit on his word; then his word.
+## 2. WHERE IT STANDS (2026-10-04; #248, the NOTES above it)
+- DEUTERONOMY CLOSED 2026-10-01: 1:1-34:12 READ, FROZEN AND COMPILED — THE TORAH ON ONE TAPE; ALL PUSHED through 0037ed7 (22b's tail; the chain ALL GREEN).
+- units 251 / standing 2377. 79 runners, 84 daemons; 1286 kinds / 1481 effects; THE TAPE at RUN (1456, 102, 94, 0, 12, 2091, 55, 319), 10/10; MARKERS 173 — (40, 12, 7) at 31:1.
+- ⚠ THE LEAN PASS (#208): 16-34 lean; full process OWED (COMPILE_DEBT 1-17).
+- COMMITTED 2026-10-04 on his word ("commit" — NOT PUSHED; the hash in the memory's index): reviews/leviticus_compiled_tutorial/ (the report + EPUB + the scan script with its twenty digests — a map, not the study), the two study folders (section 6), this page, the state doc; 138 files. NOT OURS, LEFT UNSTAGED FOR HIS WORD: .gitignore, THE_BRIEFING.md, .wrangler/ (wrangler's cache), website/ (the site kit, 1,008 files).
+- ⚠ THE TWO STUDIES, both begun: compile-method — the example + the rod note WRITTEN; Part B sitting 1 RUN 2026-10-03 (SUPPORTS Gen-Lev 40% ink / UNDECIDED Num-Deut 9%; reviews/compile_method_study/SITTING_B1_ink_alone_2026-10-03.md); designed-to-be-compiled — sittings 1-2 RUN, both SUPPORTS (reviews/designed_to_be_compiled_study/). NEXT on his word only.
 
 ## 3. THE STANDING LAWS (owner-ruled; verbatim in spirit — long forms: addenda §3)
 - NO AGENTS EVER; main thread only; a sitting opens on his word. DISCUSSION IS NOT A RULING. READ THEN COMPILE PER PORTION, never read ahead.
@@ -72,16 +72,16 @@ index; deuteronomy-walk.md; cost-rules-no-polling.md; step9-exam-era.md.
 THE READING: measure first (Onkelos whole + the spine by position; the parser on every number verse) → the ink asserts → the rows → the ledger
 with coverage COMPUTED → the unit yaml + manifest → the claims seated → the fold predicted and matched → build_world → the records from the sheet.
 THE COMPILE: the measurements → THE DESIGN in the map before any code → probes to FAIL → the docket by the union rule → the types by script →
-the gates to FAIL → the runner (parts; the fast checker; CASES generated) → the recorder → the stitcher → the literals → the tape 10/10
+the gates to FAIL → the runner → the recorder → the stitcher → the literals → the tape 10/10
 with THE REST → `gates_chain.sh` (one summary) → the records from the sheet in one call — the chain LAUNCHED at RUN B's end; THE TAIL after the compaction.
 
 ## 6. READ ON DEMAND (open these only when the sitting touches the subject)
 - The standing laws in full, the old staging form, the corpus bake: the addenda §3-4.
-- THE LOOP (the sink, the index, installation, the cursor, scenarios, the readback, the stepper, the port, the board, the gates cut, the import cache, D1-D38): THE_LOOP.md.
-- Numbers' sittings and lessons: NUMBERS_WALK.md; the addenda §8-17. §18 the project review.
-- The one database, the portable repo: the addenda §23-24, §27-29.
+- THE LOOP (its steps and the decisions D1-D38): THE_LOOP.md.
+- Numbers: NUMBERS_WALK.md; the addenda §8-18.
+- The one database, the portable repo: the addenda §23-29.
 - Deuteronomy's sittings: the map; the addenda §31-61 (§39 the whole-row rule). The cost cuts: §35, §45, §47, §53.
-- ON THE TABLE: the Decalogue-schema question (the state doc's #185 addendum 1); THE INSTALL HYPOTHESIS (the map's tail section).
+- ON THE TABLE: the Decalogue-schema question (the state doc's #185 addendum 1); THE INSTALL HYPOTHESIS (the map's tail section); THE OWNER'S TWO STUDIES (both begun): reviews/designed_to_be_compiled_study/ and reviews/compile_method_study/ (its Part A a draft for his review).
 - THE_STEPS Step 2, Step 5, the compiler block: before a reading's ledger.
 - THE OTHER THREAD (Torah Grok Main): its state in <memory>/main-thread-checkpoint-2026-09-18.md.
 
