@@ -13,7 +13,12 @@ for vid,idx,he,lem,mo in c.execute("select verse_id,idx,he,lemma,morph from word
     if vid in V: W[vid].append((idx,he,lem or '',mo or ''))
 def base(l): return re.sub(r'\s*[a-z]$','',l.split('/')[-1]).strip()
 def pref(l): return ''.join(l.split('/')[:-1]) if '/' in l else ''
-def core(mo): m=mo.split('/')[-1]; return m[1:] if m.startswith('H') else m
+def core(mo):
+    """the verb's own tag: OSHB writes an attached pronoun as a second segment ('HVqw3ms/Sp3ms' = and-he-called-him), so take the segment that is the verb"""
+    parts=[p[1:] if p.startswith('H') else p for p in mo.split('/')]
+    for p in parts:
+        if p.startswith('V'): return p
+    return parts[-1]
 def forms(ws):
     """the verb forms of a verse: narr = 'and then he did' (wayyiqtol, code w); cmd = second-person command (imperfect i, weqatal q, imperative v);
     rule = third-person 'he shall' (imperfect i, weqatal q, jussive j); perf3 = third-person perfect ('a man has...')."""
