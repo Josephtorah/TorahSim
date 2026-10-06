@@ -1,6 +1,6 @@
 # reviews/compile_method_study — INDEX
 
-**Topic:** the owner's second study (2026-10-02): explain and study the process by which the code was compiled with the Mishnah and the Talmud (the five motions, the labels, the two laws, the three proofs), then test whether the method is sound. Status: OPEN — BEGUN 2026-10-02 with the worked example (Part A); Part B's sitting 1 (the ink fraction) RUN 2026-10-03 — SUPPORTS for Genesis-Leviticus, UNDECIDED for Numbers-Deuteronomy; sitting 2 (moves: rules or patches) RUN 2026-10-04 — SUPPORTS; sitting 5 (circularity) RUN 2026-10-04 — SUPPORTS; sitting 3 (the Mishnah as answer sheet) RUN 2026-10-04 — SUPPORTS where tested, one Part A claim contradicted; sitting 4 (which way the teaching runs) RUN 2026-10-04 — SUPPORTS; sitting 6 not yet run. Part A of the plan is a first-draft explanation for his review.
+**Topic:** the owner's second study (2026-10-02): explain and study the process by which the code was compiled with the Mishnah and the Talmud (the five motions, the labels, the two laws, the three proofs), then test whether the method is sound. Status: PART B COMPLETE 2026-10-04 — six questions, six sittings: 1 the ink fraction (SUPPORTS Genesis-Leviticus, UNDECIDED Numbers-Deuteronomy), 2 moves as rules or patches (SUPPORTS), 5 circularity (SUPPORTS), 3 the Mishnah as answer sheet (SUPPORTS where tested; Part A's self-label claim contradicted), 4 which way the teaching runs (SUPPORTS; the M-22 write-back debt), 6 what the method cannot do (the list). Part A is a first-draft explanation for the owner's markup, two sentences corrected in place.
 
 | File | What |
 |---|---|
@@ -31,6 +31,10 @@
 | `DIRECTION_TABLES_2026-10-04.md` | A every runner's anchor counts; B the 256 LATER passages with anchors and citations; B2 the 635 EARLIER; C the 148 backward edges with the registry's words; C2 all 1,002 edges with direction; D the 13 backward call pairs; E the catalog's direction moves |
 | `direction_census.py` | the census (read-only over sitting 2's moves, the ledgers' anchors, the registry, the runners' spans); the spine types anchored by their file and the book order are its data |
 | `prints/direction_census_2026-10-04.out` | the print every number in the sitting 4 report was read from |
+| `SITTING_B6_what_the_method_cannot_do_2026-10-04.md` | PART B SITTING 6 — WHAT THE METHOD CANNOT DO (2026-10-04): the 14 hypothesis cells and 9 OPEN cells listed; 21 runners with no cell on the verse alone; 35 disputes left as data and 1,395 passages graded DISPUTE; the layers set aside (CONTEXT 6,448, OUTSIDE 1,372, ROUTED 180); the unread (1,723 Mishnah units, 31,533 enumerated passages outside declared scope, the lean pass's 19 chapters); the registry's 5 OWED and 9 hypothesis edges; the checklist's 2 boxes; the engine's 78 debits; the study's own debts gathered; the plan's "Leviticus 26's seventy" corrected |
+| `LIMITS_TABLES_2026-10-04.md` | every list exact: the hypothesis cells, the OPEN cells, the disputed units graded as data, the passages by set-aside verdict, the 26 ledgers' remainders, the OWED and hypothesis edges, the checklist's boxes, the debits |
+| `limits_census.py` | the census (read-only over the runners' source and prints, the ledgers, the Mishnah, the registry, the checklist, the effect vocabulary) |
+| `prints/limits_census_2026-10-04.out` | the print every number in the sitting 6 report was read from |
 | `build_audio_epub.py` | the audio edition's builder (its rules in its head comment); `prints/audio_edition_text_2026-10-02.md` the spoken text it produced, for checking |
 | `prints/` | the prints every number in the example was read from: `cold_run_temurah_2026-10-02.out`, `one_tithe_event_2026-10-02.out` |
 
