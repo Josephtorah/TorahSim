@@ -13,7 +13,8 @@ written by the last tape run) — read, never rewritten; every append goes to a 
   K4 determinism: two cursors at the same verse with the same submission produce byte-identical appended segments
   K5 the index admits the appended segment as its own source and the four views' counts equal the table's on it (the views gate)
   K6 the scenario mark: a case event submitted through scenario(world, event, label) is journaled with prov.unit 'scenario' and its
-     label in the data; the base's bytes are unchanged before and after
+     label in the data; the base's bytes are unchanged before and after; the answer is the WRITE on the person (exempt, by the
+     wood-gatherer's law) — not the log's last line, which under `standing` is a SKIP (amended 2026-10-08)
 Not run by the sweep; run by hand at the sitting and after any engine edit. Run: python3 World/step9/cursor_probes.py
 """
 import os, sys, io, json, hashlib, tempfile, contextlib
@@ -128,9 +129,15 @@ def k6():
         lines = open(path, 'rb').read().split(b'\n')
         ev = [json.loads(l) for l in lines[1:] if l.strip() and json.loads(l)['kind'] == 'run.event']
     after = open(BASE, 'rb').read()
+    # THE ANSWER (amended 2026-10-08, the chain's second pass under `standing`): the WRITE on the probe's person after the fork, not the log's
+    # LAST line — under `standing` (and from_event) every daemon not in force leaves a SKIP line after the writers' lines (the boot era's
+    # log, which this probe was written on, had no SKIP lines, so the last line was the write). The daemon named: the wood-gatherer's.
+    answers = [l[2] for l in w.log[fork:] if l[0] == 'WRITE' and l[2].get('subject') == 'probe-person']
+    ans = answers[-1] if answers else {}
     ok = (len(ev) == 1 and ev[0]['prov']['unit'] == 'scenario' and ev[0]['data'].get('scenario', '').startswith('K6') and before == after
-          and w.log[-1][0] == 'WRITE' and w.log[-1][2]['effect'] == 'exempt')
-    return ok, 'event lines %d; prov.unit %s; label %r; base unchanged %s; the answer %s' % (len(ev), ev[0]['prov']['unit'] if ev else None, (ev[0]['data'].get('scenario') if ev else None), before == after, w.log[-1][2].get('effect') if w.log else None)
+          and ans.get('effect') == 'exempt' and ans.get('written_by') == 'law_mekoshesh')
+    return ok, 'event lines %d; prov.unit %s; label %r; base unchanged %s; the answer %s by %s (%d writes on the person; the log\'s last line a %s)' % (
+        len(ev), ev[0]['prov']['unit'] if ev else None, (ev[0]['data'].get('scenario') if ev else None), before == after, ans.get('effect'), ans.get('written_by'), len(answers), w.log[-1][0] if w.log else None)
 
 
 if __name__ == '__main__':

@@ -38,4 +38,6 @@ Half the clashes the text marks itself. Reuben's act is cursed in 49:4; the sale
 
 **For the program.** The engine compiles every law before the story runs and switches each law on at its seat. The phased reading says: keep the definitions loaded first, and make the switches the text's own phases, not the seats alone. That is the design pass already owed, now with a frame.
 
+**The Hebrew-first review (2026-10-07).** All twenty-seven judgments were re-made from the Hebrew; none changed, and four notes were sharpened on single Hebrew words the English had smoothed (a nestling for a pigeon; a concubine for a wife; the "hated" wife of Deuteronomy 21:15 being Leah's own word at Genesis 29:31). The record is `HEBREW_FIRST_REVIEW_2026-10-07.md`.
+
 **The honest limit.** The nineteen judgments and the eight are by hand, each with its reason printed beside both verses. Two readings of the tradition were not reached today and stand OPEN: Amram's aunt, and the installation rite as a one-time instruction.

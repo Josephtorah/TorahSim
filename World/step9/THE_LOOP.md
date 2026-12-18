@@ -2029,3 +2029,390 @@ TEST IT AGAINST A MOVED PIECE BEFORE TRUSTING IT (the regions form was struck by
      ink_cache_probes.py in the chain — two fresh processes, full against cached, EIGHT probes (every value equal in canonical form with nothing set
      aside, the sharing groups the same, the engine's own modules the same) 8/8 after seventeen slips each made a rule. MEASURED: the load 169 s
      → 35 s; the tape step 155 → 27 s; the checkpoint suite 205 → 75 s; the chain 16 min 23 s (the sweep full: a shared piece moved).
+
+## Step 3 INSTALLATION — THE THIRD SETTING `standing` (2026-10-07; the owner's rule)
+
+The owner (2026-10-07), on the two-orders idea: "if we load law first then run the narrative why would we wait until the law verse is
+activated?" — and "can you change the code to adhere to this." The rule in his words: load every law first; let the ones with a gate wait
+for their gate; let the rest apply wherever their subject exists. The engine's two settings were each half of it — `boot` loads everything
+from creation and waits for nothing; `from_event` waits for the verse AND the institution. The third setting `standing` (installation_parameters.yaml)
+waits for the INSTITUTION ONLY: a daemon installed_by boot or pending is in force from creation; a daemon installed_by an act waits for that act's
+in_force entry and for nothing else — the verse where the law is spoken (given_at) is kept on every daemon as the record of where it is written
+and is NOT a condition. World.not_in_force asks the given_at question only under from_event; World.submit logs SKIP under standing as under from_event.
+INSTALLATION_SETTING in the environment runs a tape under a recorded setting without moving the registry's running value. Probe I7
+(installation_probes.py, 7/7).
+
+THE MEASUREMENT (two replays into scratch folders, 2026-10-07): boot — 10/10, skipped 0, would-skip-under-from_event 42,202 calls, writes 2,091;
+standing — skipped 41,563 calls, writes 2,089, 8/10 (the two misses the run's TYPED TUPLES, evidence not error). EVERY DAEMON'S FIRED COUNT
+IS IDENTICAL BETWEEN THE TWO SETTINGS EXCEPT FOUR: the case-born laws (law_lev24, law_mekoshesh, law_pesach_sheni, law_zelophehad — installed_by
+sentence_declared / statute_declared). Under boot they fired ON THE CASE ITSELF (the blasphemer's cursing, the unclean men's plea); under standing they
+are skipped on the case and installed by the case's OUTPUT (D5/D6's design) — the blasphemer's close written at 24:13-14 instead of 24:11, the second
+Passover's timer set from the statute 9:9-14 instead of the plea 9:6-7. The 41,563 skips are calls on events before an institution stood that under
+boot produced NO write (the laws' own event kinds do not occur before their institutions on this tape). The fourteen covenant daemons and the
+seventeen tent daemons fire identically under both settings — the question whether the Decalogue's murder law should be 'boot' rather than
+'covenant_blood_thrown' is MOOT on the five books' tape (no event triggers it before Exodus 24:8) and left as the owner's to rule for principle.
+
+THE DECISION TAKEN (2026-10-08, the owner: "ok switch"): the registry's running value flipped to `standing`; the two typed tuples (RUN, PREVIOUS_RUN) retyped from the standing print (writes 2,091 -> 2,089 and 2,076 -> 2,074; daemons fired 55 -> 52 and 54 -> 51 — the three case-born laws now installed by their case's output); the chain launched whole into World/step9/forms_numbers_walk/chain_standing_2026-10-08/ (its SUMMARY.txt the verdict; the positions table expected to move where the four case-born laws' writes moved). The decision as it stood before: flip the registry's running value to `standing` (then the two typed tuples retyped from the standing print with this
+reading, the chain run whole — positions, probes, sweep), or keep `boot` with `standing` recorded as the exercised alternative. D2's deferral
+("the installed run is the second pass after Deuteronomy") is thereby DUE and measured.
+
+THE CHAIN'S FIRST PASS UNDER `standing` (2026-10-08, 10:52 to 13:27; chain_standing_2026-10-08/SUMMARY.txt read once): the tape 10/10
+(1,499 s), the daemon, dependency, build and journal gates green; TWO REDS, both read as evidence before anything was typed —
+  (1) THE REGISTER GATE at the Passover receipt, "receipts Num 9:5: LIE — declared ACT, computed EVENT". The write passover_in_its_time
+      at 9:5 was the second Passover engine's (law_pesach_sheni, F1, on the tape event passover_kept); that daemon is CASE-BORN, installed by
+      the tent's output at 9:9-14, so under the owner's rule it does not stand at 9:5 and its write is gone (the engine's skip, logged;
+      chain_standing_2026-10-08/tape.out: law_pesach_sheni seen 362, fired 0, skipped 1,094 — under boot it fired twice, at 9:5 and 9:6-7).
+      The receipt now sits on a tape event with no ledger write: the EVENT class. The declaration RETYPED from the print (ACT -> EVENT) with the
+      reading in its why. THE DEBT NAMED: "and they kept the Passover" is the Passover law's own act (law_pesach, in force from creation) and
+      that daemon never watched the kept Passover — the write's rightful home, for the owner's word (a runner change, not a retype).
+  (2) CURSOR PROBE K6 (the scenario at Num 27:1 asking the wood-gatherer's law a warning row, Mishnah Sanhedrin 5:1): "the answer None" —
+      the submission SKIPPED. The reading: law_mekoshesh declares installed_by sentence_declared, but the wood-gatherer's sentence (Num 15:35)
+      outputs rule_installed naming THE MODE CELL of the Sabbath law, law_sabbath:death_run (THE TENT sitting 3's shape), never the procedure
+      daemon; the second path (D5/D6, "a rule_installed entry naming this daemon") therefore never found it, and under `standing` the daemon
+      was NEVER IN FORCE on the whole tape (tape.out: seen 0, fired 0, skipped 1,456). The measurement of 2026-10-07 printed the same line and
+      the sitting read it as "installed by its case's output" — it was not installed at all: a miss in the reading, corrected here.
+      THE THIRD PATH BUILT (world_engine.World.not_in_force; probe I8 written first, 8/8): under `standing` only, for a CASE-BORN installing
+      act, the law stands once the act's output is written on its institution AT THE LAW'S OWN CASE — a rule_installed entry whose
+      case_source falls in the law's given_at chapter, whatever the entry names. That is the owner's rule read literally ("waits for that
+      act and for NOTHING ELSE" — not for the act to name the law). Not at another case (I8's control), not under from_event (D5/D6's
+      path kept as designed). On the Torah tape only law_mekoshesh changes hands (its three watched kinds carry no tape event after
+      15:35 — the counts unmoved); the other three case-born laws were already found by name.
+  R6 (the register probes) was the gate's own return code — the same red as (1). The ink-cache probe's full load (7,230 s) is the step's
+  two hours, not a failure. The positions, checkpoint, stamp, sweep and unmoved steps did not run.
+  THE SECOND PASS: launched after the two fixes and the fast checks (installation probes 8/8; the register gate on the running world; a
+  replay to Num 27:1 asking the law directly) — its SUMMARY.txt in chain_standing_2026-10-08_second/.
+
+THE SECOND PASS (2026-10-08, 13:50 to 17:48; chain_standing_2026-10-08_second/SUMMARY.txt read once): the tape 10/10 in 191 s (the cache
+warm — see below), THE REGISTER GATE GREEN (the Num 9:5 declaration holds; register probes 7/7), installation probes 8/8, the daemon,
+dependency, build and journal gates green; law_mekoshesh IN FORCE from 15:35 by the third path (tape.out: seen 329, skipped 1,127 — was
+seen 0, skipped 1,456); every typed count unmoved (writes 2,089, daemons fired 52). TWO REDS, read:
+  (1) CURSOR PROBE K6 again "the answer None" — not the law this time but THE PROBE'S OWN SHAPE: it read the log's LAST line as the answer,
+      which under `boot` (the era it was written in) was the write; under `standing` every daemon not in force leaves a SKIP line after the
+      writers, so the last line is a SKIP (the land's laws, never in force on the Torah tape). K6 AMENDED to read the WRITE on the probe's
+      person after the fork and to name the writer (exempt, by law_mekoshesh); the six cursor probes rerun by hand before the third pass.
+  (2) INK-CACHE PROBE C6 (the alias groups of the full load against the cached load): two groups added, two lost, all four among Deuteronomy
+      runners' names bound to another runner's data cells (FE_SIX, OH_CHAIN, BK_STAR, BC_RAIN). The reading: the cache's alias record is
+      "the FIRST module-level name an object was recorded or restored under" IN ONE PROCESS (ink_cache.IDENT); today's cache was assembled
+      PIECEMEAL by three interrupted processes under the edited engine — the Num 27:1 check (stopped at 25 min), the two register-gate
+      replays that died at the database lock after importing the runners — each stamping the runners it got through, and the chain's tape
+      step finishing the rest in 191 s. A cache harvested across processes is exactly where an alias origin can cross; the first pass
+      (one clean harvest) and every earlier chain passed C6. Not a consequence of the third path (an engine rule on dispatch; the
+      runners' constants untouched). THE CLEAN EXPERIMENT, not a theory: the cache cleared whole (ink_cache.py --clear), the third pass
+      launched whole — the tape step harvests in one process (~2 h), the probes compare against it. If C6 is red again after a clean
+      harvest the reading is wrong and the engine edit is the suspect.
+  LESSONS: (a) world_engine.py is an ink-cache SHARED file — an edit to it costs one full reload (~2 h) at the next engine start; let the
+  CHAIN pay it, never a side check; (b) a live replay holds read handles on World/journal/data/world.sqlite and the register gate's replay
+  attaches the journal to it — 'database is locked': ONE ENGINE AT A TIME; (c) never kill a harvesting process and then start another —
+  clear the cache whole instead.
+  THE CURSOR PROBES BY HAND after the amendment (2026-10-08, 18:1x; the cache warm): 6/6 — K6 "the answer exempt by law_mekoshesh".
+  THE THIRD PASS LAUNCHED (2026-10-08, ~18:25): ink_cache.py --clear (79 stamped, 8,006 blobs, 63.6 MB gone; the status line had read
+  "41 current under the shared key" with no key file changed since 14:30 — unexplained, noted), then the chain whole into
+  chain_standing_2026-10-08_third/ — the tape step harvests every runner in one process (~2 h), the probes compare against that harvest,
+  the positions and the sweep follow (~2 h more). Its SUMMARY.txt the verdict, read once.
+
+  THE THIRD PASS READ ONCE (2026-10-09, 11:56-13:38; chain_standing_2026-10-08_third/SUMMARY.txt — the chain had launched at 17:54 on
+  2026-10-08, not ~18:25: the tape step's 7,338 s ended 19:56 and the cache's stamps begin 17:54): ELEVEN STEPS GREEN — the tape 10/10
+  (writes 2089, skipped 41,234, daemons fired 52 of 84 — the second pass's counts exactly), the twelve probe suites (ink_cache 8/8 — C6
+  GREEN after the clean harvest: THE PIECEMEAL READING STANDS, the engine edit cleared), daemon, dependency, build, journal, the register
+  gate GREEN, the positions 361 over 175 (31,396 s), the checkpoint probes 7/7 (15,068 s), the stamp — and THE SWEEP RED: 73/78, five
+  Deuteronomy runners past run_cold_all's 2400 s bound (rc 124: blessing_of_moses, covenant_return_charge, firstfruits_ebal_curses,
+  moses_death, song_charge_nebo); the unmoved check skipped.
+  THE SWEEP'S MISS READ (a miss is evidence): the boot era's last sweep print (forms_deuteronomy_walk/ch34b_gates6/sweep.out) joined to
+  this one by runner — SEVENTY-TWO RUNNERS AT THE SAME SPEED (ratios 1.00 to 1.06), SIX SLOWER: the five above and persons_poor_court
+  (420.8 to 1553.9 s, 3.7x). The six share one helper, count_scan, which asks the one database for the busiest source of run_ledger
+  (SELECT source FROM run_ledger GROUP BY source ORDER BY COUNT(*) DESC LIMIT 1) 27 to 44 times per runner — KIN_COUNTS and REUSE_COUNTS,
+  one call per effect. Under `standing` every call of a law not yet in force is a SKIP line of the journal: 41,234 on one run of the
+  tape, 168,290 run.skip rows of the one database's 211,532 (80%); the base segment 45,435 lines against 4,201 without them. The view's
+  LEFT JOIN of the close rows walked idx_source — every row of the source, the skip rows with them: 44.6 s a call on the live database,
+  11.2 s on a scratch copy with the skip rows deleted (the A/B). THE FIX: an index on events (source, kind) in World/journal/worldledger.py's
+  schema — the one place the indexes are made; the build step drops and rebuilds the table — 0.4 s a call with the skip rows present,
+  measured on a scratch rebuild from the twelve real segments; the rows untouched (the journal gate's audit and the unmoved check compare
+  rows, never indexes). The 2400 s bound stands.
+  THE TWO SLOW STEPS READ (positions 6,961 to 31,396 s; checkpoint 1,096 to 15,068 s): two experiments first — the checkpoint block
+  statement by statement on the standing world, 153 s with the 41,234 SKIP lines and 153 s without them, verdicts equal (the four
+  "THE REST" nested runs 137 s of it; the engine's own run of the whole tape 4 s); the stepper's walk with the block asked at three
+  pauses, 150 s an ask and 2 s for all 175 steps under standing, 149 s and 1 s under INSTALLATION_SETTING=boot — THE ENGINE IS NOT
+  SLOWER. Then pmset's log: THE MAC SLEPT — idle sleep from 23:34 to 10:57 in sixteen-minute dark-wake cycles, 23,778 s of the positions
+  step's 31,380 s window (76%) and 14,081 s of the checkpoint step's 15,120 s (93%); awake, 7,602 s and 1,039 s — the boot era's own
+  figures. The sweep ran awake (10:59-11:56); its slowdown is real and read above. THE FIX: gates_chain.sh holds the machine awake for its
+  own lifetime (caffeinate -i -w $$, released when the shell exits).
+  THE CACHE'S "41 CURRENT" READ: a runner's key is <its source's sha>|<the shared key>[|<cold_run_sequence.py's sha> when it reads that
+  file]; the status line tested the key's LAST piece, so the thirty-eight runners that read the tape's file were counted stale while
+  current. Fixed in ink_cache.py's status (the second piece): 79 of 79 current. A clean harvest stamps the forty-one fast runners in two
+  minutes and the thirty-eight slow ones over two hours — two "when" bands, one process, one key.
+  THE FOURTH PASS LAUNCHED (2026-10-09, 13:38): sh World/step9/gates_chain.sh World/step9/forms_numbers_walk/chain_standing_2026-10-09_fourth
+  --from build — build rebuilds the one database with the index, then journal, register, positions (~2 h awake), checkpoint, stamp, the
+  sweep (full against the stale stamp; the five runners at a hundredth of their count_scan cost), unmoved. Its SUMMARY.txt the verdict,
+  read once.
+  FOR THE OWNER'S WORD (discussion, not a ruling): under `standing` the SKIP lines are 91% of the base segment and 80% of the one database —
+  one line per daemon per event while the law waits (law_slave_term 972 times before Sinai; law_yovel 1,456, never in force on the Torah
+  tape; forty daemons, 41,234 lines). The step-3 design logged every skip; the volume was latent under boot (would-skip 42,202, nothing
+  logged) and is the setting's standing cost now. One line per daemon per waiting stretch (the first skip, a change of reason, the end)
+  would keep the information at a thousandth of the rows — his call.
+  LESSONS: (d) a chain that runs overnight must hold the machine awake, or a step's wall time is the machine's sleep; (e) a slowdown is
+  read PER RUNNER against the last green print before any cause is named — seventy-two unchanged runners narrowed it to one helper;
+  (f) a profiler's figure is not a timing — cProfile inflated the block's YAML loads ten-fold; the statement-by-statement clock without it
+  was the measure; (g) the scratch A/B on a copy of the one database (the skip rows deleted; the index added) proved both halves in
+  seconds before any file moved.
+  THE FOURTH PASS STOPPED (2026-10-09, 14:10) ON THE OWNER'S WORD ("stop the runner. lets take a break") in the positions step — build (63 s, the
+  one database rebuilt with the (source, kind) index), journal (200 s) and register GREEN; the chain's processes ended, the cache whole
+  (79 of 79, no partial stamp). TO RESUME ON HIS WORD: sh World/step9/gates_chain.sh World/step9/forms_numbers_walk/chain_standing_2026-10-09_fourth
+  --from positions (positions, checkpoint, stamp, sweep, unmoved — ~4 h awake); its SUMMARY.txt the verdict, read once.
+  THE RUN TEST PLANNED (2026-10-09, 20:38; the owner's discussion, written on his word): the later books as the engine's held-out test — the
+  Talmud's teacher-named episodes typed as events (what happened, never the verdict), forked off the world at the Torah's last verse,
+  the laws' writes graded HIT / MISS / SILENCE against the sealed verdict. reviews/run_test_talmud_cases/PLAN_run_test_talmud_cases_2026-10-09.md;
+  a five-case pilot first, on his word. Nothing built.
+  THE RUN TEST'S PILOT RUN (2026-10-09, evening; the owner: "lets create and run the five case pilot"): five later-book episodes typed from the
+  Hebrew (read whole, every word glossed) and run on the world forked at the Torah's last verse by the tape's own cursor (run_to 'Deut 34:12';
+  the scenario mark on every line; the forks' segments under reviews/run_test_talmud_cases/prints/journal/, the one database untouched). THE
+  PREFACE every case needs: the entry into the land (Joshua 4:19, the kind entered_the_land) — under `standing` the land's laws wait for it,
+  and it worked on a later-book act: law_tent wrote in_force on the land, law_yovel armed the sabbatical and jubilee timers, no daemon skipped
+  on any case event. THE INK CHECK: twenty-two witness lines, every typed Hebrew word in its verse. THE GRADES against Talmud rows read whole
+  AFTER the prints existed (the sealed-verdict guard): teacher-named expectations HIT 8 / MISS 3 / SILENCE 4; two hypothesis hits apart.
+  Achan (Joshua 7): confessed, stoned, not hanged, Jericho most holy — four hits (the confession cell is Mishnah Sanhedrin 6:2's own teaching
+  from Joshua 7, marked). The daughters (Joshua 17:4): the ladder's holding_owed written at the second plea (hit); THE TORAH'S OPEN DEBIT
+  (Numbers 27:6-11, by the mouth of the LORD) CLOSED by the sixth book's giving (hit); one holding still owed after the giving — the daemon
+  re-debits at a repeated plea (MISS, bookkeeping); the firstborn's double has no kind (silence). Ruth 4: the Talmud reads it as ACQUISITION
+  (Bava Metzia 47a:14-15 — 'redemption' is sale, Leviticus 27:20; 'exchange' is barter, 27:10; the shoe the act) and the grooms' blessing with
+  ten (Ketubot 7b:3) — no row ties it to Leviticus 25's kinsman or Deuteronomy 25's levir: the plan's pairings HYPOTHESES under the link law
+  (the engine's redemption_right and 'no brother in the world' consistent with the text, graded apart); two silences by coverage. Jephthah
+  (Judges 11): vow_bound (hit); Taanit 4a:7-8 'even an unclean thing' and 'is there no balm in Gilead', Chagigah 10a:9 'he does not release,
+  others release for him' FROM NUMBERS 30:3 ITSELF — the vows runner has no release cell and no fitness cell (MISS; a compile gap). Naboth
+  (1 Kings 21): stoned (hit); the executed man's property to the king (Sanhedrin 48b:8-12) — no law, no kind (SILENCE, as predicted); HANGED by
+  the sages' blasphemer row on a charge the Talmud calls procured — no false-witness case kind (Deuteronomy 19 declared, lean pass) (MISS).
+  THE VOCABULARY WALL measured: 8 of the episodes' 29 recorded acts had a registered kind; 21 did not (a lot, a shoe, a fast, a seizure) —
+  not a wall for the pilot (every case woke a law), a wall for the wide run: the kind registry must grow by dated acts. THE CLOCK: all five
+  sit on the fork's day (908,901; no marker dates them); the jubilee timer due +3,860 days and the sabbatical +938 — the calendar's cycle
+  from the epoch, not fifty and seven years from the entry (for the clock design pass). Five cases 25 s. The report
+  reviews/run_test_talmud_cases/REPORT_pilot_2026-10-09.md; the runner pilot_runner.py (--run, --grade); cases/*.yaml. NO LAW EDITED. THE STOP
+  RULE: the laws fired and graded — go wide (the docket census, pieces 1, 2, 4) ON HIS WORD; the three misses each a dated ruling, never a patch.
+  LESSON (h): the teacher decides which law a story tests (Ruth 4 is acquisition to the Talmud) — the docket must be built from the rows.
+  THE WIDE SEARCH FOR THE BLIND CANDIDATES (2026-10-10, his word: "the ones blind, can we do a more extensive search to make sure they
+  have no teaching anywhere?"): the nine later-book episodes the Babylonian Talmud never uses as a case of the engine's law were searched
+  over Sefaria's whole citation graph on the shelf (Data/links0-8.csv, 2,547,248 links — every work on Sefaria, on disk or not) and by
+  name over every Hebrew work on disk (5,442 files, the commentaries and codes included). ON THE SHELF'S OWN TIER (the two Talmuds, the
+  Mishnah, the Tosefta, the midrash (the sermon collections on the verses)) ALL NINE STAY BLIND. Four are taught at the commentary tier as cases of the engine's own laws:
+  Nehemiah 5 (Saadia Gaon: Deuteronomy 15:2's release and 24:10's loan; Ibn Ezra: Exodus 22:24's creditor, the sabbatical year), Judges
+  11:2 (Ralbag, Rabbeinu Bahya, Malbim: Numbers 27/36 — the mother an heiress who married out, the exclusion a wrong), 2 Samuel 12:6
+  (Metzudat David, Malbim: Exodus 21:37's four sheep), 2 Chronicles 24:21 (Malbim: no court judged him, the king's sword only). Five
+  blind at every tier (Sheshan's daughters, Eleazar's daughters, Job's daughters, Achar, the man of the ban).
+  reviews/run_test_talmud_cases/BLIND_CANDIDATES_search_2026-10-10.md (the readings with the Hebrew); links_scan.py, wide_search.py.
+  LESSON (i): the citation graph is the docket census's index — one pass reaches every work; "cited" is not "taught", the reading
+  decides. FOR HIS WORD: whether a 10th-19th-century commentator is a teacher under the link law. Discussion, not a ruling.
+  THE BLIND RUN (2026-10-10, his word: "Leave the later teachers as hypotheses. Let's run a test with the blind ones left"): the five
+  episodes no teacher anywhere names were put to the engine — four case files (Achar is Joshua 7's man under his deed's name; no second
+  case), two with an event a registered kind carries. Eleazar's daughters (1 Chronicles 23:22): the inheritance law wrote the holding to
+  the daughter (Numbers 27:8), the wives to the sons of Kish (Numbers 36:11), the inheritance stayed in Levi (Numbers 36:12) — the book
+  reports the marriage only. The man of My ban (1 Kings 20:42): the devotion law wrote put_to_death on Ben-Hadad (Leviticus 27:29) — the
+  prophet's premise; on the release no daemon fired — the book's verdict ("your life for his life") falls where the engine is silent, the
+  Naboth shape again. Job 42:15 (a living father's gift of a share to daughters beside sons) and Sheshan (1 Chronicles 2:34 — no event in
+  the text) could not be typed. TEXT-REPORTED HIT 2 / MISS 0 / SILENCE 3, two PREDICTIONS (the labels added to the grader; `--set blind`;
+  cases_blind/; prints/blind/). reviews/run_test_talmud_cases/BLIND_RUN_2026-10-10.md. NO LAW EDITED. LESSON (j): a blind HIT is the law
+  writing the verse's own premise; the predictive content is in the writes the book neither confirms nor denies — and the later books
+  report facts far more often than verdicts. LESSON (k): two kinds for the wide run's register — a father's gift of a share in his lifetime
+  (Mishnah Bava Batra 8:5) and the release of a devoted person by the one holding him. The four commentator-taught episodes stay
+  hypotheses on his word, not run.
+  THE ADDRESS CHECKS READ AGAINST THE SHELF (2026-10-10, his question after the Joshua 1 probe — "did we hardcode what verses a law will
+  see?"): 37 lines in 9 of 79 runners make a function fire only at its own Torah chapter — all in the Genesis-Exodus story runners
+  (family 11, exodus_story 11, primeval 5, priesthood 3, pre_sinai 2, erection 2, mamre, joseph, incense_shekel 1 each), none in a law
+  runner; put in 2026-09-07/08 for one writer per effect when one kind sat under two laws. The teachers address seven of the ten doubled
+  seats: the people's answer (Exod 19:8 / 24:3-7) DISPUTED — Rashi from Shabbat 88a one episode told out of order, Ramban two events (the
+  engine writes twice: Ramban's side taken unsaid); the renamings (Berakhot 13a) and the gatherings (Taanit 5b) DISTINGUISHED BY RULE —
+  the engine's two writers write the same effect, the tradition's rule not compiled; the purchases (Bereshit Rabbah 79:7; Kiddushin 4b),
+  the recognitions (Sotah 10b), the descents (Avot de-Rabbi Natan 34), Laban/Pharaoh (Sifrei 301) JOINED as a class — the split harmless.
+  reviews/run_test_talmud_cases/SEAT_CHECKS_oral_torah_2026-10-10.md. NOTHING CHANGED. LESSON (l): the story kinds are address-bound
+  and the case kinds are not — a later-book act reaches a law only as a case kind; a readback or an acceptance (Joshua 1) has no kind.
+  FOR HIS WORD: whether later-book acceptances, promises and readbacks get kinds of their own.
+
+## THE STANDING FUNCTION — the design (2026-10-14; the owner: "open the sitting and compile the standing function", from the project-report
+## discussion of what a variable is; written AFTER the census (reviews/standing_function/CENSUS_standing_2026-10-14.md) and BEFORE the probes,
+## the probes before the code — the loop's own order)
+
+THE FINDING. In a law clause the text folds three jobs into one noun. "If the ox gore a slave or a maidservant" (Exodus 21:32): the noun is the
+VALUE (who was struck), the SELECTOR (the clause that runs), and the STANDING — who receives for the person struck: כֶּסֶף שְׁלֹשִׁים שְׁקָלִים
+יִתֵּן לַאדֹנָיו ("thirty shekels of silver he shall give TO HIS MASTER"). The engine derives a HISTORY from its ledger (law_goring_ox: the ox
+forewarned at the third goring, read at the next) but has no function for STANDING: the slave's master is typed into the victim slot before the
+law runs (cold_run_mishpatim.py's scene, victim = the-slaves-master; law_goring_ox's own comment: "the victim party on the tape is the slave's
+master, who is paid"), and the robbed father's heirs likewise (cold_run_naso.py's scene, victim = the-heirs). The census read the whole: 816
+counterparty assignments in the code, 40 copied from a relation the typist supplied (husband 16, owner 12, father 8, master 3, levir 1), 2 scenes
+with a relation token in a dependent's slot. A typist choosing the counterparty is hidden logic; in the run test it smuggles part of the verdict in
+by hand. The owner's word after the recommendation (keep the selector — event first, the party inside, as the text does; compile the standing):
+"open the sitting and compile the standing function".
+
+THE INK — the span: Exod 21:22 עָנוֹשׁ יֵעָנֵשׁ כַּאֲשֶׁר יָשִׁית עָלָיו בַּעַל הָאִשָּׁה ("he shall surely be fined, as the woman's husband lays upon
+him"); Exod 21:32 לַאדֹנָיו ("to his master"); Exod 22:15-16 מָהֹר יִמְהָרֶנָּה לּוֹ לְאִשָּׁה ("he shall pay the bride-price for her to be his wife"),
+אִם מָאֵן יְמָאֵן אָבִיהָ ("if her father utterly refuses"), כֶּסֶף יִשְׁקֹל כְּמֹהַר הַבְּתוּלֹת ("money he shall weigh as the bride-price of
+virgins"); Deut 22:28-29 וְנָתַן הָאִישׁ הַשֹּׁכֵב עִמָּהּ לַאֲבִי הַנַּעֲרָה חֲמִשִּׁים כָּסֶף ("the man who lay with her shall give the girl's
+father fifty of silver"); Num 5:7-8 וְנָתַן לַאֲשֶׁר אָשַׁם לוֹ ("and give it to him against whom he was guilty"), וְאִם אֵין לָאִישׁ גֹּאֵל
+לְהָשִׁיב הָאָשָׁם אֵלָיו הָאָשָׁם הַמּוּשָׁב לַיהוָה לַכֹּהֵן ("and if the man has no redeemer to restore the guilt to, the guilt restored is the
+LORD's, the priest's"). The statuses' witnesses, pointers into other spans by reference: Exod 21:21 כִּי כַסְפּוֹ הוּא ("for he is his money");
+Exod 21:4 הָאִשָּׁה וִילָדֶיהָ תִּהְיֶה לַאדֹנֶיהָ ("the woman and her children shall be her master's"); Num 5:29 אִשָּׁה תַּחַת אִישָׁהּ ("a wife
+under her husband"); Num 30:17 בְּבֵית אָבִיהָ בִּנְעֻרֶיהָ ("in her father's house in her youth").
+
+THE ANSWER SHEET — every row read WHOLE from the Hebrew shelf, the docket logic/oral_triage/standing_docket_2026-10-14.md: Mishnah Bava Kamma 4:5
+(the slave gored: thirty sela to the master, whether worth a maneh or a dinar), 8:1 (the five indemnities), 8:3 (the Hebrew slave: all but the
+loss of time while he is his; the Canaanite slave of others: all five; R. Yehuda: slaves have no humiliation), 8:4 (deaf-mute, imbecile, minor:
+their injurer liable, they exempt; the slave and the woman: their injurer liable, they exempt — but pay AFTER A TIME, the woman divorced, the slave
+freed), 8:5 (his own Canaanite slave: exempt from all), 9:9 (robbed his father, swore, he died: the principal and the fifth to HIS SONS OR HIS
+BROTHERS), 9:11 (robbed the convert, swore, he died: to the priests and the guilt offering to the altar — Num 5:8 quoted), 9:12 (given to the men
+of the watch: the heirs cannot reclaim); Mishnah Ketubot 4:1 (the na'arah enticed: her humiliation, blemish and fine HER FATHER'S, the pain hers
+when ravished; stood in court before the father died — the father's; the father died — the brothers'; not in time — her own; the same at her
+coming of age; R. Shimon: collection, not standing, fixes it), 4:2 (betrothed and divorced or widowed: the ketubah his; married off: hers;
+R. Yehuda: the first his), 4:4 (the father's rights over his daughter: her betrothal, her finds, her handiwork, her vows, her writ; no produce;
+when she marries the husband exceeds him — produce, food, ransom, burial), 6:1 (the wife's finds and handiwork her husband's; her inheritance's
+produce his; her humiliation and blemish HERS; R. Yehuda b. Beteira: hidden two parts hers, visible two parts his). THE SPINE: the Mekhilta on
+Exod 21:23 row 8 (payment for the wife's injury and for the fetuses REVERTS TO THE HUSBAND), row 9 (not as much as he likes — by the judges),
+row 4 (liable only to the impregnator); on 21:32 rows 1-3 (thirty fixed, for lenity and for severity; a Canaanite slave — for an Israelite's the
+money would go to HIS HEIRS; whether a man or a woman; the ox stoned whether his or another's); on 22:15 rows 1-5 and 22:16 rows 1-3 (the enticed
+girl in her father's jurisdiction; the father imposes the mohar; one without a father refuses for herself; fifty by the identity of "money" with
+Deut 22:29); Sifrei Bamidbar 2:1 (R. Yoshiyah: "a man or a woman" — a woman equal to a man for all damages in the Torah), 3:1 ("and give it to him
+against whom he was guilty" — to him, to his agent, TO THE COURT'S AGENT AND TO THE HEIR), 4:1 (R. Yishmael: is there a man in Israel without a
+redeemer? the convert who died; R. Natan: a woman too; the money, not the offering; the men of the watch), 4:2-4 (the priest-thief keeps nothing;
+the heirs exempt when he died before bringing; the watch keeps what it was given).
+
+THE FUNCTION. ONE cold function in a new runner World/step9/cold_run_standing.py — `standing(case, data)`: the party's kind (free_man, free_woman,
+hebrew_slave, canaanite_slave, wife, naarah — a girl in her father's house, bogeret — come of age, dead_man, dead_convert, deaf_mute / imbecile /
+minor), the claim (body — damage, pain, healing, loss_of_time, humiliation; fetus; fine; bride_price; finds; handiwork; ketubah; restitution), the
+relation facts (master, husband, father, survivors) and the moment flags (own_slave, father_dead, matured, married, divorced, freed,
+before_judgment); the output THE HOLDER — self | master | husband | father | brothers | heirs (the ladder CALLED from
+cold_run_zelophehad.inheritance_order) | priest (CALLED from cold_run_naso.restitution — the convert) | exempt — with its effect and the provenance
+trail (INK / MOVE / DATA / IMPORT), graded cell by cell against the rows under the honest-pairing guard. THE LIVE HELPER `holder_of(world, party,
+claim, event)`: the party's statuses on the ledger first (belongs_to_the_master, under_her_husband, in_her_fathers_house; goes_free ends the
+master's), then the event's own relation fields, then — where the relation is known by rule but the holder unnamed — a DERIVED id
+('the-master-of-<party>'), the path printed on the write. THE DAEMON `law_standing(event, world)`: watches the relation-making kinds already on
+the register and writes the STATUSES on the dependent — acquire_hebrew_slave, brother_sold_as_slave, daughter_sold, slave_bought ->
+belongs_to_the_master (value the master); married, daughters_married, priest_married -> under_her_husband (value the husband). The na'arah's
+in_her_fathers_house is written at the claim from the case's own `father` (the tape carries no "a daughter born to X" kind). installed_by: boot
+(the relations stand from Genesis; no institution); given_at: Exod 21:32. The fence kept: the daemon writes the ledger and emits nothing.
+
+THE EFFECTS registered (effect_vocabulary.yaml; the ink's own words with their English; due_to_priest and exempt EXIST): belongs_to_the_master
+(status; Exod 21:21, 21:4), under_her_husband (status; Num 5:29), in_her_fathers_house (status; Num 30:17), due_to_the_master (the route; Exod
+21:32), due_to_the_husband (Exod 21:22), due_to_the_father (Deut 22:29; Exod 22:16), due_to_the_heirs (Num 5:8 the redeemer; Sifrei 3:1 the heir;
+Mishnah Bava Kamma 9:9 the sons or the brothers), due_to_herself (Mishnah Ketubot 4:1 שֶׁל עַצְמָהּ "her own" — the tradition's words at the slot
+the ink leaves; Num 5:7 the one wronged), pays_after_a_time (Mishnah Bava Kamma 8:4 מְשַׁלְּמִין לְאַחַר זְמָן "they pay after a time" — a debit
+held open till freed or divorced; the ink leaves the slot).
+
+THE LAWS CHANGED — two, the census's section C: world_engine.law_goring_ox, the slave branch's counterparty from event['victim'] to
+holder_of(world, victim, 'body', event) (the import of cold_run_standing inside the branch, at the call — the engine is the runners' import);
+cold_run_naso.law_naso, theft_confessed_case's counterparty from event.get('victim') to holder_of(world, victim, 'restitution', event) when the
+event says the victim died. THE SCENES RETYPED: cold_run_mishpatim's slave goring — a slave_bought line (the-master, whom the-slave: what the case
+presupposes) before it, victim 'the-slave', victim_kind slave; cold_run_naso's robbed father — victim 'the-father', died True, survivors {son: True};
+the token the-heirs gone. Both scene tuples are PREDICTED UNCHANGED (neither counts a counterparty); the ledgers' counterparties move — the fixed sum
+lands on the-master read from the slave's ledger, the restitution on the son by the ladder.
+
+THE DATA ROWS (the tradition's recorded alternatives; the running value first): slaves_humiliation (the sages: paid | R. Yehuda: none — Bava Kamma
+8:3); wifes_injury_split (the first tanna: hers | R. Yehuda b. Beteira: hidden two parts hers, visible two parts his — Ketubot 6:1); betrothal_ketubah
+(the first tanna: the father's | R. Yehuda: the first his — Ketubot 4:2); fine_fixed_at (the first tanna: standing in court | R. Shimon: collection —
+Ketubot 4:1). Coming of age is an INPUT FLAG (`matured`), never an age: no verse gives one.
+
+THE DEPENDENCY: the span [[Exod,21,22,22],[Exod,21,32,32],[Exod,22,15,16],[Num,5,7,8],[Deut,22,28,29]] — seats inside other runners' spans, the
+first cross-cutting function with a declared span; the gate's demands dispositioned as they print (the guilt-offering token at Num 5:7-8 VIA naso;
+the shekel a PARAMETER). Edges: standing -> zelophehad CALL (reference — Num 27:8-11 the inheritance; carries verdict); standing -> naso CALL
+(reference — Num 5:8 names the priest; carries verdict); the callees' REVERSE rows as the gate demands.
+
+THE PROBES — World/step9/standing_probes.py, written now, to FAIL against the unchanged engine, then PASS, added to gates_chain.sh's PROBES:
+S1 the nine effects registered, each with Hebrew and English; S2 law_standing declared, its watches equal to its body (the daemon gate's parse);
+S3 a slave bought then gored — the fixed sum's counterparty the master, READ FROM THE SLAVE'S LEDGER, never typed; S4 a slave gored with no master on
+the ledger — the derived holder and the path printed; S5 a free man wronged — himself; S6 the robbed father dead with a son — the son by the ladder;
+S7 the convert dead — the priest, naso called; S8 a wife married then struck pregnant — the fine's holder her husband from the ledger; S9 the
+na'arah's fine — the father; the father dead before judgment — the brothers; matured before judgment — herself; S10 the slave as injurer —
+pays_after_a_time, open till freed.
+
+NOT IN SCOPE (named so it cannot slip): the levir (cold_run_family and sanctions hold the bond), the redeemer's ladder for a sold field (yovel), the
+father's and the husband's annulment of vows (cold_run_vows), cold_run_mishpatim_2's pregnant_woman_struck (its husband field is the text's own
+party at its seat; left, with the thirty-eight other typed relation counterparties of the census's section B — each the text's own named party;
+the function serves the two hand-resolved scenes and every case to come).
+
+THE GATES EXPECTED: the tape's RUN tuple MOVES — the statuses the daemon writes on the main tape (married 18, daughters_married 1, slave_bought 1
+on the tape today — about twenty writes; the daemons-fired count one more) — RETYPED FROM THE PRINT, never guessed; the ten checkpoints predicted
+unchanged; the journal gate green (the replay deterministic); the register gate untouched (no receipt seat moves); the sweep whole (the engine moved,
+every runner re-graded); THE CHAIN launched at RUN B's end, its summary read once by THE TAIL.
+
+## THE STANDING FUNCTION — AS BUILT (2026-10-14, RUN B; the owner after the compaction: "reread and continue")
+
+THE RESULT. World/step9/cold_run_standing.py COMPILES — 47/47 cells against the docket's rows (pure ink 4, named moves 43, data 0: every cell past
+the first reads a Mishnah or Mekhilta row — the ink names the party, the tradition the moment and the fork), the guard 47 (the hand had typed 44;
+the guard's own count retyped), 22 token probes fired. standing_probes.py 10/10 (0/10 against the unchanged engine at RUN A). The nine effects in
+effect_vocabulary.yaml; law_standing declared and parsed equal (six watches); the daemon gate GREEN — 85 daemons, 621 functions, standing.standing
+WRAPPED by law_standing (the shared effects due_to_the_master and the statuses the cells name); the dependency gate GREEN — the span of five seats
+declared, the edges standing -> zelophehad CALL, standing -> naso CALL, naso -> standing CALL, mishpatim -> standing CALL, sequence -> standing CALL,
+and the gate's six demands dispositioned as they printed (tzav and vayikra5 VIA naso; chatat FALSE — חַטָּאתָם "their sin" the noun; incense_shekel
+PARAMETER — the shekel the thirty's unit; lev24 FALSE — תַּחַת אֲשֶׁר עִנָּהּ "because he humbled her", the preposition; family FALSE as to this span —
+the verses read for the father, not the wife-taking; the AS-WHEN pointer at 21:22 PARAMETER as mishpatim's). THE TWO LAWS CHANGED: law_goring_ox's
+slave branch and law_naso's dead victim take the counterparty from holder_of. THE TWO SCENES RETYPED and both tuples UNMOVED as predicted — mishpatim
+24/24, naso 301/301 (naso's moved once at the first run, 27 -> 28 entities: holder_of had CREATED the dead father's entity by asking for his ledger;
+the helper is now a LOOKUP that creates nothing, and the count stands at 27). The tape run launched at this run's end (its print is the RUN tuple's
+source — the TAIL retypes RUN and PREVIOUS_RUN from it, then launches the chain whole with `standing` in PROBES).
+
+THE DEPARTURES FROM THE DESIGN (each read, none guessed):
+1. THE IMPORTS AT THE CALL, never at the module. The design put `import cold_run_zelophehad` at the runner's top. The first import raised: this
+   runner is imported by the engine's goring-ox law, by naso's law and by mishpatim's scene — zelophehad imports family, family's self-check runs
+   incense_shekel's scene, that reaches mishpatim, and mishpatim's scene asked for ST.law_standing from a module half-built. The ladder (ZL.heir_of)
+   and the convert's cell (NS.restitution) are imported inside the functions that call them; the dependency gate reads a function-level import as a
+   live edge (edges_of: `^\s*import cold_run_x`), so the two CALL edges stand.
+2. priest_married DROPPED from the watches. The priest's case rows name the wife by CLASS (her: widow / divorcee), not by id — no party to write
+   under_her_husband on. Six watches, not seven. Declared in daemon_dispositions.yaml's comment.
+3. THE LOOKUP. holder_of reads world.entities.get(...) — the question creates no entity (the naso scene's count read at the first run).
+4. THE SCENE'S TOKEN. The design wrote "a slave_bought line (the-master, whom the-slave)" into mishpatim's scene; the-slave there is the Kiddushin
+   slave, acquired in year 1 and GONE FREE in year 3 by the buy-out — buying him again in year 4 would have run belongs -> goes_free -> belongs on one
+   ledger. The gored slave is a second party, the-gored-slave, bought by the-master in year 4 (slave_kind canaanite — Exod 21:32's slave per the
+   Mekhilta on 21:32 row 1). The tuple counts the-slave's term_clock / pays / goes_free and reuben's thirty: unmoved.
+5. THE HEBREW SLAVE GORED. Not in the design's cells: the Mekhilta on 21:32 row 1 ("for an Israelite the money would go to HIS HEIRS") makes the
+   slave's KIND a branch — the status entry carries slave_kind (hebrew_slave from acquire_hebrew_slave / brother_sold_as_slave / daughter_sold,
+   canaanite_slave from slave_bought), and a Hebrew slave killed routes to his heirs by the ladder; the Canaanite's thirty to the master.
+6. THE FREE MAN'S EFFECT. "himself" carries FX.NONE, not a route: the one wronged is the ink's own party at its seat (Num 5:7) — no routing entry;
+   due_to_herself is written where the tradition's own row names "her own" (Ketubot 4:1, 6:1; Sifrei 2:1 the woman equal). The thirty-eight typed
+   relation counterparties of the census's section B stand on the same ground.
+7. THE WIFE'S CLAIMS SPLIT BY ROW. The design listed "body" as one claim; the rows split it — the fetus, the healing, the pain and the loss of time
+   to the husband (the Mekhilta on 21:23 row 8), her humiliation and her blemish hers (Ketubot 6:1, the first tanna; the split under R. Yehuda b.
+   Beteira with a `visible` flag). The injurer's claims unchanged (Bava Kamma 8:4).
+
+THE GATES EXPECTED AT THE TAIL: the tape's RUN tuple MOVES by the daemon's status writes on the main tape (eighteen married lines each with a
+husband field, the daughters' marriage, Joseph's sale — twenty writes; the daemons-fired count one more) — RETYPED FROM THE PRINT; the ten checkpoints
+read from the print (a status added to a wife's ledger may move a checkpoint's slice — read, never guessed); the journal gate green; the register gate
+untouched; the sweep whole.
+
+THE TAPE READ (20:41): 178.7 s for the whole tape (the (source, kind) index of 2026-10-09; the third pass's two hours gone). RUN moved EXACTLY as
+predicted — writes 2089 -> 2109 (WATCH law_standing seen 1456, fired 20 on married, daughters_married, slave_bought), daemons fired 52 -> 53; THE REST
+2074 -> 2094, 51 -> 52; every other count unmoved; every checkpoint's verdict MATCH (the wives' new status moved no checkpoint slice). RUN and
+PREVIOUS_RUN retyped from the print; the tape again on the literal: 10/10 in 177.6 s. THE CHAIN launched whole at 20:41 to
+World/step9/forms_numbers_walk/chain_standing_function_2026-10-14/ — its SUMMARY the TAIL's one read.
+
+THE CHAIN'S FIRST PASS STALLED (2026-10-15, read the morning after; the owner: "I think I took the computer off line before the background
+finished"): not the machine — the tape PASS at 20:44, the thirteen probe suites all ended by 20:55, and the chain sat eleven hours with no process
+running. The probes step's bare `wait` waited for every background child of the shell, the caffeinate holder (THE SLEEPING MAC, 2026-10-09) among
+them — and the holder waits for the shell to exit. The fourth pass ran --from positions and never reached that wait; this was the first full pass
+with the holder. FIXED in gates_chain.sh: the holder started from a subshell, the probes step waiting on its own pids. ONE PROBE MISS read from its
+print: installation I5, 'real file: 85 daemons' against the probe's 84 typed by hand — retyped 84 -> 85 with the dated note; 8/8 alone. The other
+twelve suites PASS (standing 10/10; ink_cache 8/8, the cached load 84 s against the full 476 s). THE SECOND PASS launched whole at 08:31 to
+World/step9/forms_numbers_walk/chain_standing_function_2026-10-15_second/; its SUMMARY the TAIL's one read. LESSON: a bare `wait` waits for every
+child of the shell — a holder launched from the shell itself deadlocks the first step that waits.
+
+THE CHAIN READ (2026-10-15, 11:32 — the second pass, twelve steps ALL GREEN; every number below from World/step9/forms_numbers_walk/chain_standing_function_2026-10-15_second/SUMMARY.txt and
+the step prints, none recited): the tape 188 s, 10/10 checkpoints (WATCH law_standing seen 1456, fired 20 on married, daughters_married,
+slave_bought — the retyped literal); the thirteen probe suites 654 s — census 224/224, installation 8/8 (I5's count 85 from the print),
+readback 51/51, register 7/7, clock 22/22, sequence 4/4, view 6/6, population 9/9, journal 7/7, cursor 6/6, large_letter 6/6, ink_cache 8/8,
+standing 10/10; the daemon gate 5 s (85 daemons, 621 functions); the dependency gate 3 s (1013 edges, 232 pointers on file); the build 63 s ALL
+GREEN; the journal gate 201 s GREEN (12 kinds, 10084 rows in the index); the register gate 3 s DECLARED 98, DEBT 0, FAILS 0; the positions
+7609 s — 361 checkpoints over 175 pauses by four workers, 62 at pause 0, the last fall at pause 174 (Deut 34:10), none NOT YET (22b's shape
+unmoved — the wives' new status moved no fall); the checkpoint probes 1101 s 7/7; the stamp 9 sources; the sweep 1031 s FULL of 80 — 79/79
+runners, 7819 graded cells (cold_run_standing.py 47/47 in 35.0 s; mishpatim 24/24; naso 274/274 — the sweep's score line, as in the third
+pass of 2026-10-08); the unmoved check GREEN. No new move KIND for MOVE_CATALOG.md: the runner's 42 moves are the Mishnah's rows (Ketubot 19,
+Bava Kamma 11), the spine's readings (the Mekhilta 7, Sifrei Bamidbar 2) and three live calls (M-07: heir_of twice, restitution once). The
+docket carried no named middah; MIDDOT.md untouched.
+
+⚠ THE LESSONS OF THE STANDING SITTING: (1) a cross-cutting runner imports its callees AT THE CALL — a module-top import closed a circle
+(zelophehad -> family -> incense_shekel's scene -> mishpatim's scene -> the half-built standing module); the dependency gate still reads the
+function-level import as a live edge. (2) a reader LOOKS UP an entity (world.entities.get over the registry) and never calls World.entity(),
+which CREATES — the first version added the dead father to naso's scene count. (3) a probe's hand-typed count (I5's 84 daemons) moves with
+every new daemon — read the print, retype, date the note. (4) a bare `wait` waits for every background child of the shell: a holder
+launched from the shell deadlocks the first step that waits (eleven hours lost). (5) the scene's token is the text's own party at its seat —
+the-gored-slave, not the-slave who went free in year 3. (6) a watch can only write where the party has an id — priest_married names the wife
+by class and was dropped from the daemon's watches. (7) the Mekhilta's row on 21:32 decides a kind (the Hebrew slave's master too), so the
+kind rides on the status entry (slave_kind), not in the function's arguments.
+
+NEXT, ON HIS WORD: the 38 typed relation counterparties the census found (husband 16, owner 12, father 8, master 1, levir 1 after the two
+scenes) — read as the text's own named parties at their seats, a reading not a verified result; a pass over them when he says; the levir
+(Deut 25:5-10); the vows a father or husband annuls (Num 30 — in_her_fathers_house registered, written by no daemon yet); the sold field's
+redeemer ladder (Lev 25); mishpatim_2's pregnant_woman_struck reading holder_of. THE FORMS: the two chain folders (the first with
+tape_first.out, tape_second.out and the thirteen probe prints; the second ALL GREEN). THE COMMIT on his word — nothing committed since 9921a86.

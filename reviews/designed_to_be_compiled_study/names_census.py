@@ -5,6 +5,8 @@ shelf, Data/strongs_hebrew_dictionary.json (to gloss root numbers), the tape's s
 Claim under test (the public site): a name once given is permanent; a renaming retires the old name inside the
 verse that renames; names are stable designators. HAND marks a sort done by reading."""
 import sqlite3, re, json, collections, subprocess
+import importlib.util as _ilu, os as _os
+_hf_spec=_ilu.spec_from_file_location('hebrew_first', _os.path.join(_os.path.dirname(_os.path.abspath(__file__)),'hebrew_first.py')); hebrew_first=_ilu.module_from_spec(_hf_spec); _hf_spec.loader.exec_module(hebrew_first)
 T=['Gen','Exod','Lev','Num','Deut']; EN={'Gen':'Genesis','Exod':'Exodus','Lev':'Leviticus','Num':'Numbers','Deut':'Deuteronomy'}
 c=sqlite3.connect('file:Data/tanakh.sqlite?mode=ro', uri=True)
 ORDER={}
@@ -60,6 +62,9 @@ def A_writes():
         b,ch,v=V[vid]; r='%s %d:%d'%(b,ch,v)
         if r not in k2: unsorted.append(r)
     print('   HAND kinds:', {kd:len(v) for kd,v in KIND.items()}, '| sum', sum(len(v) for v in KIND.values()), '| unsorted:', unsorted)
+    print('   THE 82, HEBREW FIRST (every word glossed), the kind, then the English edition — the sort is made from the Hebrew (the owner\'s rule, 2026-10-07):')
+    for vid in nam:
+        b,ch,v=V[vid]; r='%s %d:%d'%(b,ch,v); print('     %s [%s]\n       HE: %s\n       EN: %s' % (r, k2.get(r,'?'), hebrew_first.verse_hebrew(b,ch,v), hebrew_first.verse_english(b,ch,v)[:140]))
     EXTRA={  # HAND: naming acts phrased without the word "name" (found by the "called it / the place / them" print)
      'Gen 1:5':'God calls the light Day and the darkness Night (two writes)','Gen 1:8':'the firmament, Heaven','Gen 1:10':'the dry land, Earth; the waters, Seas (two writes)',
      'Gen 2:23':'she shall be called Woman','Gen 16:14':'the well, Beer-lahai-roi ("the well of the Living One who sees me")','Gen 21:31':'that place, Beer-sheba','Gen 26:33':'the well Shibah; the city Beer-sheba',

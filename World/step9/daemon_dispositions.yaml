@@ -1965,6 +1965,23 @@ daemons:
       wrestled: [thigh_dislocated]
       believed: []   # O8 S4: the close of visitation_promised on the exodus story's believed at Exod 4:31 — by seat, no write (CJ7)
       bones_taken: []   # O8 S4: the close of bones_oath on the exodus story's bones_taken at Exod 13:19 — by seat, no write (CJ7)
+  # ---- THE STANDING FUNCTION (2026-10-14; THE_LOOP.md "THE STANDING FUNCTION — the design"): the one cross-cutting daemon — it writes the
+  # relation STATUSES on the dependent party at the relation-making lines already on the register; the laws read them at the claim through
+  # cold_run_standing.holder_of (world_engine.law_goring_ox's slave branch, cold_run_naso.law_naso's dead victim). The fence kept: it emits nothing.
+  # priest_married left out of the watches (a departure from the design, recorded): the priest's case rows name the wife by CLASS (her: widow /
+  # divorcee), not by id — no party to write on. in_her_fathers_house is read at the claim from the case's own father (no birth kind on the tape).
+  law_standing:
+    file: cold_run_standing.py
+    wraps: standing
+    given_at: Exod 21:32
+    installed_by: boot   # the relations stand from Genesis (Gen 4:19 the first marriage line on the tape) — no institution; a law given at its verse
+    watches:
+      acquire_hebrew_slave: [belongs_to_the_master]      # Exod 21:2: the Hebrew slave bought — the master's (slave_kind hebrew_slave on the entry)
+      brother_sold_as_slave: [belongs_to_the_master]     # Lev 25:39, 25:47: the brother sold — the master's until the jubilee or the redemption
+      daughter_sold: [belongs_to_the_master]             # Exod 21:7: the daughter sold as a maidservant — the master's (a Hebrew maidservant)
+      slave_bought: [belongs_to_the_master]              # Gen 39:1: Joseph bought by Potiphar — the one slave_bought line on the main tape
+      married: [under_her_husband]                       # Gen 4:19 and the marriage lines (eighteen on the main tape) — the husband's
+      daughters_married: [under_her_husband]             # Num 36:11: the daughters of Zelophehad — 'the sons of their uncles', the text's own naming by relation
 functions:
   calendar:
     sabbatical: {status: WRAPPED, by: law_calendar}
@@ -2664,5 +2681,7 @@ functions:
     mourning: {status: WRAPPED, by: law_joseph}
     coffin: {status: WRAPPED, by: law_joseph}
     seventy: {status: WRAPPED, by: law_joseph}
+  standing:   # THE STANDING FUNCTION (2026-10-14)
+    standing: {status: WRAPPED, by: law_standing}
 unfired: {}
 unconsumed: {}

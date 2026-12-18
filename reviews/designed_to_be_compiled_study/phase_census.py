@@ -5,6 +5,8 @@ cessation suspending the servant's release). In the Torah the switch is a family
 the LORD brings you into the land," "when you cross the Jordan," "when the LORD enlarges your border," "when He gives you rest."
 Counts, read-only over Data/tanakh.sqlite with the JPS 1917 English; the hand sort (HAND) marks each hit GATE (opens a law) or not."""
 import sqlite3, re, json, collections
+import importlib.util as _ilu, os as _os
+_hf_spec=_ilu.spec_from_file_location('hebrew_first', _os.path.join(_os.path.dirname(_os.path.abspath(__file__)),'hebrew_first.py')); hebrew_first=_ilu.module_from_spec(_hf_spec); _hf_spec.loader.exec_module(hebrew_first)
 T=['Gen','Exod','Lev','Num','Deut']; EN={'Gen':'Genesis','Exod':'Exodus','Lev':'Leviticus','Num':'Numbers','Deut':'Deuteronomy'}
 c=sqlite3.connect('file:Data/tanakh.sqlite?mode=ro', uri=True)
 V={}; W=collections.defaultdict(list)
@@ -49,12 +51,13 @@ def A_gates():
      'Lev 14:34':'the plague in a house','Lev 19:23':'the fruit trees\' first three years','Lev 23:10':'the sheaf of the first fruits (the omer)','Lev 25:2':'the land\'s sabbath, the jubilee count',
      'Num 15:2':'the libations with the offerings','Num 15:18':'the first of your dough','Num 33:51':'drive out the inhabitants; the altars destroyed','Num 34:2':'the borders of the inheritance','Num 35:10':'the cities of refuge',
      'Deut 6:10':'the warning against forgetting','Deut 7:1':'the seven nations: no covenant, no mercy','Deut 11:29':'the blessing on Gerizim and the curse on Ebal','Deut 12:10':'the central place, the rest from enemies','Deut 12:20':'slaughter of desire within your gates (the camp rule lifted)','Deut 12:29':'not after their gods',
-     'Deut 17:14':'the king','Deut 18:9':'no diviner or necromancer','Deut 19:1':'the three cities of refuge in Canaan','Deut 19:8':'three more cities when the border is enlarged','Deut 25:19':'blot out Amalek','Deut 26:1':'the first fruits and their declaration','Deut 27:2':'the stones on crossing the Jordan','Deut 27:3':'the law written on the stones','Deut 27:4':'the stones on Mount Ebal','Deut 27:12':'the tribes on the two mountains','Deut 31:3':'the LORD goes over before you','Deut 30:5':'the return from exile',
+     'Deut 11:31':'the whole law code of chapters 12-26 — "since you are crossing the Jordan ... you shall keep all the statutes" (11:31-32; 12:1 "in the land") — added at the Hebrew-first review of 2026-10-07','Deut 17:14':'the king','Deut 18:9':'no diviner or necromancer','Deut 19:1':'the three cities of refuge in Canaan','Deut 19:8':'three more cities when the border is enlarged','Deut 25:19':'blot out Amalek','Deut 26:1':'the first fruits and their declaration','Deut 27:2':'the stones on crossing the Jordan','Deut 27:3':'the law written on the stones','Deut 27:4':'the stones on Mount Ebal','Deut 27:12':'the tribes on the two mountains','Deut 31:3':'the LORD goes over before you','Deut 30:5':'the return from exile',
     }
     gates=[]; not_gates=[]
     for vid in sorted(fam, key=key):
         b,ch,v=V[vid]; r='%s %d:%d'%(b,ch,v); g=GATE.get(r)
         print('   %-18s %-42s %s | %s' % (ref(vid), '+'.join(fam[vid]), ('GATE -> '+g) if g else 'not a gate (story or speech)', eng(b,ch,v)[:110]))
+        print('      HE: %s' % hebrew_first.verse_hebrew(b,ch,v)[:520])
         (gates if g else not_gates).append(vid)
     print('   hits: %d | GATES (open a law): %d | not gates: %d | by book, gates: %s' % (len(fam), len(gates), len(not_gates), dict(collections.Counter(EN[V[k][0]] for k in gates))))
     print('   formulas among the gates:', dict(collections.Counter(t for k in gates for t in fam[k])))

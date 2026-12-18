@@ -573,7 +573,7 @@ class World:
             setting, fields = installation.get('setting'), installation.get('fields')
         else:
             setting, fields = (None if installation is True else installation), None
-        setting = setting or INSTALL_PARAMS['installation_setting']['value']
+        setting = setting or os.environ.get('INSTALLATION_SETTING') or INSTALL_PARAMS['installation_setting']['value']   # INSTALLATION_SETTING in the environment runs a tape under another recorded setting without moving the registry's running value (the owner's rule's measurement, 2026-10-07)
         if setting not in INSTALL_PARAMS['installation_setting']['settings']:
             raise SystemExit('INSTALLATION: setting %r is not a recorded setting of installation_setting (%s)'
                              % (setting, ', '.join(INSTALL_PARAMS['installation_setting']['settings'])))
@@ -612,29 +612,42 @@ class World:
     def not_in_force(self, name, event):
         """the question asked before a daemon is called: None when in force, else (why, needs) — not_given when the run's position
         in the text has not reached the law's given_at; not_in_force when the act's institution carries no in_force entry for that
-        act AND no institution carries a rule_installed entry naming this daemon (installation BY A CASE EVENT, D5/D6). boot and
-        pending are always in force (pending behaves as boot and is counted as debt, D2)."""
+        act AND no institution carries a rule_installed entry naming this daemon (installation BY A CASE EVENT, D5/D6) AND — under
+        `standing` only, for a case-born act — the act's institution carries no rule_installed entry written in the law's own
+        given_at chapter (THE THIRD PATH, 2026-10-08). boot and pending are always in force (pending behaves as boot and is
+        counted as debt, D2)."""
         f = self.installation['fields'].get(name)
         if f is None:
             raise SystemExit('INSTALLATION: daemon %s is registered on an installation world but declares no fields' % name)
         by = f['installed_by']
         if by in INSTALL_VALUES:
             return None
-        g = verse_key(f['given_at'])
-        if self._verse_reached is None or g > self._verse_reached:
-            return ('not_given', f['given_at'])
+        if self.installation['setting'] != 'standing':      # THE OWNER'S RULE (2026-10-07): under `standing` the law is loaded from creation — only its institution is asked for
+            g = verse_key(f['given_at'])
+            if self._verse_reached is None or g > self._verse_reached:
+                return ('not_given', f['given_at'])
         row = INSTALLING_ACTS[by]
-        ent = self.entities.get(self._registry.get(row['entity'], row['entity']))
-        if ent is not None and any(e['effect'] == 'in_force' and e.get('value') == by for e in ent.ledger):
+        act_ent = self.entities.get(self._registry.get(row['entity'], row['entity']))
+        if act_ent is not None and any(e['effect'] == 'in_force' and e.get('value') == by for e in act_ent.ledger):
             return None
         for r in INSTALLING_ACTS.values():
             ent = self.entities.get(self._registry.get(r['entity'], r['entity']))
             if ent is not None and any(e['effect'] == 'rule_installed' and e.get('value') == name for e in ent.ledger):
                 return None
+        if self.installation['setting'] == 'standing' and row.get('case_born') and act_ent is not None:
+            # THE THIRD PATH (2026-10-08; the chain's first pass under `standing`, cursor probe K6 red): a CASE-BORN law waits for its
+            # act's OUTPUT AT ITS OWN CASE and for nothing else (the owner's rule, 2026-10-07) — a rule_installed entry on the act's
+            # institution written in the law's given_at chapter, WHATEVER THE ENTRY NAMES. The wood-gatherer's sentence (Num 15:35)
+            # names the Sabbath law's death-mode cell, law_sabbath:death_run, not the procedure daemon law_mekoshesh that declares
+            # itself installed by that act: by name alone (the second path, D5/D6) the daemon was never in force on the whole tape
+            # (seen 0, skipped 1456 — chain_standing_2026-10-08/tape.out). Under from_event the second path stands as designed.
+            g = verse_key(f['given_at'])
+            if g is not None and any(e['effect'] == 'rule_installed' and (verse_key(e.get('case_source')) or (None, None, None))[:2] == g[:2] for e in act_ent.ledger):
+                return None
         return ('not_in_force', by)
 
     def skips(self):
-        """every daemon's skipped count under the from_event setting (zero everywhere under boot)"""
+        """every daemon's skipped count under the from_event or standing setting (zero everywhere under boot)"""
         return collections.OrderedDict((n, w.get('skipped', 0)) for n, w in self.watch.items())
 
     # -- construct 3: dispatch — every law fires, unasked -------------
@@ -673,7 +686,7 @@ class World:
                 if self.installation is not None:      # THE LOOP step 3 INSTALLATION (2026-09-09): THE DISPATCH GATE — at the call, never at registration
                     why = self.not_in_force(name, event)
                     if why is not None:
-                        if self.installation['setting'] == 'from_event':
+                        if self.installation['setting'] in ('from_event', 'standing'):
                             self.log.append(('SKIP', self.clock.day, {'daemon': name, 'kind': event['kind'], 'subject': event.get('subject'),
                                                                       'case_source': event.get('case_source'), 'why': why[0], 'needs': why[1]}))
                             w['skipped'] += 1
@@ -977,15 +990,20 @@ def law_goring_ox(event, world):
     if event.get('victim_kind') == 'slave':
         # W1 (2026-09-07): Exod 21:32 "if the ox gores a slave or a maidservant:
         # thirty shekels of silver he shall give to his master, and the ox shall
-        # be stoned" — the fixed sum the Mishnah repeats (Bava Kamma 4:5); the
-        # victim party on the tape is the slave's master, who is paid
+        # be stoned" — the fixed sum the Mishnah repeats (Bava Kamma 4:5).
+        # THE STANDING FUNCTION (2026-10-14; THE_LOOP.md "THE STANDING FUNCTION — the design"): the victim party on the tape
+        # is THE SLAVE; who is paid is read from the slave's ledger (belongs_to_the_master, written by cold_run_standing.law_standing
+        # at the relation line), else derived and printed — never typed into the victim slot (the census's section C). The import
+        # at the call: the engine is the runners' import.
+        import cold_run_standing as _ST
+        holder, _route, _path = _ST.holder_of(world, event['victim'], 'body', event)
         out.append({'effect': 'stoned', 'subject': event['ox'],
                     'counterparty': None, 'amount': None, 'due': None,
                     'source_law': 'F3 30-SHEKELS [INK 21:32 "and the ox shall be stoned"]',
                     'case_source': event['case_source']})
         out.append({'effect': 'gives_fixed_sum', 'subject': event['owner'],
-                    'counterparty': event['victim'], 'amount': 30, 'due': None,
-                    'source_law': 'F3 30-SHEKELS [INK 21:32 thirty shekels to his master]',
+                    'counterparty': holder, 'amount': 30, 'due': None,
+                    'source_law': 'F3 30-SHEKELS [INK 21:32 thirty shekels to his master — the holder by cold_run_standing.holder_of: %s]' % _path,
                     'case_source': event['case_source']})
         return out
     if ox.status.get('forewarned'):

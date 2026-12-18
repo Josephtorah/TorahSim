@@ -82,6 +82,13 @@ def index_sqlite(db_path, segment_paths):
     # THE LOOP step 2's remainder (2026-09-09; World/step9/THE_LOOP.md): the events table carries each row's SOURCE — the segment
     # header's own field, read where the header line was discarded — so the four run worlds' rows are told apart and the
     # appended segments of step 4 (D9) have their name; the four run views (World/journal/run_views.sql) are created over it
+    # THE (source, kind) INDEX (2026-10-09; the gates chain's third pass under the `standing` installation setting, the sweep red:
+    # five Deuteronomy runners past run_cold_all's 2400 s bound). THE READING: under `standing` every call of a law not yet in force
+    # is a SKIP line of the journal (41,563 on one run of the tape — 168,290 run.skip rows, 80% of this table); the runners' helper
+    # count_scan asks the busiest source of run_ledger, whose LEFT JOIN of the close rows walked idx_source — every row of the
+    # source, the skip rows with them — 44.6 s a call against 11.2 s without the skip rows (the A/B on a scratch copy), called 27 to
+    # 44 times per runner. With this index the join reaches the close rows alone: 0.4 s with the skip rows present. The rows are
+    # untouched (the journal gate's audit and the unmoved check compare rows, never indexes).
     c.executescript("""
     DROP TABLE IF EXISTS events;
     CREATE TABLE events(seq INT, op INT, layer TEXT, kind TEXT, subj TEXT,
@@ -90,6 +97,7 @@ def index_sqlite(db_path, segment_paths):
     CREATE INDEX idx_subj ON events(subj);
     CREATE INDEX idx_op ON events(op);
     CREATE INDEX idx_source ON events(source);
+    CREATE INDEX idx_source_kind ON events(source, kind);
     """)
     n = 0
     for path in segment_paths:

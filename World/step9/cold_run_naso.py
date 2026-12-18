@@ -1122,7 +1122,12 @@ def law_naso(event, world):
         return [W[x] for x in e if x != FX.NONE]
     if k == 'theft_confessed_case':
         v, e, _ = restitution({'ask': event['ask'], 'value': event.get('value', 100), 'swore_on_fifth': event.get('swore_on_fifth', False)}, DATA)
-        cp = 'the-priest' if event['ask'] == 'proselyte_dead' else event.get('victim'); L = 'F3 [%s]' % v
+        if event.get('died'):                                   # THE STANDING FUNCTION (2026-10-14): the one wronged died — who receives is READ, never typed (the heir by the ladder, the priest for the convert); the import at the call
+            import cold_run_standing as ST
+            cp = ST.holder_of(world, event.get('victim'), 'restitution', event)[0]
+        else:
+            cp = 'the-priest' if event['ask'] == 'proselyte_dead' else event.get('victim')
+        L = 'F3 [%s]' % v
         W = {'guilt_acknowledged': E_('guilt_acknowledged', event['person'], cp=cp, value=v, law=L), 'pays': E_('pays', event['person'], cp=cp, amount=event.get('value'), value=v, law=L),
              'adds_fifth': E_('adds_fifth', event['person'], cp=cp, value=v, law=L), 'due_to_priest': E_('due_to_priest', event['person'], cp=cp, value=v, law=L), 'exempt': E_('exempt', event['person'], cp=cp, value=v, law=L)}
         return [W[x] for x in e if x != FX.NONE]
@@ -1188,7 +1193,7 @@ def scene():
         w.submit({'kind': 'send_out_case', 'subject': 'the-impure-who-entered', 'person': 'the-impure-who-entered', 'who': 'zav', 'camp_entered': 'the_courtyard', 'case_source': 'Num 5:3; Makkot 14b:6; Mishnah Makkot 3:2 — the impure who entered the Temple'})
         w.submit({'kind': 'theft_confessed_case', 'subject': 'the-robber-of-the-proselyte', 'person': 'the-robber-of-the-proselyte', 'ask': 'proselyte_dead', 'value': 100, 'case_source': 'Num 5:8; Mishnah Bava Kamma 9:11 — the proselyte dead without heirs'})
         w.submit({'kind': 'theft_confessed_case', 'subject': 'the-robber-who-swore', 'person': 'the-robber-who-swore', 'ask': 'algebra', 'value': 100, 'victim': 'the-victim', 'case_source': 'Num 5:7; Lev 5:24 — the principal and the fifth (Lev 5\'s cell called)'})
-        w.submit({'kind': 'theft_confessed_case', 'subject': 'the-son-who-robbed-his-father', 'person': 'the-son-who-robbed-his-father', 'ask': 'robbed_father', 'value': 100, 'victim': 'the-heirs', 'case_source': 'Num 5:7; Mishnah Bava Kamma 9:9 — robbed his father'})
+        w.submit({'kind': 'theft_confessed_case', 'subject': 'the-son-who-robbed-his-father', 'person': 'the-son-who-robbed-his-father', 'ask': 'robbed_father', 'value': 100, 'victim': 'the-father', 'died': True, 'survivors': {'son': True}, 'case_source': 'Num 5:7; Mishnah Bava Kamma 9:9 — robbed his father, who died: the son by the ladder (the standing function; the typed token the-heirs gone, 2026-10-14)'})
         w.submit({'kind': 'gifts_case', 'subject': 'the-father-of-a-firstborn', 'person': 'the-father-of-a-firstborn', 'ask': 'firstborn_thirty', 'age_days': 31, 'case_source': 'Num 5:9-10; Sifrei 6:1; Bekhorot 49a — the firstborn\'s thirty days (Bamidbar called)'})
         w.submit({'kind': 'sotah_case', 'subject': 'the-guilty-wife', 'person': 'the-guilty-wife', 'ask': 'outcome', 'guilty': True, 'case_source': 'Num 5:27; Mishnah Sotah 3:4 — the guilty one drinks'})
         w.submit({'kind': 'sotah_case', 'subject': 'the-innocent-wife', 'person': 'the-innocent-wife', 'ask': 'outcome', 'guilty': False, 'case_source': 'Num 5:28 — cleared and sown with seed'})

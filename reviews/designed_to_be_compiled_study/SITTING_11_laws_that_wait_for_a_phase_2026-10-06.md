@@ -14,7 +14,7 @@ Deuteronomy 12:20-21: "When the LORD thy God shall enlarge thy border ... thou m
 
 ## 3. What holds
 
-**The text marks its phases in a formula family.** Fifty-nine verses carry one of the six formulas; twenty-seven of them open a law. The gated laws are the ones that need the land: the sheaf, the first fruits, the dough offering, the fruit trees' first years, the land's sabbath and the jubilee count, the leprous house, the libations, the cities of refuge, the borders, the king, the central place, the stones on Mount Ebal, the war on the seven nations and on Amalek. Deuteronomy carries sixteen of the twenty-seven; it is the book spoken at the border.
+**The text marks its phases in a formula family.** Fifty-nine verses carry one of the six formulas; twenty-eight of them open a law (twenty-seven at the first sort; Deuteronomy 11:31, the head of the whole law code, was added when every hit was re-read from the Hebrew on 2026-10-07). The gated laws are the ones that need the land: the sheaf, the first fruits, the dough offering, the fruit trees' first years, the land's sabbath and the jubilee count, the leprous house, the libations, the cities of refuge, the borders, the king, the central place, the stones on Mount Ebal, the war on the seven nations and on Amalek. Deuteronomy carries seventeen of the twenty-eight; it is the book spoken at the border.
 
 **The story does not run a gated law before its gate, with two exceptions, both marked.** The Passover is kept once in the wilderness, at Sinai in the second year, by a fresh and explicit command (Numbers 9:2), and the Sifrei notes that in forty years this was the only one. Moses sets apart the three cities of refuge east of the Jordan before the crossing (Deuteronomy 4:41), and the Mishnah rules that no slayer was admitted to them until Joshua set apart the three in Canaan: a half-performance the tradition itself declares inactive. Everything else gated waits.
 
@@ -26,16 +26,18 @@ Deuteronomy 12:20-21: "When the LORD thy God shall enlarge thy border ... thou m
 
 ## 4. Where it falls short
 
-**The formula is not a perfect sorter.** Thirty-two of the fifty-nine hits are not gates; the same words say "you shall not come into the land" to the wilderness generation and "I must not go over the Jordan" in Moses' mouth. The reader sorts by sense, and the Gemara found the same trouble from the other side: the phylacteries and the firstborn donkey carry "when the LORD brings you into the land" (Exodus 13:5, 11) and bind everywhere, so "bringing" alone cannot define the class. The text's switch is real; its grammar does not isolate it by itself.
+**The formula is not a perfect sorter.** Thirty-one of the fifty-nine hits are not gates; the same words say "you shall not come into the land" to the wilderness generation and "I must not go over the Jordan" in Moses' mouth. The reader sorts by sense, and the Gemara found the same trouble from the other side: the phylacteries and the firstborn donkey carry "when the LORD brings you into the land" (Exodus 13:5, 11) and bind everywhere, so "bringing" alone cannot define the class. The text's switch is real; its grammar does not isolate it by itself.
 
-**One gate opens a block of laws, not one.** Exodus 13:5 and 13:11 head the unleavened bread and the firstborn; Numbers 33:51 heads the dispossession. The count of twenty-seven is of gate verses; the laws behind them are more.
+**One gate opens a block of laws, not one.** Exodus 13:5 and 13:11 head the unleavened bread and the firstborn; Numbers 33:51 heads the dispossession. The count of twenty-eight is of gate verses; the laws behind them are more.
 
 **The site's second and third examples are beyond the Torah.** Jurisdiction tied to the Temple's standing and the servant's release tied to the jubilee's cessation are the tradition's rulings over the later books (Arakhin 29a: the servant's law runs only while the jubilee runs). The Torah states the gates; the later phases are the tradition's reading of what happens when a gate closes again. Not tested here.
 
 ## 5. Verdict
 
-**SUPPORTS.** The Torah marks the phase of its laws in its own words: six formulas, twenty-seven gates, a block of laws that wait for the land, one law switched off at the border's enlargement, and two perpetual markers beside them. The story honors the gates, and the two early performances are both marked, one by an explicit command and one by the tradition's ruling that it did not yet function. The tradition's rule for the class is the formula itself, argued fine. This is sitting 8's conclusion made concrete: the law is loaded first, and which law is live when is written into the program by these gates.
+**SUPPORTS.** The Torah marks the phase of its laws in its own words: six formulas, twenty-eight gates, a block of laws that wait for the land, one law switched off at the border's enlargement, and two perpetual markers beside them. The story honors the gates, and the two early performances are both marked, one by an explicit command and one by the tradition's ruling that it did not yet function. The tradition's rule for the class is the formula itself, argued fine. This is sitting 8's conclusion made concrete: the law is loaded first, and which law is live when is written into the program by these gates.
 
-**For the program.** The engine carries an entered-the-land switch for the jubilee's count and nothing general. The twenty-seven gates in T2 are the list a general switch would read. That is the design pass owed since the clock sitting, now with its input.
+**For the program.** The engine carries an entered-the-land switch for the jubilee's count and nothing general. The twenty-eight gates in T2 are the list a general switch would read. That is the design pass owed since the clock sitting, now with its input.
 
-**The honest limit.** The sort of hits into gates is by hand, and the formulas were tuned on the print; a gate phrased a seventh way would be missed. The twenty-seven are a floor.
+**The honest limit.** The sort of hits into gates is by hand, and the formulas were tuned on the print; a gate phrased a seventh way would be missed. The twenty-eight are a floor.
+
+**The Hebrew-first review (2026-10-07).** Every one of the fifty-nine hits was re-read from the Hebrew; fifty-eight sorts held and one changed, Deuteronomy 11:31, now counted. The record is `HEBREW_FIRST_REVIEW_2026-10-07.md`.

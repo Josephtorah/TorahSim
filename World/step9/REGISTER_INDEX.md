@@ -1,7 +1,7 @@
 # REGISTER_INDEX.md — written by register_census.py each run (documentation, never runtime)
 
-THE REGISTER GATE — the ink's own formulas against the world (population table rows 148; ledger entries 2103)
-COVERAGE: counts 110 {'MEASURE-ONLY': 44, 'NONE': 16, 'ELSEWHERE': 14, 'ROW': 29, 'LEDGER': 7}; receipts 69 {'CHAPTER': 11, 'NONE': 11, 'ACT': 26, 'EVENT': 5, 'CLOSE': 16}; footers 9 {'DAEMONS': 8, 'EMPTY': 1}; registers 18 {'NONE': 14, 'ROWS': 4}
+THE REGISTER GATE — the ink's own formulas against the world (population table rows 148; ledger entries 2121)
+COVERAGE: counts 110 {'MEASURE-ONLY': 44, 'NONE': 16, 'ELSEWHERE': 14, 'ROW': 29, 'LEDGER': 7}; receipts 69 {'CHAPTER': 11, 'NONE': 11, 'ACT': 25, 'EVENT': 6, 'CLOSE': 16}; footers 9 {'DAEMONS': 8, 'EMPTY': 1}; registers 18 {'NONE': 14, 'ROWS': 4}
 DECLARED 98; DEBT 0; FAILS 0
 -- A. THE COUNT LINES (110)
    Gen 11:10   MEASURE-ONLY  green    footer: these are the generations of [100, 2] | measures [100, 2]
@@ -151,7 +151,7 @@ DECLARED 98; DEBT 0; FAILS 0
    Lev 9:10    ACT           declared  | [('aaron', 'accepted', 'heaven'), ('aaron', 'atoned_forgiven', 'heaven'), ('the-calf', 'smoked_to_the_lord', ' | why: THE SPEC'S COMMANDS ARE NOT DEBITS: the act is on the ledger at this verse (accepted, atoned_forgive
    Lev 10:15   NONE          declared  | [] | why: the formula inside Moses' speech on the breast and the thigh — a citation of the law, not a receipt 
    Lev 16:34   NONE          declared  | [] | why: "and he did as the LORD commanded Moses" — the Day of Atonement's rite is a law spec on the tape, no
-   Lev 24:23   CLOSE         green     | [('the_blasphemer', 'stoned'), ('the_blasphemer', 'in_custody')]
+   Lev 24:23   CLOSE         green     | [('the_blasphemer', 'in_custody'), ('the_blasphemer', 'stoned')]
    Num 1:19    CLOSE         green     | [('israel_people', 'commanded')]
    Num 1:54    CHAPTER       declared  | [('israel_people', 'commanded')] | why: THE NUMBERS WALK 10b (2026-09-12; the receipt finder's SECOND FORM, 'according to ALL that the LORD 
    Num 2:33    CHAPTER       declared  | [('israel_people', 'commanded')] | why: "the Levites were not counted among the children of Israel, as the LORD commanded" — restates 1:47-4
@@ -161,7 +161,7 @@ DECLARED 98; DEBT 0; FAILS 0
    Num 8:3     CLOSE         green     | [('aaron', 'commanded')]
    Num 8:20    CLOSE         green     | [('the_levites', 'commanded')]
    Num 8:22    CLOSE         green     | [('the_levites', 'commanded')]
-   Num 9:5     ACT           declared  | [('israel_people', 'passover_in_its_time', 'status')] | why: THE NUMBERS WALK 10b (2026-09-12; the receipt finder's SECOND FORM, 'according to ALL that the LORD 
+   Num 9:5     EVENT         declared  | ['passover_kept'] | why: RETYPED FROM THE PRINT 2026-10-08 (the chain's first pass under the `standing` installation setting:
    Num 15:36   CLOSE         green     | [('the_wood_gatherer', 'put_to_death'), ('the_wood_gatherer', 'stoned'), ('the_wood_gatherer', 'in_custody')]
    Num 17:26   ACT           declared  | [('aarons_staff', 'kept_for_a_sign', 'status')] | why: THE SPEC'S COMMANDS ARE NOT DEBITS: the act is on the ledger at this verse (kept_for_a_sign) but the
    Num 20:27   CLOSE         green     | [('moses', 'commanded')]
@@ -185,8 +185,8 @@ DECLARED 98; DEBT 0; FAILS 0
    Deut 20:17  ACT           declared  | [('israel_people', 'nothing_alive_left_commanded', 'status'), ('israel_people', 'abominations_teaching_barred' | why: THE DEUTERONOMY WALK 16b (2026-09-25; LEAN) | 'but you shall utterly devote them … AS THE LORD YOUR 
    Deut 34:9   ACT           declared  | [('israel_people', 'israel_hearkened_to_joshua_as_the_lord_commanded_moses', 'status'), ('israel_people', 'no_ | why: THE DEUTERONOMY WALK 22b (2026-09-30; LEAN) | 'and the children of Israel hearkened to him, and did 
 -- C. THE FOOTERS AND HEADERS (9)
-   Exod 21:1   DAEMONS       green    HEADER judgments stamp none block (Exod 21:1, Lev 26:46] daemons 32 {'covenant_blood_thrown': 10, 'boot': 1, 'erected': 3, 'called_from_the_tent': 15, 'milluim_blood_sprinkled': 1, 'sentence_declared': 1, 'entered_the_land': 1} | law_slave_term@Exod 21:2 law_mishpatim_3@Exod 21:7 law_mishpatim_2@Exod 21:22 law_goring_ox@Exod 21:28 law_gua
-   Lev 26:46   DAEMONS       green    FOOTER statutes stamp sinai block (Exod 21:1, Lev 26:46] daemons 32 {'covenant_blood_thrown': 10, 'boot': 1, 'erected': 3, 'called_from_the_tent': 15, 'milluim_blood_sprinkled': 1, 'sentence_declared': 1, 'entered_the_land': 1} | law_slave_term@Exod 21:2 law_mishpatim_3@Exod 21:7 law_mishpatim_2@Exod 21:22 law_goring_ox@Exod 21:28 law_gua
+   Exod 21:1   DAEMONS       green    HEADER judgments stamp none block (Exod 21:1, Lev 26:46] daemons 33 {'covenant_blood_thrown': 10, 'boot': 2, 'erected': 3, 'called_from_the_tent': 15, 'milluim_blood_sprinkled': 1, 'sentence_declared': 1, 'entered_the_land': 1} | law_slave_term@Exod 21:2 law_mishpatim_3@Exod 21:7 law_mishpatim_2@Exod 21:22 law_goring_ox@Exod 21:28 law_sta
+   Lev 26:46   DAEMONS       green    FOOTER statutes stamp sinai block (Exod 21:1, Lev 26:46] daemons 33 {'covenant_blood_thrown': 10, 'boot': 2, 'erected': 3, 'called_from_the_tent': 15, 'milluim_blood_sprinkled': 1, 'sentence_declared': 1, 'entered_the_land': 1} | law_slave_term@Exod 21:2 law_mishpatim_3@Exod 21:7 law_mishpatim_2@Exod 21:22 law_goring_ox@Exod 21:28 law_sta
    Lev 27:34   DAEMONS       green    FOOTER commandments stamp sinai block (Lev 26:46, Lev 27:34] daemons 1 {'called_from_the_tent': 1} | law_temurah@Lev 27:9
    Num 30:17   DAEMONS       green    FOOTER statutes stamp none block (Lev 27:34, Num 30:17] daemons 13 {'boot': 9, 'statute_declared': 2, 'sentence_declared': 1, 'called_from_the_tent': 1} | law_census@Num 1:1 law_naso@Num 4:21 law_beha@Num 8:1 law_pesach_sheni@Num 9:1 law_shelach@Num 13:1 law_mekosh
    Num 36:13   DAEMONS       green    FOOTER commandments stamp moab block (Num 30:17, Num 36:13] daemons 5 {'boot': 5} | law_midian@Num 31:21 law_gad_reuben@Num 32:20 law_journeys@Num 33:50 law_borders@Num 34:1 law_refuge@Num 35:1

@@ -4016,3 +4016,35 @@ runs two more (CU5 in the tape, Q17 in the chain — both lines cut at 200 chara
 run until it excluded the daemon's own writes; the dependency gate's five demands filed from its print (the gift formula's seats computed by lemma; 'lame' the
 Passover's homograph; the table read a PARAMETER; the registration edge; the pointer ahead OWED under 10b's line); sitting 13's lesson 4 corrected by the NFKC measure
 (0 code points in 956 rows). THE TIMING TABLE (every step timed — the owner's ask at sitting 10; the machine's seconds per step, the model's reading and writing between them the rest): SITTING 13b 82 timed steps, 4326 machine seconds — RUN A 8 steps 263s, THE DOCKET 23 steps 3s, RUN B 33 steps 1219s, THE TAIL 18 steps 2841s; the first row 21:56:08, the last 08:34:54; THE SLOWEST OF 13b: T the gates chain, fourth pass (from the tape: ALL GREEN through the register gate) 709s; T the gates chain, fifth pass (--from checkpoint: checkpoint, stamp, sweep, unmoved — ALL GREEN) 580s; T the gates chain, first pass (tape, probes FAIL, daemon, dependency FAIL, build, journal, register; five skipped) 519s; T the gates chain, second pass (--from probes: the readers ran the world under the live name — refused; from the print, the file overwritten) 514s; T the positions table by FOUR workers outside the chain (the step's own command) 477s; B the fast checker on part 1 alone (ch15_fastcheck.py — the ink block, the clock, the scans, the callees' facts) 262s; A the docket scan (ch15_docket_scan.py — the link rows, the ranges sized, the prior reads credited) 245s; B the tape, first run 225s. The table itself: <scratch>/ch15b_timing.tsv, copied to the forms folder. The forms in World/step9/forms_deuteronomy_walk/.
+
+## 2026-10-15 — THE STANDING FUNCTION COMPILED (THE STANDING SITTING, 2026-10-14 TO 2026-10-15): WHO STANDS FOR WHOM AS ONE COLD FUNCTION — FIVE RELATIONS,
+## TWO LAWS READING IT, THE TYPIST'S HAND TAKEN OUT OF TWO SCENES; THE TAPE MOVED EXACTLY AS PREDICTED (TWENTY STATUS WRITES, ONE MORE DAEMON FIRED); THE CHAIN'S
+## FIRST PASS DEADLOCKED ON ITS OWN HOLDER AND THE SECOND RAN ALL GREEN
+
+THE FINDING (2026-10-14, in the project report's discussion of what a variable is). In a law clause the text folds three jobs into one noun: the value (who was
+struck), the selector (which case runs — the text and the code both branch on what happened), and the standing — who receives or answers for a party who cannot
+stand alone: Exodus 21:32 לַאדֹנָיו ("to his master"), 21:22 בַּעַל הָאִשָּׁה ("the woman's husband"), 22:16 the daughter's father, Numbers 5:8 the kinsman and the
+priest. The engine derives histories from its ledger (the forewarned ox) but had no function for standing: the typist wrote the master or the heirs into the victim's
+slot before the law ran. The census (reviews/standing_function/CENSUS_standing_2026-10-14.md) found two such scenes and forty counterparty assignments typed from a
+relation field the typist supplied.
+
+THE FUNCTION (World/step9/cold_run_standing.py; the design and AS BUILT in THE_LOOP.md). standing(case, data) names the holder of a claim for twelve kinds of party
+and thirteen kinds of claim; holder_of(world, party, claim, event) reads the party's own ledger first (the statuses belongs_to_the_master and under_her_husband),
+then the event's fields, then derives an id and prints that it did; the daemon law_standing writes the two statuses when a slave is bought or acquired, a brother or
+daughter sold, a woman married. Five relations: the slave to the master, the wife to the husband, the daughter to the father, the dead to the heirs (the inheritance
+ladder of Numbers 27 CALLED), the dead convert to the priest (the restitution law of Numbers 5 CALLED). Two laws ask it: the goring ox's slave branch and the robbed
+father's case. Forty-seven cells against twenty-five rows read whole — Mishnah Bava Kamma 4:5, 8:1-5, 9:9-12; Ketubot 4:1-2, 4:4, 6:1; the Mekhilta on 21:23, 21:32,
+22:15-16; Sifrei Bamidbar 2-4 — pure ink 4, moves 43 (the Mishnah's rows 30, the spine's readings 9, three live calls), the four named disputes as data rows that
+no cell rests on alone. The two scenes retyped: the victim is the dependent, the function routes the payment.
+
+THE TAPE AND THE CHAIN. The whole tape in 188 s (the events index of 2026-10-09): twenty more writes, one more daemon fired, nothing else moved, every checkpoint
+matched — exactly the design's prediction; the two literals retyped from the print. The chain's first pass stalled eleven hours: its keep-awake helper of 2026-10-09
+was a background child of the chain's shell, and the probes step's bare wait waited for it while it waited for the shell. Fixed (the holder from a subshell, the
+wait on the probes' own pids). One probe miss: the installation suite's hand-typed daemon count, 84 against the file's 85 — retyped from the print. The second pass
+ALL GREEN at 11:32 on 2026-10-15: thirteen probe suites, the daemon gate (85 daemons, 621 functions), the dependency gate (1013 edges, 232 pointers), the build, the
+journal gate, the register gate (declared 98, debt 0), the positions (361 checkpoints over 175 pauses — the shape unmoved), the checkpoint probes 7/7, the sweep
+79/79 runners and 7819 graded cells, the journal unmoved.
+
+WHAT IS NOT CLAIMED. The thirty-eight other typed counterparties remain the text's own named parties at their seats — a reading, not a verified result; a pass over
+them on the owner's word. The levir, the vows a father or husband annuls, and the sold field's redeemer ladder are untouched. The Talmud was opened for no row (the
+lean form). The value slot and the selector needed no change: the text's "who" inside the case is a branch, and the code branches the same way.

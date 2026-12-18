@@ -1,0 +1,12 @@
+INK CACHE PROBES — the full load against the cached load, two fresh processes
+  the full load 7055 s, the warm load (a harvest on a cold cache) 87 s, the cached load 87 s
+  the cached load restored 12247 statements and ran 4321; the slowest run: [[1.8, 'cold_run_pre_sinai', 231, 'with contextlib.redirect_stdout(io.StringIO()):'], [1.2, 'cold_run_incense_shekel', 463, 'with contextlib.redirect_stdout(_buf):'], [0.4, 'cold_run_priesthood', 273, 'with contextlib.redirect_stdout(_buf):']]
+  PASS C1 the same runners loaded: 79 modules
+  PASS C2 every picklable module value equal in canonical form: 8988 values compared, nothing set aside
+  PASS C3 no module name lost on the cached path
+  PASS C4 the daemons the same, by module and name, in order: 84 daemons
+  PASS C5 the registry map the same
+  FAIL C6 the objects shared between names are the same groups in both loads (no sharing added by the cache): added: [[('cold_run_covenant_return_charge', 'OH_CHAIN'), ('cold_run_moses_death', 'OH_CHAIN'), ('cold_run_song_charge_nebo', 'OH_CHAIN')], [('cold_run_covenant_return_charge', 'FE_SIX'), ('cold_run_song_charge_nebo', 'FE_SIX')]]; lost: [[('cold_run_blessing_of_moses', 'BK_STAR'), ('cold_run_courts_prophet', 'BK_STAR')], [('cold_run_blessing_of_moses', 'BC_RAIN'), ('cold_run_song_charge_nebo', 'BC_RAIN')]]
+  PASS C7 the cached load at least three times faster than the full: 87 s against 7055 s
+  PASS C8 the engine's own modules hold the same state after both loads (no registration lost to a restored statement): 55 values in compile_guards, effects_layer, events_layer, world_engine, world_journal
+7/8 probes

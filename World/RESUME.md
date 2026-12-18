@@ -1,3 +1,8 @@
+# ⚠ THE STANDING FUNCTION COMPILED (2026-10-14 to 2026-10-15; THE_LOOP.md "THE STANDING FUNCTION — the design" / "— AS BUILT"; reviews/standing_function/): cold_run_standing.py
+# 47/47 (the 80th runner file with the sequence; the sweep 79/79), law_standing the 85th daemon — belongs_to_the_master and under_her_husband written on six kinds of line; holder_of read by
+# law_goring_ox and law_naso; the two hand-resolved scenes retyped; the tape 10/10 at RUN (1456, 102, 94, 0, 12, 2109, 53, 319, ...); THE CHAIN ALL GREEN 2026-10-15 11:32
+# (World/step9/forms_numbers_walk/chain_standing_function_2026-10-15_second/ — the first pass deadlocked on gates_chain.sh's own holder, fixed; installation I5's count retyped 84 -> 85).
+# NEXT on the ruling: the 38 typed relation counterparties (the text's own parties, not debt), the levir, the vows, the redeemer ladder; THE COMMIT (nothing since 9921a86).
 # ⚠ THE DEUTERONOMY WALK sitting 13b — CHAPTER 15 COMPILED AND ON THE TAPE (2026-09-23; step9/DEUTERONOMY_WALK.md "Sitting 13b" + the three "THE DOCKET — AS RUN" + "Sitting 13b — AS BUILT"):
 # cold_run_release_firstborn.py the 70th runner (91/91 first run), law_release_firstborn the 75th daemon; FOUR OWN-DAY LINES, NO MARKER — the release
 # (debt_release_owed, exaction_barred; the_release_date a CLOCK DATUM; blessings_for_hearing REUSED), the hand opened (hand_opening_commanded, hand_shutting_barred,

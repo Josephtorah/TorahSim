@@ -10432,3 +10432,69 @@ effects:
     ink: "Deut 34:11-12, 29:1, 31:7, 9:17 (second_tablets and erection by CALL), 4:34, 7:19; Exodus 7:3, 14:31 (exodus_story by CALL); Onkelos 34:11-12; the Sifrei on Deuteronomy 357:42-44"
     corpus: "deu_34_moses_death (STEP_Dt_34_1 through STEP_Dt_34_12; claims DV34-01 through DV34-06)"
     exam: "cold_run_moses_death.py (F6 the_prophet_the_signs_and_the_terror — the_mighty_hand_and_the_great_terror_which_moses_wrought_in_the_sight_of_all_israel; the line no_prophet_like_moses_declared) — THE LEAN PASS: the exam the five Mishnah rows and the one Tosefta row the ledger cites (deu_34_moses_death_exam_2026-09-30.md)"
+  # ---- THE STANDING FUNCTION (2026-10-14; THE_LOOP.md "THE STANDING FUNCTION — the design"): the three STATUSES the standing daemon writes on a
+  # dependent party at the relation-making line, the five ROUTES the function's verdicts name (who receives for the one struck), and the held
+  # debit of the injurer without standing — the ink's own words where the ink has them, the Mishnah's where the ink leaves the slot ----
+  belongs_to_the_master:
+    en: "belongs to the master — the STATUS the standing daemon (law_standing) writes on a slave at the relation-making line (a Hebrew slave acquired, a brother sold, a daughter sold, a slave bought): the value is the master's id, the entry carries the slave's kind (hebrew_slave / canaanite_slave); the standing function reads it when the slave is struck — the master receives (Exod 21:32); ended by goes_free"
+    he: "כִּי כַסְפּוֹ הוּא (for he is his money — Exod 21:21); הָאִשָּׁה וִילָדֶיהָ תִּהְיֶה לַאדֹנֶיהָ (the woman and her children shall be her master's — Exod 21:4)"
+    ledger_op: status
+    ink: "Exod 21:21, 21:4 (the witnesses); Exod 21:32 'to his master' (the route read from it); Exod 21:2, 21:7, Lev 25:39, Gen 39:1 (the relation-making lines on the register)"
+    corpus: "exo_21_the_ordinances (the slave's status cluster)"
+    exam: "cold_run_standing.py (the status cells; law_standing on acquire_hebrew_slave / brother_sold_as_slave / daughter_sold / slave_bought); Mishnah Bava Kamma 4:5, 8:3; standing_probes.py S3"
+  under_her_husband:
+    en: "under her husband — the STATUS the standing daemon (law_standing) writes on a wife at the marriage line: the value is the husband's id (the daughters of Zelophehad's 'the sons of their uncles' — the text's own naming by relation); the fine for the fetus and the payment for the wife's injury go to him (Exod 21:22; the Mekhilta on 21:23 row 8), her finds and handiwork his (Mishnah Ketubot 6:1)"
+    he: "אִשָּׁה תַּחַת אִישָׁהּ (a wife under her husband — Num 5:29)"
+    ledger_op: status
+    ink: "Num 5:29 (the witness); Exod 21:22 'as the woman's husband lays upon him' (the route); Gen 24:67 and the marriage lines (married), Num 36:11 (daughters_married)"
+    corpus: "num_05_camp_pure_theft (the suspected wife 'under her husband'); gen_41_retelling_release_meeting (the marriage formula)"
+    exam: "cold_run_standing.py (law_standing on married / daughters_married; the wife's cells); Mishnah Ketubot 4:4, 6:1; the Mekhilta on Exod 21:23 row 8; standing_probes.py S8"
+  in_her_fathers_house:
+    en: "in her father's house — the STATUS of a girl in her youth (the na'arah): her fine, her bride-price, her humiliation and her blemish her father's (Deut 22:29; Exod 22:16; Mishnah Ketubot 4:1, 4:4); read at the claim from the case's own father (the tape carries no birth-of-a-daughter kind); ended by marriage or by coming of age — the input flag matured, never an age (no verse gives one)"
+    he: "בְּבֵית אָבִיהָ בִּנְעֻרֶיהָ (in her father's house in her youth — Num 30:17)"
+    ledger_op: status
+    ink: "Num 30:17 (the witness); Deut 22:29 'to the girl's father'; Exod 22:16 'if her father utterly refuses' (the routes)"
+    corpus: "num_30_vows (the father's house clause); the virgin's cases of Deuteronomy 22 (cold_run_persons_poor_court)"
+    exam: "cold_run_standing.py (the na'arah's cells); Mishnah Ketubot 4:1, 4:2, 4:4; the Mekhilta on Exod 22:15-16; standing_probes.py S9"
+  due_to_the_master:
+    en: "due to the master — the ROUTE: what is paid for a slave struck goes to his master — the thirty shekels for the Canaanite slave gored (Exod 21:32; Mishnah Bava Kamma 4:5), another's Canaanite slave's five indemnities, the Hebrew slave's loss of time while he is his (Mishnah Bava Kamma 8:3); the standing function's verdict, the holder READ FROM THE LEDGER (belongs_to_the_master), never typed"
+    he: "כֶּסֶף שְׁלֹשִׁים שְׁקָלִים יִתֵּן לַאדֹנָיו (thirty shekels of silver he shall give to his master — Exod 21:32)"
+    ledger_op: transfer
+    ink: "Exod 21:32; Exod 21:21 (for he is his money)"
+    corpus: "exo_21_the_ordinances (the slave's thirty)"
+    exam: "cold_run_standing.py; Mishnah Bava Kamma 4:5, 8:3; the Mekhilta on Exod 21:32 rows 1-3; world_engine.law_goring_ox (the counterparty by holder_of); standing_probes.py S3, S4"
+  due_to_the_husband:
+    en: "due to the husband — the ROUTE: the fine for the fetus and the payment for the wife's injury revert to her husband (Exod 21:22; the Mekhilta on 21:23 row 8); her finds and her handiwork his (Mishnah Ketubot 6:1, 4:4); her humiliation and her blemish HERS under the first tanna, split under R. Yehuda b. Beteira — the DATA row wifes_injury_split"
+    he: "עָנוֹשׁ יֵעָנֵשׁ כַּאֲשֶׁר יָשִׁית עָלָיו בַּעַל הָאִשָּׁה (he shall surely be fined, as the woman's husband lays upon him — Exod 21:22)"
+    ledger_op: transfer
+    ink: "Exod 21:22; Num 5:29 (under her husband)"
+    corpus: "exo_21_the_ordinances (the pregnant woman struck)"
+    exam: "cold_run_standing.py; the Mekhilta on Exod 21:23 rows 4, 8, 9; Mishnah Ketubot 4:4, 6:1; standing_probes.py S8"
+  due_to_the_father:
+    en: "due to the father — the ROUTE: the fifty of silver for the girl (Deut 22:29) and the bride-price of virgins (Exod 22:16) to her father while she is in his house; her humiliation, her blemish and her fine his, her finds and her handiwork his (Mishnah Ketubot 4:1, 4:4); the ketubah of her betrothal his (Ketubot 4:2 — the DATA row betrothal_ketubah)"
+    he: "וְנָתַן הָאִישׁ הַשֹּׁכֵב עִמָּהּ לַאֲבִי הַנַּעֲרָה חֲמִשִּׁים כָּסֶף (the man who lay with her shall give the girl's father fifty of silver — Deut 22:29); אִם מָאֵן יְמָאֵן אָבִיהָ (if her father utterly refuses — Exod 22:16)"
+    ledger_op: transfer
+    ink: "Deut 22:29; Exod 22:15-16; Num 30:17 (in her father's house)"
+    corpus: "the virgin's cases of Deuteronomy 22 (cold_run_persons_poor_court); exo_22_property_social (the enticed girl)"
+    exam: "cold_run_standing.py; Mishnah Ketubot 4:1, 4:2, 4:4; the Mekhilta on Exod 22:15 rows 1-5 and 22:16 rows 1-3; standing_probes.py S9"
+  due_to_the_heirs:
+    en: "due to the heirs — the ROUTE when the one wronged has died: the restitution to the heir (Sifrei Bamidbar 3:1 reads 'to him against whom he was guilty' to include the heir; Mishnah Bava Kamma 9:9 the sons or the brothers); for an Israelite gored the money to his heirs (the Mekhilta on Exod 21:32 row 1); the heir found by THE LADDER (cold_run_zelophehad.heir_of CALLED — Num 27:8-11); the fine for the na'arah judged before her father died — the brothers (Mishnah Ketubot 4:1)"
+    he: "וְאִם אֵין לָאִישׁ גֹּאֵל לְהָשִׁיב הָאָשָׁם אֵלָיו (and if the man has no redeemer to restore the guilt to — Num 5:8; the redeemer the heir, Sifrei Bamidbar 4:1); וְנָתַן לַאֲשֶׁר אָשַׁם לוֹ (and give it to him against whom he was guilty — Num 5:7)"
+    ledger_op: transfer
+    ink: "Num 5:7-8; Num 27:8-11 (the ladder, by CALL)"
+    corpus: "num_05_camp_pure_theft (STEP_Nm_5_7); num_27_zelophehad_joshua (the ladder)"
+    exam: "cold_run_standing.py; Sifrei Bamidbar 3:1, 4:1; Mishnah Bava Kamma 9:9; Mishnah Ketubot 4:1; the Mekhilta on Exod 21:32 row 1; cold_run_naso.law_naso (the counterparty by holder_of when the victim died); standing_probes.py S6"
+  due_to_herself:
+    en: "due to herself — the ROUTE at the slot the ink leaves: the woman wronged receives for herself — the free woman (Num 5:7 'to him against whom he was guilty'; Sifrei Bamidbar 2:1 a woman equal to a man for all damages); the na'arah whose father died before judgment, or who came of age before it (Mishnah Ketubot 4:1 'her own'); the pain of the ravished girl (Ketubot 4:1); the wife's humiliation and blemish (Ketubot 6:1); the girl with no father who refuses for herself (the Mekhilta on Exod 22:16 row 2)"
+    he: "הֲרֵי הֵן שֶׁל עַצְמָהּ (they are her own — Mishnah Ketubot 4:1, the tradition's words at the slot); וְנָתַן לַאֲשֶׁר אָשַׁם לוֹ (and give it to him against whom he was guilty — Num 5:7)"
+    ledger_op: transfer
+    ink: "Num 5:7 (the one wronged); the slot the ink leaves at Exod 21:22, 22:16 and Deut 22:29 for a girl with no father"
+    corpus: "num_05_camp_pure_theft (STEP_Nm_5_7)"
+    exam: "cold_run_standing.py; Mishnah Ketubot 4:1, 4:2, 6:1; Sifrei Bamidbar 2:1; the Mekhilta on Exod 22:16 row 2; standing_probes.py S9"
+  pays_after_a_time:
+    en: "pays after a time — a DEBIT held open against a slave or a wife who injured another: exempt now (nothing of their own to pay from), they pay when the slave is freed or the woman divorced (Mishnah Bava Kamma 8:4 'they pay after a time'); the ink leaves the slot — the Mishnah's own words"
+    he: "פְּטוּרִין אֲבָל מְשַׁלְּמִין לְאַחַר זְמָן (exempt, but they pay after a time — Mishnah Bava Kamma 8:4); נִתְגָּרְשָׁה הָאִשָּׁה נִשְׁתַּחְרֵר הָעֶבֶד חַיָּבִין לְשַׁלֵּם (the woman divorced, the slave freed — they are liable to pay — Bava Kamma 8:4)"
+    ledger_op: debit
+    ink: "the slot the ink leaves at Exod 21:18-19 (the injurer unnamed by status); Exod 21:21 (for he is his money — the slave holds nothing against his master)"
+    corpus: "exo_21_the_ordinances (the five injury payments)"
+    exam: "cold_run_standing.py (the injurer cells); Mishnah Bava Kamma 8:4; standing_probes.py S10"

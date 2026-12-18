@@ -19,6 +19,9 @@ is registered first, as the sequence runner registers it. Six probes:
   I6 custody and the case-born installation: the uncovered case carries fired_by [] and a SKIP line; the custody act writes
      in_custody on the person and declaration_owed OPEN on the court's docket; the output act writes rule_installed naming the
      law whose own act never fires, closes the docket's debit, and that law fires on the next case
+  I7 (2026-10-07) under standing a law fires once its institution stands even before its verse (the owner's rule)
+  I8 (2026-10-08) THE THIRD PATH: under standing a case-born law stands once its act's output is written at its own case,
+     whatever the output names (Num 15:35 names a cell, not the daemon); not at another case; not under from_event
 Not run by the sweep; run by hand at the sitting and after any engine edit. Run: python3 World/step9/installation_probes.py
 """
 import os, sys, tempfile, collections
@@ -193,7 +196,7 @@ def i5():
     real = DC.load_yaml()[0]
     f_real = DC.check_installation(real)
     pend = [n for n, d in real.items() if d.get('installed_by') == 'pending']
-    ok = len(f_bad) == 5 and not f_real and len(real) == 84 and all('given_at' in d and 'installed_by' in d for d in real.values())   # THE DEUTERONOMY WALK 22b (2026-09-30; LEAN): 83 -> 84, law_moses_death (given_at Deut 34:1 — and Moses went up to Nebo; installed_by boot; one daemon over one chapter and one unit, six lines in two forms, no marker, three reuses — THE BOOK'S LAST); 21b: 82 -> 83, law_blessing_of_moses (given_at Deut 33:1 — and this is the blessing; installed_by boot; one daemon over one chapter and one unit, eleven lines in two forms, no marker, no reuse); 20b: 81 -> 82, law_song_charge_nebo (given_at Deut 32:1 — give ear, O heavens; installed_by boot; one daemon over one chapter and two units, sixteen lines in three forms, no marker); 19b: 80 -> 81, law_covenant_return_charge (given_at Deut 29:1 — Moses called to all Israel; installed_by boot; one daemon over three chapters and three units, twenty lines in three forms, one marker); 18b: 79 -> 80, law_firstfruits_ebal_curses (given_at Deut 26:1 — when you come into the land and dwell in it; installed_by boot; one daemon over three chapters and five units); 17b: 78 -> 79, law_persons_poor_court (given_at Deut 22:1 — your brother's ox straying; installed_by boot; one daemon over four chapters); 16b: 77 -> 78, law_refuge_war_family (given_at Deut 19:1 — the nations cut off; installed_by boot; one daemon over three chapters); 15b: 76 -> 77, law_courts_prophet (given_at Deut 17:1 — the blemished sacrifice; installed_by boot; one daemon over two chapters); 14b: 75 -> 76, law_festivals_judges (given_at Deut 16:1 — the month of Aviv; installed_by boot); 13b: 74 -> 75, law_release_firstborn (given_at Deut 15:1 — the release; installed_by boot); 12b: 73 -> 74, law_food_tithe (given_at Deut 14:1 — the sons of the LORD; installed_by boot); 11b: 72 -> 73, law_seducers (given_at Deut 13:1 — the chapter's seal, 4:2's twin; installed_by boot); 10b: 71 -> 72, law_place_name (given_at Deut 12:1 — the chapter's header, Leviticus 26:46's twin; installed_by boot); 9b: 70 -> 71, law_blessing_and_curse (given_at Deut 11:1 — the chapter's opening command; installed_by boot); 8b: 69 -> 70, law_second_tablets (given_at Deut 10:1 — the chapter's opening act; installed_by boot); 7b: 68 -> 69, law_not_righteousness (given_at Deut 9:1 — the chapter's frame; installed_by boot); 6b: 67 -> 68, law_good_land (given_at Deut 8:1 — the chapter's frame; installed_by boot); 5b: 66 -> 67, law_seven_nations (given_at Deut 7:1 — the ban's own giving; installed_by boot); 4b: 65 -> 66, law_hear_o_israel (given_at Deut 6:4 — the Shema's own giving; installed_by boot); 3b: 64 -> 65, law_covenant_at_horeb (given_at Exod 20:3 — the second word's first giving, compiled from its second copy; installed_by covenant_blood_thrown); 2b: 63 -> 64, law_obey_horeb (installed_by boot — a law in Moses' voice with no divine frame, the class named); 1b: 62 -> 63, law_opening_speech (installed_by boot — a law in Moses' voice with no divine frame, the class named); 15b: 61 -> 62, law_refuge (installed_by boot — a law in the divine voice in the plains of Moab, the class named); 14b: 60 -> 61, law_borders (installed_by boot — a law in the divine voice relayed at 34:13 in 36:5's form, the class named); 13b: 59 -> 60, law_journeys (installed_by boot — a law in the divine voice spoken in the plains of Moab, the class named); 12b: 58 -> 59, law_gad_reuben (installed_by boot — a stipulation in Moses' voice with no divine frame, 30:2's class named); 11b: 57 -> 58, law_midian (installed_by boot — the third relayed form, the priest's voice citing Moses, the class named); 10b: 56 -> 57, law_vows (installed_by boot — the form for a law in Moses' voice, the class named); 9b: 55 -> 56, law_musafim; 8b: 54 -> 55, law_second_census; 7b: 53 -> 54, law_balak; 6b: 52 -> 53, law_chukat; 5b: 51 -> 52, law_korach; 4b: 50 -> 51, law_shelach; 3b: 49 -> 50, law_beha; 2b: 48 -> 49, law_naso; 1b: 47 -> 48, law_census; THE TENT sitting 4: 46 -> 47, law_zelophehad; sitting 3: 45 -> 46, law_mekoshesh
+    ok = len(f_bad) == 5 and not f_real and len(real) == 85 and all('given_at' in d and 'installed_by' in d for d in real.values())   # THE STANDING FUNCTION (2026-10-14, RUN B; the count retyped 2026-10-15 from the chain's print, 'real file: 85 daemons'): 84 -> 85, law_standing (given_at Exod 21:32 — the thirty shekels for the gored slave; installed_by boot — the relations stand from Genesis; a cross-cutting law of six watches writing two statuses, read by the goring ox and the robbed father through holder_of); THE DEUTERONOMY WALK 22b (2026-09-30; LEAN): 83 -> 84, law_moses_death (given_at Deut 34:1 — and Moses went up to Nebo; installed_by boot; one daemon over one chapter and one unit, six lines in two forms, no marker, three reuses — THE BOOK'S LAST); 21b: 82 -> 83, law_blessing_of_moses (given_at Deut 33:1 — and this is the blessing; installed_by boot; one daemon over one chapter and one unit, eleven lines in two forms, no marker, no reuse); 20b: 81 -> 82, law_song_charge_nebo (given_at Deut 32:1 — give ear, O heavens; installed_by boot; one daemon over one chapter and two units, sixteen lines in three forms, no marker); 19b: 80 -> 81, law_covenant_return_charge (given_at Deut 29:1 — Moses called to all Israel; installed_by boot; one daemon over three chapters and three units, twenty lines in three forms, one marker); 18b: 79 -> 80, law_firstfruits_ebal_curses (given_at Deut 26:1 — when you come into the land and dwell in it; installed_by boot; one daemon over three chapters and five units); 17b: 78 -> 79, law_persons_poor_court (given_at Deut 22:1 — your brother's ox straying; installed_by boot; one daemon over four chapters); 16b: 77 -> 78, law_refuge_war_family (given_at Deut 19:1 — the nations cut off; installed_by boot; one daemon over three chapters); 15b: 76 -> 77, law_courts_prophet (given_at Deut 17:1 — the blemished sacrifice; installed_by boot; one daemon over two chapters); 14b: 75 -> 76, law_festivals_judges (given_at Deut 16:1 — the month of Aviv; installed_by boot); 13b: 74 -> 75, law_release_firstborn (given_at Deut 15:1 — the release; installed_by boot); 12b: 73 -> 74, law_food_tithe (given_at Deut 14:1 — the sons of the LORD; installed_by boot); 11b: 72 -> 73, law_seducers (given_at Deut 13:1 — the chapter's seal, 4:2's twin; installed_by boot); 10b: 71 -> 72, law_place_name (given_at Deut 12:1 — the chapter's header, Leviticus 26:46's twin; installed_by boot); 9b: 70 -> 71, law_blessing_and_curse (given_at Deut 11:1 — the chapter's opening command; installed_by boot); 8b: 69 -> 70, law_second_tablets (given_at Deut 10:1 — the chapter's opening act; installed_by boot); 7b: 68 -> 69, law_not_righteousness (given_at Deut 9:1 — the chapter's frame; installed_by boot); 6b: 67 -> 68, law_good_land (given_at Deut 8:1 — the chapter's frame; installed_by boot); 5b: 66 -> 67, law_seven_nations (given_at Deut 7:1 — the ban's own giving; installed_by boot); 4b: 65 -> 66, law_hear_o_israel (given_at Deut 6:4 — the Shema's own giving; installed_by boot); 3b: 64 -> 65, law_covenant_at_horeb (given_at Exod 20:3 — the second word's first giving, compiled from its second copy; installed_by covenant_blood_thrown); 2b: 63 -> 64, law_obey_horeb (installed_by boot — a law in Moses' voice with no divine frame, the class named); 1b: 62 -> 63, law_opening_speech (installed_by boot — a law in Moses' voice with no divine frame, the class named); 15b: 61 -> 62, law_refuge (installed_by boot — a law in the divine voice in the plains of Moab, the class named); 14b: 60 -> 61, law_borders (installed_by boot — a law in the divine voice relayed at 34:13 in 36:5's form, the class named); 13b: 59 -> 60, law_journeys (installed_by boot — a law in the divine voice spoken in the plains of Moab, the class named); 12b: 58 -> 59, law_gad_reuben (installed_by boot — a stipulation in Moses' voice with no divine frame, 30:2's class named); 11b: 57 -> 58, law_midian (installed_by boot — the third relayed form, the priest's voice citing Moses, the class named); 10b: 56 -> 57, law_vows (installed_by boot — the form for a law in Moses' voice, the class named); 9b: 55 -> 56, law_musafim; 8b: 54 -> 55, law_second_census; 7b: 53 -> 54, law_balak; 6b: 52 -> 53, law_chukat; 5b: 51 -> 52, law_korach; 4b: 50 -> 51, law_shelach; 3b: 49 -> 50, law_beha; 2b: 48 -> 49, law_naso; 1b: 47 -> 48, law_census; THE TENT sitting 4: 46 -> 47, law_zelophehad; sitting 3: 45 -> 46, law_mekoshesh
     return ok, 'bad rows refused %d of 5; real file: %d daemons, fails %d, pending %s' % (len(f_bad), len(real), len(f_real), pend)
 
 
@@ -216,6 +219,64 @@ def i6():
         and len(rule) == 1 and rule[0].get('value') == 'law_probe_case' and len(stoned) == 1 and stoned[0]['case_source'].startswith('Lev 24:14')
     return ok, 'fired_by first %r second %r; skips of the case law %d; in_custody %d; declaration_owed %d (open %r, closed_by %r); rule_installed %d; stoned %d' % (
         first_fb, second_fb, len(sk), len(cust), len(owed), owed[0].get('open') if owed else None, (owed[0].get('closed_by') or '')[:9] if owed else None, len(rule), len(stoned))
+
+
+@probe("I7 under standing (the owner's rule, 2026-10-07) a law fires once its institution stands even BEFORE its verse, and is skipped as not_in_force (never not_given) while the institution does not stand; a boot law fires from the first event")
+def i7():
+    w = probe_world('standing')
+    sk = skips(w)
+    # the covenant's law before the blood: skipped, and the reason is the institution, not the verse
+    cov = [l for l in sk if l[2].get('daemon') == 'law_probe_covenant' and str(l[2].get('case_source', '')).startswith('Exod 21:2')]
+    # the tent's law at Lev 4:1 (the tent standing, its verse Lev 5:20 NOT reached): under standing it FIRES — the inverse of I3
+    before = [e for e in entries(w, 'the-people', 'accepted') if e.get('value') == 'tent' and e['case_source'].startswith('Lev 4:1')]
+    ng = [l for l in sk if l[2].get('why') == 'not_given']
+    after = [e for e in entries(w, 'the-people', 'accepted') if e.get('value') == 'tent' and e['case_source'].startswith('Lev 6:2')]
+    rep = w.installation_report()
+    ok = len(cov) == 1 and cov[0][2]['why'] == 'not_in_force' and len(before) == 1 and not ng and len(after) == 1 and rep['setting'] == 'standing'
+    return ok, 'covenant law before the blood: skipped %d (why %s); tent law at Lev 4:1 before its verse: fired %d; not_given skips anywhere %d; after the verse fired %d; setting %s' % (
+        len(cov), cov[0][2]['why'] if cov else None, len(before), len(ng), len(after), rep['setting'])
+
+
+def law_probe_mode(event, world):
+    """I8's case-born law: given at Num 15:32, installed by the wood-gatherer's sentence (sentence_declared) whose output names a
+    CELL of another law, never this daemon"""
+    if event['kind'] == 'cursed_the_name':
+        return [_eff('warned_specifying_the_labor', event['subject'], event, value='mode')]
+    return []
+
+
+FIELDS_MODE = {'law_tent': {'given_at': 'Exod 18:25', 'installed_by': 'boot'},
+               'law_probe_mode': {'given_at': 'Num 15:32', 'installed_by': 'sentence_declared'}}
+
+
+def probe_world_mode(setting, elsewhere=False):
+    """I8's tape: the case (skipped), the sentence whose output names a cell — at the law's own chapter, or (elsewhere) at another
+    case's chapter — then the case again"""
+    w = WE.World(era='probe-mode', epoch='count', registry=REG, installation={'setting': setting, 'fields': FIELDS_MODE})
+    w.laws = [WE.law_tent, law_probe_mode]
+    w.marker('Num 15:1', 10, value='the offerings')
+    w.submit({'kind': 'cursed_the_name', 'subject': 'the-probe-gatherer', 'case_source': 'Num 15:32 — probe: the case before the output'})
+    at = 'Lev 24:13 — probe: the output at ANOTHER case' if elsewhere else 'Num 15:35 — probe: the output at the law\'s own case'
+    w.submit({'kind': 'sentence_declared', 'subject': 'the-probe-gatherer', 'person': 'the-probe-gatherer', 'sentence': 'stoning', 'outside_the_camp': True,
+              'hands_laid': False, 'installs': 'law_sabbath:death_run', 'case_source': at})
+    w.submit({'kind': 'cursed_the_name', 'subject': 'the-probe-gatherer', 'case_source': 'Num 15:36 — probe: the case after the output'})
+    return w
+
+
+@probe("I8 THE THIRD PATH (2026-10-08): under standing a case-born law is in force once its act's output is written AT ITS OWN CASE even when the output names a cell of another law; not when the output is at another case; not under from_event")
+def i8():
+    w = probe_world_mode('standing')
+    rule = entries(w, 'the-tabernacle', 'rule_installed')
+    before = [l for l in skips(w) if l[2].get('daemon') == 'law_probe_mode' and str(l[2].get('case_source', '')).startswith('Num 15:32')]
+    after = [e for e in entries(w, 'the-probe-gatherer', 'warned_specifying_the_labor') if e['case_source'].startswith('Num 15:36')]
+    w2 = probe_world_mode('standing', elsewhere=True)
+    after2 = [e for e in entries(w2, 'the-probe-gatherer', 'warned_specifying_the_labor')]
+    w3 = probe_world_mode('from_event')
+    after3 = [e for e in entries(w3, 'the-probe-gatherer', 'warned_specifying_the_labor')]
+    ok = (len(rule) == 1 and rule[0].get('value') == 'law_sabbath:death_run' and len(before) == 1 and before[0][2]['why'] == 'not_in_force'
+          and len(after) == 1 and not after2 and not after3)
+    return ok, 'the output names %s (%d entries); the case before the output skipped %d (why %s); after it fired %d; output at another case fired %d; under from_event fired %d' % (
+        rule[0].get('value') if rule else None, len(rule), len(before), before[0][2]['why'] if before else None, len(after), len(after2), len(after3))
 
 
 if __name__ == '__main__':

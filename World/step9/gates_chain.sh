@@ -23,6 +23,15 @@
 # The steps, in the design's order: tape probes daemon dependency build journal register positions checkpoint stamp sweep unmoved
 # Each step's full print is <out_dir>/<step>.out; the summary <out_dir>/SUMMARY.txt; the chain's exit code 1 if any step failed.
 cd "$(dirname "$0")/../.." || exit 2
+# THE SLEEPING MAC (2026-10-09; the chain's third pass under the `standing` installation setting, read the morning after): the positions
+# step's 31,396 s and the checkpoint step's 15,068 s were 76% and 93% MACHINE SLEEP — pmset's log shows idle sleep from 23:34 to 10:57 in
+# sixteen-minute dark-wake cycles; awake, the two steps cost 7,602 s and 1,039 s, the boot era's 6,961 s and 1,096 s. The chain holds the
+# machine awake for its own lifetime (caffeinate releases the hold when this shell exits); a step's wall time is then the step's own.
+# THE DEADLOCK (2026-10-15; the standing function's chain, read the morning after): the probes step's bare wait waited for EVERY background
+# child of this shell — the caffeinate holder among them — and the holder waits for this shell to exit. The last probe ended at 20:55 and the
+# chain sat eleven hours with nothing running. The holder is now started from a subshell (so it is not this shell's child) and the probes
+# step waits on its own pids only. The fourth pass of 2026-10-09 ran --from positions and never reached the wait; this was the first full pass.
+command -v caffeinate >/dev/null 2>&1 && ( caffeinate -i -w $$ >/dev/null 2>&1 & )
 OUT="$1"; [ -n "$OUT" ] || { echo "usage: gates_chain.sh <out_dir> [--from STEP] [--skip A,B] [--full] [--list]"; exit 2; }
 shift
 FROM=""; SKIP=""; LIST=0; FULL=0
@@ -39,7 +48,7 @@ STEPS="tape probes daemon dependency build journal register positions checkpoint
 if [ $LIST = 1 ]; then echo "$STEPS"; exit 0; fi
 mkdir -p "$OUT"; SUM="$OUT/SUMMARY.txt"; : > "$SUM"
 FAILED=0; STARTED=0; [ -z "$FROM" ] && STARTED=1
-PROBES="census installation readback register clock sequence view population journal cursor large_letter ink_cache"
+PROBES="census installation readback register clock sequence view population journal cursor large_letter ink_cache standing"
 run_step() {   # name, command...
   name="$1"; shift
   if [ $STARTED = 0 ]; then [ "$name" = "$FROM" ] && STARTED=1 || { echo "SKIP $name (before --from)" >> "$SUM"; return 0; }; fi
@@ -52,11 +61,12 @@ run_step() {   # name, command...
   if [ $rc = 0 ]; then echo "PASS $name (${t1}s) $last" >> "$SUM"; else echo "FAIL $name rc=$rc (${t1}s) $last" >> "$SUM"; FAILED=1; fi
 }
 run_probes() {   # THE GATES CUT: the suites in parallel, each to its own print; the fractions gathered when all have ended
-  rc=0
+  rc=0; pids=""
   for p in $PROBES; do
     ( python3 "World/step9/${p}_probes.py" > "$OUT/probe_$p.out" 2>&1; echo $? > "$OUT/probe_$p.rc" ) &
+    pids="$pids $!"
   done
-  wait
+  wait $pids     # THE DEADLOCK (2026-10-15): the probes' own pids, never a bare wait
   for p in $PROBES; do
     prc=$(cat "$OUT/probe_$p.rc" 2>/dev/null || echo 1)
     [ "$prc" = 0 ] || { rc=1; echo "  FAIL probe $p: $(tail -1 "$OUT/probe_$p.out" | cut -c1-120)"; }

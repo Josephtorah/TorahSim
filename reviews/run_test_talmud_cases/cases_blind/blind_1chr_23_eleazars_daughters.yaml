@@ -1,0 +1,44 @@
+# BLIND CASE — ELEAZAR'S DAUGHTERS AND THE SONS OF KISH (1 Chronicles 23:22). Typed 2026-10-10 from the Hebrew of 1 Chronicles 23:21-22
+# and 24:28-29 (prints/blind_hebrew_read_2026-10-10.txt), every word glossed. THE EVENTS SAY WHAT HAPPENED, NEVER THE VERDICT.
+# A BLIND CASE: no teacher on the shelf — not the Talmuds, the Mishnah, the Tosefta nor the midrash — reads any Torah law into this verse
+# (BLIND_CANDIDATES_search_2026-10-10.md section 3.2). The only check is the book's own report, typed into `text_report` and `expect`
+# AFTER the engine's print existed. The owner's word 2026-10-10: the later commentators stay hypotheses; this verse has none anyway.
+case: blind_1chr_23_eleazars_daughters
+title: "Eleazar's daughters — 1 Chronicles 23:22: Eleazar son of Mahli died with no sons, only daughters; the sons of Kish, their father's brother, took them as wives"
+episode: "1 Chronicles 23:21 (the sons of Merari: Mahli and Mushi; the sons of Mahli: Eleazar and Kish); 23:22 (and Eleazar died and had no sons, only daughters; and the sons of Kish their brothers took them); 24:28-29 (of Mahli: Eleazar, who had no sons; of Kish: the sons of Kish, Jerahmeel — the watch counted through Kish's line)"
+compiled_laws_the_plan_named: "the inheritance ladder (law_zelophehad's `estate_claimed`, Numbers 27:8-11: no son — to the daughter); the heiresses' marriage within the father's family (law_zelophehad's `daughters_married`, Numbers 36:11: wives to the sons of their uncles)"
+events:
+  - kind: estate_claimed
+    subject: the-daughters-of-eleazar-son-of-mahli
+    claimant: the-daughters-of-eleazar-son-of-mahli
+    claimant_degree: daughter
+    survivors: {daughter: true, son: false, brothers: true}
+    case_source: "1 Chr 23:22 — and Eleazar died, and he had no sons, only daughters; 23:21 — the sons of Mahli: Eleazar and Kish (the decedent's brother alive in the roster)"
+    he: "וַיָּמָת אֶלְעָזָר (and Eleazar died) וְלֹא הָיוּ לוֹ בָּנִים כִּי אִם בָּנוֹת (and he had no sons, only daughters — 1 Chronicles 23:22); בְּנֵי מַחְלִי אֶלְעָזָר וְקִישׁ (the sons of Mahli: Eleazar and Kish — 23:21)"
+    witness: ["1Chr 23:22 | וימת אלעזר ולא היו לו בנים כי אם בנות (and Eleazar died and he had no sons, only daughters)", "1Chr 23:21 | בני מחלי אלעזר וקיש (the sons of Mahli: Eleazar and Kish)"]
+    label: "1 Chronicles 23:22 — the inheritance question the death poses: a man dead with daughters and a brother, no son (the kind is the engine's name for the ladder's case; the text reports the death and the survivors, not a plea)"
+  - kind: daughters_married
+    subject: the-daughters-of-eleazar-son-of-mahli
+    persons: [the-daughters-of-eleazar-son-of-mahli]
+    husbands: the-sons-of-kish
+    tribe: levi
+    case_source: "1 Chr 23:22 — and the sons of Kish their brothers took them (as wives); 23:21 — Kish the brother of Eleazar: the husbands are the daughters' father's brother's sons"
+    he: "וַיִּשָּׂאוּם בְּנֵי קִישׁ אֲחֵיהֶם (and the sons of Kish their brothers took them — 1 Chronicles 23:22; the Targum: their father's brother)"
+    witness: ["1Chr 23:22 | וישאום בני קיש אחיהם (and the sons of Kish their brothers took them)"]
+    label: "1 Chronicles 23:22 — the daughters married within their father's family, to their uncle's sons, in the tribe of Levi"
+closes: []
+untyped_acts:
+  - "1 Chr 24:28-29 — the watch of Eleazar's house counted through Kish's sons (Jerahmeel): no registered kind for a priestly or Levite watch's roster"
+text_report:
+  filled_after_the_run: true   # filled 2026-10-10 AFTER the engine's print existed — prints/blind/blind_1chr_23_eleazars_daughters.json existed
+  report: >
+    The book reports two facts and no verdict: Eleazar died with daughters only (23:22; 24:28 "he had no sons"), and the sons of Kish,
+    his brother, took the daughters as wives (23:22; the Targum of Chronicles: "the sons of Kish, their father's brother"). Nothing is
+    said of a holding or an inheritance — Levites hold no tribal land (Numbers 18:20-24) — and 24:28-29 counts Eleazar's house under
+    Kish's for the watches. The marriage within the father's family is the fact the text reports; whether any property passed it does not say.
+expect:
+  - {entity: the-daughters-of-eleazar-son-of-mahli, effect: wife_taken, present: true, value: the-sons-of-kish, text_reported: true, note: "1 Chr 23:22 — the sons of Kish took them: the engine's execution-as-a-marriage write on Numbers 36:11's kind"}
+  - {entity: the-daughters-of-eleazar-son-of-mahli, effect: inheritance_stayed_in_tribe, present: true, value: levi, prediction: true, note: "the law's inference from the marriage within the family (Numbers 36:7-9); the text reports no property at all — a prediction, not graded"}
+  - {entity: the-daughters-of-eleazar-son-of-mahli, effect: holding_owed, present: true, value: the daughter, prediction: true, note: "the ladder's answer to a death with daughters and a brother, no son (Numbers 27:8-9): the daughter before the brothers; the text reports no holding — a prediction"}
+ungraded_notes:
+  - "holding_owed is written OPEN against the court, as at Numbers 27 and Joshua 17: the text records no giving, so it stays open — the same shape as the pilot's daughters case before Joshua 17:4"

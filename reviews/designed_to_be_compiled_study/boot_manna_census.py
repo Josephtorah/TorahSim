@@ -6,6 +6,8 @@ falls double on the sixth day and not on the seventh, as the law said. Sitting 2
 law; here the WORLD performs. Read-only over Data/tanakh.sqlite and the JPS 1917 English; Bereshit Rabbah quoted live. HAND
 marks a sort done by reading."""
 import sqlite3, re, json, collections
+import importlib.util as _ilu, os as _os
+_hf_spec=_ilu.spec_from_file_location('hebrew_first', _os.path.join(_os.path.dirname(_os.path.abspath(__file__)),'hebrew_first.py')); hebrew_first=_ilu.module_from_spec(_hf_spec); _hf_spec.loader.exec_module(hebrew_first)
 c=sqlite3.connect('file:Data/tanakh.sqlite?mode=ro', uri=True)
 def base(l): return re.sub(r'\s*[a-z]$','',l.split('/')[-1]).strip()
 def core(mo): m=mo.split('/')[-1]; return m[1:] if m.startswith('H') else m
@@ -63,7 +65,7 @@ MANNA=[  # HAND: (the spec verse, what it says, the run verse, who performs, ver
 def B_manna():
     print('\n== B. THE MANNA — the law said, the world and the people did (Exodus 16)')
     for (sc,sv),spec,(rc,rv),who,verd,mark in MANNA:
-        print('   spec 16:%-3d %s' % (sv, spec)); print('        %s' % eng('Exod',sc,sv)[:150]); print('   run  16:%-3d [%s] %s — %s' % (rv, who, verd, mark)); print('        %s' % eng('Exod',rc,rv)[:150])
+        print('   spec 16:%-3d %s' % (sv, spec)); print('        HE: %s' % hebrew_first.verse_hebrew('Exod',sc,sv)[:600]); print('        EN: %s' % eng('Exod',sc,sv)[:150]); print('   run  16:%-3d [%s] %s — %s' % (rv, who, verd, mark)); print('        HE: %s' % hebrew_first.verse_hebrew('Exod',rc,rv)[:600]); print('        EN: %s' % eng('Exod',rc,rv)[:150])
     world=[r for r in MANNA if r[3].startswith('the world')]; people=[r for r in MANNA if 'people' in r[3] or r[3]=='Aaron']
     print('   steps: %d | the world performs in %d (every one conforms, marked "and it came to pass" or by the outcome itself) | people perform in %d: conform %d, depart %d (both departures sanctioned or rebuked in the text) | full stamps "as the LORD commanded Moses": 1 (16:34, Aaron\'s jar) | "as Moses bade": 1 (16:24)' % (len(MANNA), len(world), len(people), sum(1 for r in people if r[4]=='CONFORMS'), sum(1 for r in people if 'DEPARTS' in r[4])))
     print('   the unit note, 16:36: "%s" — a unit defined by a unit (sitting 4\'s second channel)' % eng('Exod',16,36))

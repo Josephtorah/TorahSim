@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Inheritance — how Genesis feeds the law of Exodus 21</title>
+<style>
+:root{--bg:#12100d;--panel:#1c1915;--ink:#e8e0d0;--dim:#9a8f7a;
+--gold:#c9a45c;--line:#2e2a22;--gen:#7fae7a;--exo:#c9a45c;--lev:#9a7fb8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:15px/1.5 Georgia,serif}
+header{padding:16px 24px 8px;border-bottom:1px solid var(--line)}
+h1{margin:0;font-size:20px;color:var(--gold);font-weight:normal}
+h1 small{color:var(--dim);font-size:12.5px;margin-left:10px}
+.stepper{display:flex;align-items:center;gap:14px;padding:10px 24px;
+border-bottom:1px solid var(--line);font-size:14px}
+.stepper button{background:var(--panel);color:var(--gold);
+border:1px solid var(--line);border-radius:4px;padding:6px 16px;
+font:inherit;cursor:pointer}
+.stepper button:hover{border-color:var(--gold)}
+.stepper .pos{color:var(--dim)}
+.legend{margin-left:auto;font-size:11.5px;color:var(--dim)}
+.legend b{font-weight:normal;padding:1px 8px;border-radius:8px;
+color:#141210;margin-left:6px}
+#stage{position:relative;display:flex;gap:0;padding:14px 24px}
+.col{width:300px;display:flex;flex-direction:column;gap:6px}
+#mid{flex:1;position:relative;min-width:200px}
+#wires{position:absolute;inset:0;width:100%;height:100%;
+pointer-events:none}
+.blk{background:var(--panel);border:1px solid var(--line);
+border-left:4px solid var(--dim);border-radius:5px;padding:6px 10px;
+cursor:pointer;font-size:12.5px;position:relative}
+.blk .u{color:var(--dim);font-size:10.5px;
+font-family:UI-Monospace,Menlo,monospace}
+.blk.gen{border-left-color:var(--gen)}
+.blk.exo{border-left-color:var(--exo)}
+.blk.lev{border-left-color:var(--lev)}
+.blk.on{background:#2a251c;border-color:var(--gold)}
+.blk.dimmed{opacity:.32}
+.open-chip{position:absolute;right:8px;top:50%;transform:translateY(-50%);
+font-size:10px;color:#141210;background:var(--dim);border-radius:8px;
+padding:1px 7px;font-family:sans-serif}
+.blk:hover .open-chip,.law:hover .open-chip{background:var(--gold)}
+.law{background:var(--panel);border:1px solid var(--line);
+border-radius:5px;padding:5px 10px;font-size:12.5px;cursor:pointer;
+position:relative}
+.law .v{color:var(--gold);font-family:UI-Monospace,Menlo,monospace;
+font-size:11px}
+.law.lit{border-color:var(--gold);background:#2a251c}
+.law.dimmed{opacity:.32}
+#detail{padding:6px 24px 26px}
+.card{background:var(--panel);border:1px solid var(--line);
+border-radius:6px;padding:14px 16px;margin:10px 0;max-width:980px}
+.card h3{margin:0 0 6px;font-size:12px;letter-spacing:.12em;
+text-transform:uppercase;color:var(--dim);font-weight:normal}
+.he{font-size:20px;direction:rtl;text-align:right}
+.gl{color:var(--dim);font-size:12.5px;margin-bottom:8px}
+.gives{padding:8px 0;font-size:14px}
+.mech{font-size:11px;color:#141210;background:var(--dim);
+display:Inline-Block;border-radius:8px;padding:1px 9px;
+font-family:sans-serif;margin-right:8px}
+.claim{font-family:UI-Monospace,Menlo,monospace;font-size:11px;
+color:var(--dim)}
+.arrow{color:var(--gold);font-size:18px;padding:0 6px}
+.note{color:var(--dim);font-size:12.5px;max-width:980px}
+.link{color:var(--gold);cursor:pointer;text-decoration:underline;
+text-decoration-color:#5a4d33}
+/* modal */
+#veil{position:fixed;inset:0;background:rgba(6,5,3,.72);display:none;
+align-items:flex-start;justify-content:center;overflow-y:auto;
+padding:40px 16px;z-index:9}
+#veil.show{display:flex}
+#modal{background:#181510;border:1px solid var(--gold);border-radius:8px;
+max-width:860px;width:100%;padding:20px 24px;position:relative}
+#modal h2{margin:0 0 2px;font-size:17px;color:var(--gold);
+font-weight:normal}
+#modal .sub{color:var(--dim);font-size:12px;margin-bottom:12px}
+#modal .x{position:absolute;top:10px;right:14px;color:var(--dim);
+cursor:pointer;font-size:20px}
+.sect{margin:14px 0}
+.sect h4{margin:0 0 6px;font-size:11px;letter-spacing:.14em;
+text-transform:uppercase;color:var(--dim);font-weight:normal}
+.vrow{display:flex;justify-content:space-between;gap:16px;
+border-bottom:1px dotted var(--line);padding:5px 0;align-items:baseline}
+.vrow .he{font-size:19px}
+.vrow .gl{font-size:12px;margin:0;text-align:left;max-width:46%}
+pre.code{background:#0d0b08;border:1px solid var(--line);
+border-radius:6px;padding:12px;font:12px/1.55 UI-Monospace,Menlo,
+monospace;white-space:pre-wrap;word-break:break-word;color:#cfc4ab;
+margin:0}
+pre.code .cm{color:#6e6350}
+.runline{font:12px UI-Monospace,Menlo,monospace;color:var(--gen);
+padding:6px 2px 0}
+</style></head><body>
+<header><h1>The Inheritance <small>— click any block (left)
+or any law (right) to open THE VERSE and THE CODE together</small></h1>
+</header>
+
+<div class="stepper">
+<button onclick="step(-1)">&#9664; previous block</button>
+<span class="pos" id="pos"></span>
+<button onclick="step(1)">next block &#9654;</button>
+<button onclick="SEL=-1;LSEL=null;draw()" style="color:var(--dim)">show all</button>
+<span class="legend">donor books:
+<b style="background:var(--gen)">Genesis</b>
+<b style="background:var(--exo)">Exodus</b>
+<b style="background:var(--lev)">Leviticus</b></span>
+</div>
+
+<div id="stage">
+  <div class="col" id="donors"></div>
+  <div id="mid"><svg id="wires"></svg></div>
+  <div class="col" id="laws"></div>
+</div>
+<div id="detail"></div>
+
+<div id="veil" onclick="if(event.target===this)closeM()">
+<div id="modal"><span class="x" onclick="closeM()">&#10005;</span>
+<div id="mbody"></div></div></div>
+
+<script>
+// ==== THE LAWS (right column): verse clauses + the real machine code ====
+const LAWS=[
+ {id:"L1",v:"21:1",t:"The header: the ordained forum",
+  vs:[["ואלה המשפטים אשר תשים לפניהם",
+   "and these are the ORDINANCES which you shall set BEFORE THEM"]],
+  code:["# block 1 — statute 0: the runtime environment   [L1-01..07]",
+   "RUNTIME = {",
+   "  'forum': 'ordained-chain-to-Moses',   # lifnehem: never gentile courts",
+   "  'gentile_court_even_same_law': False, # outcome-identity is no license",
+   "  'promulgation_is_precondition': True, # unpublished release-right = void",
+   "  'gender_parity_all_monetary_law': True,",
+   "  'compromise_offered_before_verdict': True }"],
+  run:">>> RUNTIME['gender_parity_all_monetary_law']  ->  True"},
+ {id:"L2",v:"21:2-6",t:"The Hebrew slave: six years, the awl",
+  vs:[["שש שנים יעבד ובשבעת יצא לחפשי חנם",
+   "SIX years he shall serve; in the SEVENTH he goes out free, FOR NOTHING"],
+   ["ורצע אדניו את אזנו במרצע",
+   "and his master shall PIERCE his ear with the AWL"]],
+  code:["TERM_YEARS = 6      # the week's theology run as penology",
+   "",
+   "def court_sale(theft, worth_six_years_labor, male=True, ...):",
+   "    if theft < worth_six_years_labor:",
+   "        return None, 'sold whole, never half'   # proportionality gate",
+   "    return {'term_days': TERM_YEARS * 365, ...}",
+   "",
+   "def exit_cost(medical_outlays_by_master):",
+   "    return 0      # chinnam ('for nothing'): no document, no payment"],
+  run:">>> exit_cost(medical_outlays_by_master=300)  ->  0"},
+ {id:"L7",v:"21:7-11",t:"The amah: designation, the triad, exits",
+  vs:[["וכי ימכר איש את בתו לאמה",
+   "and when a man SELLS his daughter as a maidservant (amah)"],
+   ["שארה כסותה וענתה לא יגרע",
+   "her FOOD, her CLOTHING, her TIME he shall not diminish"]],
+  code:["def father_sale(seller_is_father, daughter_is_minor,",
+   "                father_destitute, inheritance_already_sold, ...):",
+   "    if not (father_destitute and inheritance_already_sold):",
+   "        return None, 'the poverty gate: house, land, last shirt first'",
+   "",
+   "def amah_exit(amah, elapsed_years, signs, yovel, master_died, redeemed):",
+   "    # 'whichever comes FIRST precedes to free her' — min() over events",
+   "    if amah['designated']:",
+   "        return 'WIFE: exits only by get (divorce document)'"],
+  run:">>> redemption_price(60, years_served=3)  ->  30"},
+ {id:"L12",v:"21:12-14",t:"Homicide: the fork, refuge, the altar",
+  vs:[["מכה איש ומת מות יומת",
+   "one who STRIKES a man and he dies shall surely be put to death"],
+   ["מעם מזבחי תקחנו למות",
+   "from BESIDE MY ALTAR you shall take him, to die"]],
+  code:["def homicide_verdict(grade, striker='man', victim='free_man', ...):",
+   "    if grade == 'mezid':          # willful, warned, persisted",
+   "        return {'track': 'death', 'mode': MURDER_DEATH}   # the sword",
+   "    if grade == 'shogeg':         # pure accident",
+   "        return {'track': 'exile'}                # refuge absorbs",
+   "    if grade == 'karov_le_mezid': # near-willful",
+   "        return {'track': 'avenger_exposed', 'refuge': False}",
+   "    return {'track': 'exempt'}    # near-duress"],
+  run:">>> homicide_verdict('mezid')['mode']  ->  'sword'"},
+ {id:"L15",v:"21:15-17",t:"Parents & the kidnapper",
+  vs:[["וגנב איש ומכרו ונמצא בידו מות יומת",
+   "who STEALS a man and SELLS him, and he is found in his hand — he dies"],
+   ["ומקלל אביו ואמו מות יומת",
+   "and who CURSES his father or his mother shall surely die"]],
+  code:["def kidnap_verdict(stole, into_domain, used, sold, sold_whole,",
+   "                   witnesses_theft, witnesses_sale, ...):",
+   "    missing = [gate for ok, gate in (...) if not ok]",
+   "    if missing:",
+   "        return {'verdict': 'exempt', 'missing': missing}",
+   "    return {'verdict': 'death', 'mode': DEFAULT_DEATH}  # chenek",
+   "",
+   "def parent_curse(name_used=True, after_death=False):",
+   "    return {'verdict': 'death', 'mode': CURSER_DEATH,  # stoning",
+   "            'after_death_liable': True}"],
+  run:">>> joseph_case()  ->  {'verdict': 'exempt', 'missing': [...2 gates]}"},
+ {id:"L18",v:"21:18-19",t:"Injury: custody & healing",
+  vs:[["רק שבתו יתן ורפא ירפא",
+   "ONLY his idleness he shall give — and HEAL, he shall heal"]],
+  code:["def injury_case(assessed_for='death', outcome='walked_on_health'):",
+   "    if assessed_for == 'death':",
+   "        if outcome == 'died':",
+   "            return {'verdict': 'death', 'mode': MURDER_DEATH,",
+   "                    'custody_held': True}    # jailed pending outcome",
+   "        if outcome == 'walked_on_health':",
+   "            return {'verdict': 'cleared', 'custody_released': True,",
+   "                    'pays': ('shevet', 'rippui')}  # idleness + healing"],
+  run:">>> injury_case('death','walked_on_health')['verdict'] -> 'cleared'"},
+ {id:"L22",v:"21:22-25",t:"The fetus & eye-for-eye",
+  vs:[["ולא יהיה אסון ענוש יענש",
+   "and if there is NO CALAMITY (ason) — he shall surely be FINED"],
+   ["עין תחת עין",
+   "EYE in place of (tachat) EYE"]],
+  code:["def tachat_payment(item):",
+   "    if item == 'nefesh':   # a life",
+   "        return {'mode': 'death', 'ransom': False}  # Num 35:31 boundary",
+   "    return {'mode': 'money', 'ransom': True,",
+   "            'assessment': 'slave-market before minus after'}"],
+  run:">>> tachat_payment('eye')['mode']  ->  'money'"},
+ {id:"L26",v:"21:26-27",t:"Manumission by eye & tooth",
+  vs:[["ושחתה לחפשי ישלחנו תחת עינו",
+   "and destroys it — FREE he shall send him, in place of his eye"]],
+  code:["def manumission(organ='eye', exposed=True, non_regenerating=True,",
+   "                act_on_organ=True, intent_at_organ=True, ...):",
+   "    if proven == 'self_admission':",
+   "        return {'free': False}   # a FINE: admission defeats it (Tabi)",
+   "    if not (exposed and non_regenerating):",
+   "        return {'free': False}   # milk-tooth regrows: no exit",
+   "    return {'free': True,",
+   "            'mechanism': 'the self-payment loop: the fine converted",
+   "                          into his RANSOM from his master's hand'}"],
+  run:">>> manumission()['free']  ->  True"},
+ {id:"L28",v:"21:28-32",t:"The goring ox",
+  vs:[["וכי יגח שור את איש",
+   "and when an OX GORES a man"],
+   ["ואם שור נגח הוא מתמל שלשם והועד בבעליו",
+   "but if it was a GORING ox from yesterday and before, and its owner was WARNED"]],
+  code:["def status(ox, species='ox', context='weekday', victim_is_man=False):",
+   "    if ox['clean_pet_days'] >= REVERSION_CLEAN_DAYS:",
+   "        return 'tam'                        # one petting day reverts",
+   "    hits = [g for g in ox['gorings'] if g[2] == context]",
+   "    if len(hits) < MUAD_GORINGS:            # three gorings...",
+   "        return 'tam'",
+   "    if len({d for d,s,c in hits}) < MUAD_GORINGS:  # ...on three DAYS",
+   "        return 'tam'",
+   "    if not ox['warned_in_owner_presence']:  # ve-hu'ad be-va'alav",
+   "        return 'tam'",
+   "    return 'muad'                           # forewarned: full damages"],
+  run:">>> status(ox_after_3_days)  ->  'muad'"},
+ {id:"L33",v:"21:33-36",t:"The pit & ox-vs-ox",
+  vs:[["וכי יפתח איש בור",
+   "and when a man OPENS A PIT (and does not cover it)"],
+   ["שלם ישלם שור תחת השור",
+   "he shall surely PAY — an ox in place of (tachat) the ox"]],
+  code:["def pit_liability(depth, victim='ox', outcome='death', ...):",
+   "    if victim in ('man', 'vessels'):",
+   "        return {'liable': False, 'forum': 'Heaven'}  # by decree",
+   "    if outcome == 'death' and depth < PIT_DEATH_DEPTH:  # 10",
+   "        return {'liable': False,",
+   "                'injury_track': depth >= PIT_INJURY_DEPTH}  # 9"],
+  run:">>> pit_liability(9)['liable']  ->  False (injury track only)"},
+ {id:"L37",v:"21:37",t:"The theft tariff",
+  vs:[["חמשה בקר ישלם תחת השור וארבע צאן תחת השה",
+   "FIVE cattle he repays in place of the ox, FOUR sheep in place of the sheep"]],
+  code:["OX_TARIFF = 5",
+   "SHEEP_TARIFF = 4",
+   "KEFEL = 2            # the double, from the next pericope",
+   "",
+   "def theft_tariff(animal, disposed=True, ...):",
+   "    if animal not in ('ox', 'sheep'):",
+   "        return {'multiplier': KEFEL}    # everything else: the double",
+   "    mult = OX_TARIFF if animal == 'ox' else SHEEP_TARIFF",
+   "    return {'multiplier': mult}",
+   "",
+   "assert OX_TARIFF == SHEEP_TARIFF + 1 == KEFEL * KEFEL + 1, \\",
+   "    'R. Meir: double-of-double, +1 for the labor'"],
+  run:">>> theft_tariff('sheep')['multiplier']  ->  4   # David: 'fourfold!'"}];
+
+// ==== THE DONORS (left column) — edges + the declaration code ====
+const BLOCKS=[
+ {u:"gen_06_land_adam_dominion",b:"gen",n:"Creation's sixth day",
+  e:[{ref:"Gen 1:31",he:"ויהי ערב ויהי בקר יום הששי",
+  gl:"and it was evening and it was morning — the SIXTH day",
+  mech:"pattern import",
+  gives:"the six-and-one frame: six of labor, the seventh frees — the shape TERM_YEARS = 6 runs on",
+  to:"L2",law:"six years he serves, in the seventh he walks",claim:"L11-04",
+  dep:["# machines/exo21/block1.py — DEPENDS",
+   "('TERM_YEARS six-and-one frame', 'Genesis', 1, 31, 'back', 'L11-04',",
+   " 'the creation week — the seventh-frees shape'),",
+   "",
+   "# verify_dependencies() proved:",
+   "Genesis 1:31  ->  RESOLVED in frozen unit gen_06_land_adam_dominion"]}]},
+ {u:"gen_21_blessing_blood_law",b:"gen",n:"The blood charter (Noah)",
+  e:[{ref:"Gen 9:5",he:"מיד כל חיה אדרשנו",
+  gl:"from the hand of EVERY BEAST I will demand it",
+  mech:"delegated rule",
+  gives:"the beast itself answers for human blood — the ox-stoning is this demand, delegated to a court of 23",
+  to:"L28",law:"the ox is stoned; guilt attaches to the ANIMAL",claim:"L28-02",
+  dep:["# machines/exo21/block3.py — DEPENDS",
+   "('stoning charter (beast answerable)', 'Genesis', 9, 5, 'back',",
+   " 'L28-02', 'מיד כל חיה אדרשנו (from every beast I will demand it)",
+   "  — the Noahide demand the stoning delegates'),",
+   "",
+   "Genesis 9:5  ->  RESOLVED in frozen unit gen_21_blessing_blood_law"]},
+  {ref:"Gen 9:6",he:"שפך דם האדם באדם דמו ישפך",
+  gl:"who sheds man's blood, by man his blood is shed",
+  mech:"charter import",
+  gives:"the image-of-God ground of the murder law, and the sword",
+  to:"L12",law:"the murderer dies by the sword",claim:"L12-04",
+  dep:["('the sword's charter', 'Genesis', 9, 6, 'back', 'L12-04',",
+   " 'שפך דם האדם (who sheds man's blood) — the ground the law executes'),",
+   "",
+   "Genesis 9:6  ->  RESOLVED in frozen unit gen_21_blessing_blood_law"]}]},
+ {u:"gen_23_vineyard_curse",b:"gen",n:"Ham and the curse",
+  e:[{ref:"Gen 9:22",he:"וירא חם אבי כנען את ערות אביו ויגד",
+  gl:"and Ham SAW his father's nakedness — and TOLD",
+  mech:"measure-for-measure",
+  gives:"slavery ENTERED the world through an eye and a mouth — so it EXITS through eye and tooth",
+  to:"L26",law:"free for the eye, free for the tooth",claim:"L26-04",
+  dep:["# machines/exo21/block2.py — DEPENDS",
+   "('the manumission aetiology', 'Genesis', 9, 22, 'back', 'L26-04',",
+   " 'וירא ויגד (he saw, and told) — the curse the exit undoes'),",
+   "",
+   "Genesis 9:22  ->  RESOLVED in frozen unit gen_23_vineyard_curse"]}]},
+ {u:"gen_31_covenant_pieces",b:"gen",n:"The covenant of the pieces",
+  e:[{ref:"Gen 15:13",he:"ועבדום וענו אתם ארבע מאות שנה",
+  gl:"they shall serve them and be afflicted — FOUR HUNDRED years",
+  mech:"number echo",
+  gives:"the decreed 400 — the awl's own number (the letters of מרצע 'awl' count 400): the ear that chooses bondage re-enters the closed term",
+  to:"L2",law:"the awl at the door; he serves to the yovel",claim:"L6-04",
+  dep:["('PIERCING_RITE: the awl's 400', 'Genesis', 15, 13, 'back', 'L6-04',",
+   " 'the decreed 400 years — the awl's gematria (letter-count) re-enters",
+   "  the closed term'),",
+   "",
+   "Genesis 15:13  ->  RESOLVED in frozen unit gen_31_covenant_pieces"]}]},
+ {u:"gen_32_hagar_angel",b:"gen",n:"Hagar and the angel",
+  e:[{ref:"Gen 16:6",he:"הנה שפחתך בידך",
+  gl:"behold, your maidservant is in your hand",
+  mech:"precedent",
+  gives:"the no-degradation rule read here: raised once, never re-lowered — nobody resells a person",
+  to:"L7",law:"resale VOID — the one-way door of 21:8",claim:"L11-05",
+  dep:["('resale: the no-degradation ban', 'Genesis', 16, 6, 'back',",
+   " 'L11-05', 'Hagar — having made her a mistress we cannot",
+   "  re-enslave her'),",
+   "",
+   "Genesis 16:6  ->  RESOLVED in frozen unit gen_32_hagar_angel"]}]},
+ {u:"gen_48_bethel_ladder_vow",b:"gen",n:"Jacob's vow at Bethel",
+  e:[{ref:"Gen 28:20",he:"ונתן לי לחם לאכל ובגד ללבש",
+  gl:"and give me BREAD to eat and a GARMENT to wear",
+  mech:"template",
+  gives:"the maintenance triad's fields — food, clothing, presence — vowed before they were legislated",
+  to:"L7",law:"her food, her clothing, her time (21:10)",claim:"L10-01",
+  dep:["('TRIAD: the vow-parallel', 'Genesis', 28, 20, 'back', 'L10-01',",
+   " 'Jacob's vow — bread, garment, the LORD-with-me = the three fields'),",
+   "",
+   "Genesis 28:20  ->  RESOLVED in frozen unit gen_48_bethel_ladder_vow"]}]},
+ {u:"gen_50_wage_seven_years_switched_bride",b:"gen",n:"Jacob serves for Rachel",
+  e:[{ref:"Gen 29:18",he:"אעבדך שבע שנים ברחל",
+  gl:"I will serve you SEVEN years for Rachel",
+  mech:"boundary case",
+  gives:"self-hire beyond the six-year cap, for marriage — the carve the term-law tolerates",
+  to:"L2",law:"the six-year cap, and what may exceed it",claim:"L11-05",
+  dep:["('court_sale: mitzvah-sale carve', 'Genesis', 29, 18, 'back',",
+   " 'L11-05', 'Jacob's seven years — self-hire beyond the cap,",
+   "  for marriage'),",
+   "",
+   "Genesis 29:18  ->  RESOLVED in gen_50_wage_seven_years_switched_bride"]}]},
+ {u:"gen_53_flight_over_the_river",b:"gen",n:"Rachel and Leah's grievance",
+  e:[{ref:"Gen 31:15",he:"הלוא נכריות נחשבנו לו כי מכרנו",
+  gl:"are we not counted as FOREIGNERS to him? for he has SOLD us",
+  mech:"lexeme import",
+  gives:"the betrayal-word: selling a daughter as if foreign — the exact wrong 21:8 names",
+  to:"L7",law:"בבגדו בה ('in his betraying her') — no resale after betrayal",claim:"L8-03",
+  dep:["('yiud: the betrayal lexeme', 'Genesis', 31, 15, 'back', 'L8-03',",
+   " 'Rachel and Leah — he has SOLD us; are we not foreigners to him?'),",
+   "",
+   "Genesis 31:15  ->  RESOLVED in frozen unit gen_53_flight_over_the_river"]}]},
+ {u:"gen_60_dreamer_sold",b:"gen",n:"Joseph: the pit and the sale",
+  e:[{ref:"Gen 37:24",he:"והבור רק אין בו מים",
+  gl:"and the pit was EMPTY — no water in it",
+  mech:"precedent",
+  gives:"the statute's pit, one book early: a man in a pit, and no human court — the Heaven-forum branch",
+  to:"L33",law:"the pit: beasts draw money; the MAN'S case goes above",claim:"L33-01",
+  dep:["('pit precedent: the open pit', 'Genesis', 37, 24, 'back', 'L33-01',",
+   " 'Joseph's pit — empty, no water; the human-victim branch runs",
+   "  to Heaven'),",
+   "",
+   "Genesis 37:24  ->  RESOLVED in frozen unit gen_60_dreamer_sold"]},
+  {ref:"Gen 37:28",he:"וימכרו את יוסף לישמעאלים בעשרים כסף",
+  gl:"and they SOLD Joseph to the Ishmaelites for twenty of silver",
+  mech:"national precedent",
+  gives:"the nation itself begins as one SOLD for a theft-accusation and then freed — the court-sale's living memory",
+  to:"L2",law:"the thief sold by the court (21:2) — Israel's own biography",claim:"L11-05",
+  dep:["('court_sale: national precedent', 'Genesis', 37, 28, 'back',",
+   " 'L11-05', 'the Joseph-sale — the nation itself sold for a theft,",
+   "  then freed'),",
+   "",
+   "Genesis 37:28  ->  RESOLVED in frozen unit gen_60_dreamer_sold"]},
+  {ref:"Gen 37:28",he:"וימכרו את יוסף לישמעאלים בעשרים כסף",
+  gl:"and they SOLD Joseph to the Ishmaelites for twenty of silver",
+  mech:"test case",
+  gives:"the kidnap statute's element-list run live: no possession, no use — the brothers exempt in court, billed in Heaven",
+  to:"L15",law:"who steals a man and sells him — the pipeline of 21:16",claim:"L16-04",
+  dep:["('the kidnap statute's test case', 'Genesis', 37, 28, 'back',",
+   " 'L16-04', 'Joseph sold from the pit — the element list runs",
+   "  and exempts'),",
+   "",
+   "Genesis 37:28  ->  RESOLVED in frozen unit gen_60_dreamer_sold",
+   "",
+   "# and the machine RUNS it:",
+   "def joseph_case():",
+   "    return kidnap_verdict(stole=True, into_domain=False,",
+   "                          used=False, sold=True)"]}]},
+ {u:"gen_65_first_descent",b:"gen",n:"Jacob refuses to send Benjamin",
+  e:[{ref:"Gen 42:38",he:"פן יקראנו אסון",
+  gl:"lest CALAMITY (ason) befall him",
+  mech:"definition import",
+  gives:"the word אסון ('calamity') the brawl-law never defines — Jacob's usage IS the definition, and it includes Heaven's hand",
+  to:"L22",law:"no ason: a fine; ason: life in place of life",claim:"L12-05",
+  dep:["('the ason-genus import', 'Genesis', 42, 38, 'back', 'L12-05',",
+   " 'פן יקראנו אסון (lest calamity befall him) — Jacob's word welds",
+   "  Heaven's docket to man's'),",
+   "",
+   "Genesis 42:38  ->  RESOLVED in frozen unit gen_65_first_descent"]}]},
+ {u:"gen_67_cup_and_surety",b:"gen",n:"Judah's surety speech",
+  e:[{ref:"Gen 44:33",he:"ישב נא עבדך תחת הנער",
+  gl:"let your servant remain IN PLACE OF (tachat) the lad",
+  mech:"idiom in the flesh",
+  gives:"the תחת ('in place of') substitution-idiom offered in person — the semantics eye-for-eye runs on",
+  to:"L22",law:"eye tachat eye — substitution as PAYMENT",claim:"L24-02",
+  dep:["('the tachat-idiom in the flesh', 'Genesis', 44, 33, 'back',",
+   " 'L24-02', 'ישב נא עבדך תחת הנער (let your servant remain in place",
+   "  of the lad) — Judah offers substitution in person'),",
+   "",
+   "Genesis 44:33  ->  RESOLVED in frozen unit gen_67_cup_and_surety"]}]},
+ {u:"exo_02_drawn_from_the_water",b:"exo",n:"Moses and the Egyptian",
+  e:[{ref:"Exod 2:12",he:"ויפן כה וכה וירא כי אין איש",
+  gl:"he looked this way and that, and saw there was NO MAN",
+  mech:"case file",
+  gives:"the unwitnessed killer's file: no witnesses, no court death — flight, and Heaven's docket",
+  to:"L12",law:"the shogeg/scheduler clause of 21:13",claim:"L13-02",
+  dep:["('the unwitnessed killer's file', 'Exodus', 2, 12, 'back', 'L13-02',",
+   " 'Moses and the Egyptian — no witnesses is itself Heaven's sign'),",
+   "",
+   "Exodus 2:12  ->  RESOLVED in frozen unit exo_02_drawn_from_the_water"]}]},
+ {u:"exo_08_frogs_lice_swarms",b:"exo",n:"The plagues bargain",
+  e:[{ref:"Exod 8:22",he:"הן נזבח את תועבת מצרים לעיניהם ולא יסקלנו",
+  gl:"if we sacrifice Egypt's abomination before their eyes — will they not STONE us?",
+  mech:"verb register",
+  gives:"the stoning verb as the mob-execution word — the register 21:28's court-stoning formalizes",
+  to:"L28",law:"stoned, he shall be stoned — the ox",claim:"L28-02",
+  dep:["('the stoning verb's register', 'Exodus', 8, 22, 'back', 'L28-02',",
+   " 'הן נזבח... ולא יסקלנו (will they not stone us) — stoning as the",
+   "  mob-execution verb'),",
+   "",
+   "Exodus 8:22  ->  RESOLVED in frozen unit exo_08_frogs_lice_swarms"]}]},
+ {u:"exo_12_passover_and_exodus",b:"exo",n:"Passover night",
+  e:[{ref:"Exod 12:7",he:"על שתי המזוזת",
+  gl:"on the TWO DOORPOSTS",
+  mech:"witness site",
+  gives:"the door and post that witnessed Egypt's exit — the assembly before which the ear is pierced",
+  to:"L2",law:"to the door or the doorpost (21:6): the awl's site",claim:"L6-04",
+  dep:["('PIERCING_RITE: door+post witnesses', 'Exodus', 12, 7, 'back',",
+   " 'L6-04', 'the Passover blood on the two doorposts — the Egypt",
+   "  witnesses'),",
+   "",
+   "Exodus 12:7  ->  RESOLVED in frozen unit exo_12_passover_and_exodus"]},
+  {ref:"Exod 12:23",he:"ולא יתן המשחית לבא אל בתיכם לנגף",
+  gl:"He will not let the destroyer enter your houses to STRIKE (negef)",
+  mech:"verb defined here",
+  gives:"the plague-verb — the midrash defines Egypt's negef by OUR ונגפו ('and they strike') of 21:22",
+  to:"L22",law:"and they strike a pregnant woman (21:22)",claim:"L22-01",
+  dep:["('the plague-verb defined here', 'Exodus', 12, 23, 'back', 'L22-01',",
+   " 'נגף (blow/plague) — Shemot Rabbah defines Egypt's blow by OUR",
+   "  ונגפו אשה הרה (and they strike a pregnant woman)'),",
+   "",
+   "Exodus 12:23  ->  RESOLVED in frozen unit exo_12_passover_and_exodus"]}]},
+ {u:"exo_15_the_song_and_marah",b:"exo",n:"Marah: statute and healer",
+  e:[{ref:"Exod 15:25",he:"שם שם לו חק ומשפט",
+  gl:"there He set for him STATUTE and JUDGMENT",
+  mech:"headline",
+  gives:"the general announcement whose details Mishpatim supplies",
+  to:"L1",law:"and these are the ORDINANCES (21:1)",claim:"L1-04",
+  dep:["('RUNTIME: the Marah generalities', 'Exodus', 15, 25, 'back',",
+   " 'L1-04', 'שם שם לו חק ומשפט (there He set statute and judgment)",
+   "  — the klal (general) this pericope details'),",
+   "",
+   "Exodus 15:25  ->  RESOLVED in frozen unit exo_15_the_song_and_marah"]},
+  {ref:"Exod 15:26",he:"אני ה' רפאך",
+  gl:"I am the LORD your HEALER",
+  mech:"counter-pole",
+  gives:"divine healing, written soft — against which 21:19's hard doubled verb licenses HUMAN medicine",
+  to:"L18",law:"the physician's license of 21:19",claim:"L19-03",
+  dep:["('the healing counter-pole', 'Exodus', 15, 26, 'back', 'L19-03',",
+   " 'אני ה׳ רפאך (I am the LORD your healer) — soft divine healing vs",
+   "  our hard ורפא ירפא (heal, he shall heal): the dagesh-law'),",
+   "",
+   "Exodus 15:26  ->  RESOLVED in frozen unit exo_15_the_song_and_marah"]}]},
+ {u:"exo_16_manna_and_sabbath",b:"exo",n:"The manna week",
+  e:[{ref:"Exod 16:26",he:"ששת ימים תלקטהו",
+  gl:"SIX days you shall gather it",
+  mech:"pattern import",
+  gives:"the lived six-and-one week — the second witness to the term's shape",
+  to:"L2",law:"six years he serves (21:2)",claim:"L11-04",
+  dep:["('TERM_YEARS six-and-one frame', 'Exodus', 16, 26, 'back',",
+   " 'L11-04', 'the manna week — six gather, the seventh rests'),",
+   "",
+   "Exodus 16:26  ->  RESOLVED in frozen unit exo_16_manna_and_sabbath"]},
+  {ref:"Exod 16:29",he:"אל יצא איש ממקמו ביום השביעי",
+  gl:"let no man go out of his PLACE (makom) on the seventh day",
+  mech:"keyword call",
+  gives:"מקום ('place') here ↔ מקום at the refuge verse: the 2,000-cubit Sabbath limit is measured off 21:13",
+  to:"L12",law:"I will appoint you a PLACE (21:13) — refuge, and the techum",claim:"L13-03",
+  dep:["('the techum's other anchor', 'Exodus', 16, 29, 'back', 'L13-03',",
+   " 'אל יצא איש ממקומו (let no man go out of his place) — the manna",
+   "  verse the makom-chain welds to refuge'),",
+   "",
+   "Exodus 16:29  ->  RESOLVED in frozen unit exo_16_manna_and_sabbath",
+   "",
+   "TECHUM_CUBITS = 2000   # the constant the chain produces"]}]},
+ {u:"exo_18_jethro_and_the_judges",b:"exo",n:"Jethro's court pyramid",
+  e:[{ref:"Exod 18:21",he:"שרי אלפים שרי מאות שרי חמשים ושרי עשרת",
+  gl:"chiefs of thousands, of hundreds, of fifties, and of tens",
+  mech:"addressee",
+  gives:"the judges who exist BEFORE the chapter — the 'them' its header addresses",
+  to:"L1",law:"which you shall set BEFORE THEM (21:1)",claim:"L1-01",
+  dep:["('RUNTIME: lifnehem's antecedent', 'Exodus', 18, 21, 'back',",
+   " 'L1-01', 'Yitro's court-pyramid — the judges the header addresses'),",
+   "",
+   "Exodus 18:21  ->  RESOLVED in frozen unit exo_18_jethro_and_the_judges"]}]},
+ {u:"exo_19_sinai_and_the_covenant",b:"exo",n:"Sinai's perimeter",
+  e:[{ref:"Exod 19:13",he:"סקול יסקל או ירה יירה אם בהמה אם איש",
+  gl:"stoned or shot — whether BEAST or MAN",
+  mech:"protocol deployed",
+  gives:"the beast-execution protocol running BEFORE the statute is spoken — the mountain enforces what 21:28 will legislate",
+  to:"L28",law:"the goring ox's stoning (21:28-29)",claim:"L28-02",
+  dep:["('Sinai runs the protocol', 'Exodus', 19, 13, 'back', 'L28-02',",
+   " 'beast or man that touches the mountain is stoned — pre-statute",
+   "  deploy'),",
+   "",
+   "Exodus 19:13  ->  RESOLVED in frozen unit exo_19_sinai_and_the_covenant"]}]},
+ {u:"exo_20_the_ten_utterances",b:"exo",n:"The Decalogue",
+  e:[{ref:"Exod 20:9",he:"ששת ימים תעבד ועשית כל מלאכתך",
+  gl:"SIX days you shall labor and do all your work",
+  mech:"pattern import",
+  gives:"the commanded six-and-one — the third witness to the term's shape",
+  to:"L2",law:"six years he serves (21:2)",claim:"L11-04",
+  dep:["('TERM_YEARS six-and-one frame', 'Exodus', 20, 9, 'back', 'L11-04',",
+   " 'the Shabbat command — six days labor, the seventh holy'),",
+   "",
+   "Exodus 20:9  ->  RESOLVED in frozen unit exo_20_the_ten_utterances"]},
+  {ref:"Exod 20:12",he:"כבד את אביך ואת אמך",
+  gl:"HONOR your father and your mother",
+  mech:"declaration layer",
+  gives:"the honor-command whose dark twin is the striker and the curser — declared there, enforced here",
+  to:"L15",law:"who strikes / who curses father or mother (21:15,17)",claim:"L15-01",
+  dep:["('the parent-laws' declaration layer', 'Exodus', 20, 12, 'back',",
+   " 'L15-01', 'כבד את אביך (honor your father) — the honor-command",
+   "  whose dark twin is 21:15/17'),",
+   "",
+   "Exodus 20:12  ->  RESOLVED in frozen unit exo_20_the_ten_utterances"]},
+  {ref:"Exod 20:13",he:"לא תרצח",
+  gl:"you shall not MURDER",
+  mech:"azharah (warning)",
+  gives:"the Torah never punishes without a separate warning — the Decalogue declares, Mishpatim sentences",
+  to:"L12",law:"who strikes a man and he dies (21:12)",claim:"L0-03",
+  dep:["('the azharah the block enforces', 'Exodus', 20, 13, 'back', 'L0-03',",
+   " 'לא תרצח (you shall not murder) + לא תגנב (you shall not steal)",
+   "  — the Decalogue warned; Mishpatim punishes'),",
+   "",
+   "Exodus 20:13  ->  RESOLVED in frozen unit exo_20_the_ten_utterances"]},
+  {ref:"Exod 20:13",he:"לא תגנב",
+  gl:"you shall not STEAL",
+  mech:"azharah (warning)",
+  gives:"read by its capital neighbors as the KIDNAP warning — and the theft-fine's constitutional layer",
+  to:"L15",law:"who steals a man (21:16); the double behind 21:37",claim:"L0-03",
+  dep:["('KEFEL's parent ban', 'Exodus', 20, 13, 'back', 'L37-06',",
+   " 'the Decalogue's theft-ban — the double's constitutional layer'),",
+   "",
+   "Exodus 20:13  ->  RESOLVED in frozen unit exo_20_the_ten_utterances"]},
+  {ref:"Exod 20:13",he:"לא תגנב",
+  gl:"you shall not STEAL — heard at Sinai by every ear",
+  mech:"rite rationale",
+  gives:"the pierced EAR is the ear that HEARD this at Sinai and went and chose another master — the awl-rite's own reason",
+  to:"L2",law:"the ear at the doorpost (21:6)",claim:"L6-04",
+  dep:["# machines/exo21/block1.py — DEPENDS",
+   "('PIERCING_RITE: the ear that heard', 'Exodus', 20, 13, 'back',",
+   " 'L6-04', 'the Decalogue's theft-ban (property-theft nested in the",
+   "  headline) — the ear that heard it is the ear pierced'),",
+   "",
+   "Exodus 20:13  ->  RESOLVED in frozen unit exo_20_the_ten_utterances"]},
+  {ref:"Exod 20:23",he:"לא תעלה במעלת על מזבחי",
+  gl:"you shall not ascend by STEPS upon My altar",
+  mech:"adjacency",
+  gives:"the altar standing in the verse just before our chapter opens — the bench sits beside it deliberately",
+  to:"L1",law:"the court beside the altar; from beside My altar (21:14)",claim:"L1-05",
+  dep:["('RUNTIME: the altar adjacency', 'Exodus', 20, 23, 'back', 'L1-05',",
+   " 'no steps upon My altar — the bench beside the altar, deliberate'),",
+   "",
+   "Exodus 20:23  ->  RESOLVED in frozen unit exo_20_the_ten_utterances"]}]},
+ {u:"lev_19_holiness_duty_ledger",b:"lev",n:"The holiness ledger",
+  e:[{ref:"Lev 19:20",he:"והוא שפחה נחרפת לאיש",
+  gl:"and she is a maidservant DESIGNATED to a man",
+  mech:"interface",
+  gives:"the shifchah charufah — the half-designated woman whose whole category is DEFINED by our 21:4 provision",
+  to:"L7",law:"the designation (yiud) machinery of 21:4, 8-9",claim:"L4-01",
+  dep:["('shifchah interface', 'Leviticus', 19, 20, 'back', 'L4-01',",
+   " 'the shifchah charufah (designated maidservant) — defined BY our",
+   "  21:4 provision'),",
+   "",
+   "Leviticus 19:20  ->  RESOLVED in frozen unit lev_19_holiness_duty_ledger"]}]}
+];
+let SEL=-1,LSEL=null;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function donorFeeds(bk,id){return bk.e.some(e=>e.to===id)}
+function draw(){
+ let dh='';
+ BLOCKS.forEach((bk,i)=>{
+  let cls='';
+  if(SEL>=0)cls=i===SEL?'on':'dimmed';
+  else if(LSEL)cls=donorFeeds(bk,LSEL)?'on':'dimmed';
+  dh+='<div class="blk '+bk.b+' '+cls+'" id="d'+i+'" '+
+  'onclick="SEL=(SEL==='+i+'?-1:'+i+');LSEL=null;draw()">'+
+  '<div class="u">'+(i+1)+' · '+esc(bk.u)+'</div>'+esc(bk.n)+
+  ' <span style="color:var(--dim)">('+bk.e.length+
+  (bk.e.length>1?' gifts':' gift')+')</span>'+
+  '<span class="open-chip" onclick="event.stopPropagation();'+
+  'openDonor('+i+')">verse + code</span></div>';});
+ $('donors').innerHTML=dh;
+ const lit=new Set(SEL>=0?BLOCKS[SEL].e.map(e=>e.to):
+                   LSEL?[LSEL]:LAWS.map(l=>l.id));
+ let lh='';
+ LAWS.forEach(l=>{
+  const cls=(SEL<0&&!LSEL)?'':(lit.has(l.id)?'lit':'dimmed');
+  lh+='<div class="law '+cls+'" id="w'+l.id+'" '+
+  'onclick="LSEL=(LSEL===\''+l.id+'\'?null:\''+l.id+'\');SEL=-1;draw()">'+
+  '<span class="v">'+l.v+'</span> '+esc(l.t)+
+  '<span class="open-chip" style="position:static;float:right" '+
+  'onclick="event.stopPropagation();openLaw(\''+l.id+'\')">'+
+  'verse + code</span></div>';});
+ $('laws').innerHTML=lh;
+ wires();detail();
+ $('pos').textContent=SEL>=0?('block '+(SEL+1)+' of 20'):
+  LSEL?('law '+LSEL.replace('L','21:')+' — its donors'):
+  'all 20 donor blocks · 31 edges';
+}
+function wires(){
+ const svg=$('wires'),mid=$('mid'),mr=mid.getBoundingClientRect();
+ svg.setAttribute('viewBox','0 0 '+mr.width+' '+mr.height);
+ let paths='';
+ const focus=SEL>=0||LSEL;
+ BLOCKS.forEach((bk,i)=>{
+  if(SEL>=0&&i!==SEL)return;
+  const d=$('d'+i).getBoundingClientRect();
+  bk.e.forEach(e=>{
+   if(LSEL&&e.to!==LSEL)return;
+   const w=$('w'+e.to).getBoundingClientRect();
+   const y1=d.top+d.height/2-mr.top,y2=w.top+w.height/2-mr.top;
+   const col=bk.b==='gen'?'#7fae7a':bk.b==='lev'?'#9a7fb8':'#c9a45c';
+   paths+='<path d="M0 '+y1+' C '+(mr.width*.45)+' '+y1+', '+
+   (mr.width*.55)+' '+y2+', '+mr.width+' '+y2+'" fill="none" stroke="'+
+   col+'" stroke-width="'+(focus?2.2:1.1)+'" opacity="'+
+   (focus?'0.95':'0.4')+'"/>';});});
+ svg.innerHTML=paths;
+}
+function detail(){
+ if(SEL<0&&!LSEL){$('detail').innerHTML='<p class="note">Click a donor '+
+ 'block (left) or a law (right) to LIGHT ITS LINKS — the ribbons and '+
+ 'gift-cards. The small <i>verse + code</i> button on each row opens '+
+ 'the full popup (the verse in Hebrew with English, and the machine '+
+ 'code). Underlined names in the cards open popups too.</p>';
+ return;}
+ let pairs=[];
+ if(SEL>=0){pairs=BLOCKS[SEL].e.map((e,j)=>[SEL,j,e]);}
+ else{BLOCKS.forEach((bk,i)=>bk.e.forEach((e,j)=>{
+  if(e.to===LSEL)pairs.push([i,j,e]);}));}
+ let h='';
+ pairs.forEach(([bi,j,e])=>{
+  const bk=BLOCKS[bi];
+  const law=LAWS.find(l=>l.id===e.to);
+  h+='<div class="card"><h3><span class="link" onclick="openDonor('+bi+
+  ','+j+')">'+esc(e.ref)+'</span> ('+esc(bk.n)+') → <span class="link" '+
+  'onclick="openLaw(\''+law.id+'\')">Exod '+law.v+'</span>'+
+  ' <span class="claim">['+e.claim+']</span></h3>'+
+  '<div class="he">'+esc(e.he)+'</div>'+
+  '<div class="gl">'+esc(e.gl)+'</div>'+
+  '<div class="gives"><span class="mech">'+esc(e.mech)+'</span>'+
+  esc(e.gives)+'</div>'+
+  '<div><span class="arrow">↓</span><b style="color:var(--gold)">'+
+  esc(law.t)+'</b> — '+esc(e.law)+'</div></div>';});
+ $('detail').innerHTML=h;
+}
+function openDonor(i,j){
+ const bk=BLOCKS[i];
+ let h='<h2>'+esc(bk.n)+'</h2><div class="sub">frozen unit '+esc(bk.u)+
+ ' · donor block '+(i+1)+' of 20</div>';
+ bk.e.forEach((e,k)=>{
+  if(j!==undefined&&k!==j)return;
+  h+='<div class="sect"><h4>The verse — '+esc(e.ref)+'</h4>'+
+  '<div class="vrow"><div class="gl">'+esc(e.gl)+'</div>'+
+  '<div class="he">'+esc(e.he)+'</div></div></div>'+
+  '<div class="sect"><h4>What travels</h4><div class="gives">'+
+  '<span class="mech">'+esc(e.mech)+'</span>'+esc(e.gives)+'</div></div>'+
+  '<div class="sect"><h4>How the machine declares it '+
+  '<span class="claim">['+e.claim+']</span></h4>'+
+  '<pre class="code">'+esc(e.dep.join('\n'))+'</pre></div>';});
+ h+='<div class="note">Verse text and code excerpts on this page are '+
+ 'laid in by hand from the machine sources, and the edge set was '+
+ 'cross-checked against the machine&rsquo;s own dependency proof '+
+ '(machines/exo21/) edge for edge. For the FULL interlinear verse '+
+ 'rendering, run the web app in app/.</div>';
+ $('mbody').innerHTML=h;$('veil').classList.add('show');
+}
+function openLaw(id){
+ const l=LAWS.find(x=>x.id===id);
+ let h='<h2>Exodus '+l.v+' — '+esc(l.t)+'</h2>'+
+ '<div class="sub">the receiving law and its machine</div>';
+ h+='<div class="sect"><h4>The verse clauses</h4>';
+ l.vs.forEach(p=>{h+='<div class="vrow"><div class="gl">'+esc(p[1])+
+ '</div><div class="he">'+esc(p[0])+'</div></div>';});
+ h+='</div><div class="sect"><h4>The code that carries it</h4>'+
+ '<pre class="code">'+esc(l.code.join('\n'))+'</pre>'+
+ '<div class="runline">'+esc(l.run)+'</div></div>';
+ const donors=[];
+ BLOCKS.forEach((bk,i)=>bk.e.forEach(e=>{
+  if(e.to===id)donors.push('<span class="link" onclick="closeM();SEL='+
+  i+';draw();openDonor('+i+')">'+esc(e.ref)+' ('+esc(bk.n)+')</span>');}));
+ if(donors.length)h+='<div class="sect"><h4>Inherits from</h4>'+
+ '<div class="note">'+donors.join(' · ')+'</div></div>';
+ $('mbody').innerHTML=h;$('veil').classList.add('show');
+}
+function closeM(){$('veil').classList.remove('show')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeM()});
+window.addEventListener('resize',draw);
+function step(d){LSEL=null;SEL=SEL<0?(d>0?0:BLOCKS.length-1):
+ (SEL+d+BLOCKS.length)%BLOCKS.length;draw()}
+draw();
+</script><div style="margin:26px 12px 12px;padding-top:10px;border-top:1px solid #333;font-size:11px;opacity:.6">TorahSim &middot; MIT license &middot; data attributions in ATTRIBUTION.md at the repo root &middot; experimental model &mdash; not binding religious law</div>
+</body></html>

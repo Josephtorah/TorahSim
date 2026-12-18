@@ -14,7 +14,8 @@ reading ledgers. The rules it lives by (your order, 2026-09-01):
   baked into an epub.
 - Kept current unprompted, the same standing duty as THE_STEPS.md.
 
-## SCOREBOARD (as of 2026-09-23, latest)
+## SCOREBOARD (as of 2026-10-15, latest)
+- **THE STANDING FUNCTION — WHO STANDS FOR WHOM, COMPILED AS ONE FUNCTION: THE SLAVE'S MASTER, THE WIFE'S HUSBAND, THE DAUGHTER'S FATHER, THE DEAD MAN'S HEIRS AND THE DEAD CONVERT'S PRIEST ANSWERED FROM THE PERSON'S OWN LEDGER, THE TYPIST'S HAND TAKEN OUT OF TWO SCENES; THE TAPE MOVED EXACTLY AS PREDICTED; THE CHAIN ALL GREEN ON ITS SECOND PASS (2026-10-14 to 2026-10-15, on your "open the sitting and compile the standing function"; the loop's map "THE STANDING FUNCTION")** — the runner 47/47 against twenty-five rows read whole, its probes 10/10, the 85th daemon writing two statuses on six kinds of line; two laws read it; the first chain pass deadlocked on its own keep-awake helper (fixed), one probe's hand-typed daemon count retyped from the print. NEXT: the thirty-eight typed counterparties, the levir and the vows, on your word; the commit.
 - **THE COST AUDIT AND THE THREE RULES — THE BILL READ OFF THE TRANSCRIPTS: CACHE RE-WRITES AFTER FIVE-MINUTE WAITS A THIRD OF IT, THE FAT CONTEXT ANOTHER THIRD, THE TYPING A SIXTH; RULED: THE CACHE LAW (long jobs at a run's end, the clean point before the wait), THE 600k CAP (set at 400k, raised the same evening on his word), FEWER CALLS — the same work at about a third of the price per chapter** (2026-09-20; World/step9/COST_AUDIT_2026-09-20.md).
 - **THE LEAN PASS RULED — DEUTERONOMY 16 TO 34 IN A LEAN FORM TO FINISH THE BOOK IN ABOUT FOUR DAYS: THE SPINE STILL READ WHOLE, EVERY LAW STILL A CELL, THE TALMUD ONLY WHERE A VERDICT IS DISPUTED, FOUR RECORDS PER SITTING, EIGHT SITTINGS, THE CHAIN ONCE; THE FULL PROCESS OWED LATER (2026-09-23)** — after chapter 15's compile ran seven context windows for one chapter (the docket three of them), the owner ruled the lean form for the rest of the book so the architecture can be studied whole; COMPILE_DEBT.md keeps the debt.
 - **CHAPTER 15 COMPILED — THE RELEASE, THE HAND, THE HEBREW SLAVE AND THE FIRSTLING AS FOUR LAWS AT THE CHAPTER'S OWN DAY: THE RELEASE-YEAR AND THE FIRSTLING'S YEAR CLOCK DATA ON THE CALENDAR'S OWN KEYS, THE TWO VERSES UPHELD BY A CONDITION AS A STATE ROW, THE RECEIPT'S REFERENT AHEAD A POINTER ROW GRADED H, THE SEVERANCE GIFT PRICED BY THE ERECTION'S OWN VALUE, TWO TRANSFERS TAUGHT; EIGHT COUNT SEATS RETYPED BY THE GREP AND TWO MORE FOUND BY THE RUNS (2026-09-23, sitting 13b)** — cold_run_release_firstborn.py the 70th runner (91/91 first run), law_release_firstborn the 75th daemon; four lines, 15 writes (four reuses), twenty-seven parameters; the tape 10/10 on its third run; the chain in five passes. Committed e824e52 and pushed 2026-09-23.
@@ -507,6 +508,23 @@ reading ledgers. The rules it lives by (your order, 2026-09-01):
   Next alongside it: Leviticus (new spine — Sifra).
 
 ## ENTRIES (newest first)
+
+### 2026-10-15 — THE STANDING FUNCTION: WHO STANDS FOR WHOM
+
+A law sentence uses one word for a person and makes it do three jobs: say who was hurt, pick which case runs, and say who stands for that person — the master for the slave, the husband for the wife, the father for the daughter, the heirs for the dead, the priest for the dead convert. The machine had always derived histories from its ledger, but for standing it leaned on the person typing the scene, who put the master's name where the slave's should be. That was hidden logic: a human choosing part of the verdict before the law ran. Now a status is written on a person when they are bought or married, and one function answers "who holds this claim" by reading that ledger, calling the inheritance ladder for the dead and the restitution law for the convert. Two laws ask it, two scenes were retyped so the victim is the dependent person, the tape moved by exactly the twenty status lines the design said it would, and every gate passed. Thirty-eight other places where the typing names the counterparty are now read as the text's own named parties, not as a debt; whether to pass over them is your call.
+
+### 2026-10-01 — The site's builder lives here now
+
+torahsimulation.org was built and deployed from the old public
+checkout (its builder, the scroll reader, the recital text), which
+stayed on this Mac as a backup after the 2026-09-15 swap made this
+workshop the public repo. The builder and every input it reads now
+live under website/ in this repo; it runs unchanged and reproduces the
+old build byte for byte. Cloudflare Pages is not wired to GitHub (the
+site changes only when the deploy command runs), and the live site is
+still the deploy from before 2026-09-02, without the compiler pages.
+From here on, one repo: the workshop, the public repo and the site's
+source. website/README.md has the build and deploy commands.
 
 ### 2026-09-23 — THE LEAN PASS: THE LAST NINETEEN CHAPTERS IN A LEAN FORM, THE FULL PROCESS OWED
 Chapter 15 cost seven context windows — three of them the docket, the Talmud's folio ranges read whole. At that rate the remaining 509 verses were nineteen days away. The owner ruled a

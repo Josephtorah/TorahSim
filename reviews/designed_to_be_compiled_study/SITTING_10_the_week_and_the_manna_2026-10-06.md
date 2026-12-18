@@ -36,4 +36,6 @@ Day five's demand has no "and it was so," and neither does the making of man; th
 
 **For the program.** The tape's events already carry "and it came to pass" receipts as events and the runners' stamps as effects; this sitting names the rule they obey. The three things of 1:2 are the engine's seed state, present at day zero without a creation event, which is what the boot unit already does.
 
+**The Hebrew-first review (2026-10-07).** The nine manna steps were re-read from the Hebrew; none changed. The record is `HEBREW_FIRST_REVIEW_2026-10-07.md`.
+
 **The honest limit.** The eleven demands and the nine manna steps are cuts made by reading; the receipt, approval and seal counts are by the words and would not change under another cut.

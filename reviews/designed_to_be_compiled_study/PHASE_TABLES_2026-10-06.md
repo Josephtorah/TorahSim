@@ -7,14 +7,14 @@ Every number here is read from `prints/phase_census_2026-10-06.out`, written by 
 |---|---|---|
 | "when you come into the land" | the verb come, second person, with land and "when" | 14 |
 | "when the LORD brings you into the land" | the verb bring (causative), with the LORD, land and "when" | 5 |
-| "when you cross the Jordan" | the verb cross with the Jordan | 6 |
-| "and you inherit it and dwell in it" | inherit and dwell, second person, with land | 4 |
+| "when you cross the Jordan" | the verb cross with the Jordan | 7 |
+| "and you inherit it and dwell in it" | inherit and dwell, second person, with land | 5 |
 | "when the LORD enlarges your border" | enlarge (causative) with border | 2 |
 | "when He gives you rest from your enemies" | the verb rest (causative) with enemies | 1 |
 
-Hits in the five books: **59**. Gates: **27** (Exodus 3, Leviticus 4, Numbers 4, Deuteronomy 16). Not gates: 32 (the same words in story or speech: "ye shall not come into the land," Numbers 14:30; "I must not go over the Jordan," Deuteronomy 4:22; Moses' charges to Joshua). Some gate verses carry two formulas, so the column sums to more than 27.
+Hits in the five books: **59**. Gates: **28** (Exodus 3, Leviticus 4, Numbers 4, Deuteronomy 17; twenty-seven at the first sort, Deuteronomy 11:31 added at the Hebrew-first review of 2026-10-07). Not gates: 31 (the same words in story or speech: "ye shall not come into the land," Numbers 14:30; "I must not go over the Jordan," Deuteronomy 4:22; Moses' charges to Joshua). Some gate verses carry two formulas, so the column sums to more than 28.
 
-## T2. The twenty-seven gated laws
+## T2. The twenty-eight gated laws
 | gate verse | the law it opens | formula |
 |---|---|---|
 | Exodus 12:25 | the Passover service | come into the land |
@@ -31,6 +31,7 @@ Hits in the five books: **59**. Gates: **27** (Exodus 3, Leviticus 4, Numbers 4,
 | Deuteronomy 6:10 | the warning against forgetting | the LORD brings you |
 | Deuteronomy 7:1 | the seven nations: no covenant, no mercy | both |
 | Deuteronomy 11:29 | the blessing on Gerizim and the curse on Ebal | both |
+| Deuteronomy 11:31 | the whole law code of chapters 12-26, "since you are crossing the Jordan ... you shall keep all the statutes" (added 2026-10-07, from the Hebrew) | cross, inherit, dwell |
 | Deuteronomy 12:10 | the central place, after the rest from enemies | cross the Jordan |
 | Deuteronomy 12:20 | slaughter of desire within your gates — the camp rule lifted | enlarges your border |
 | Deuteronomy 12:29 | not after their gods | come, inherit, dwell |

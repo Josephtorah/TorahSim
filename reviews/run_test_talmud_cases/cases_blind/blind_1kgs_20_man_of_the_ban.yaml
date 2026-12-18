@@ -1,0 +1,45 @@
+# BLIND CASE — THE MAN OF MY BAN (1 Kings 20:31-43). Typed 2026-10-10 from the Hebrew of 1 Kings 20:31-32, 34, 42
+# (prints/blind_hebrew_read_2026-10-10.txt), every word glossed. THE EVENTS SAY WHAT HAPPENED, NEVER THE VERDICT.
+# A BLIND CASE: no teacher on the shelf reads the ban law (Leviticus 27:29; Deuteronomy 20:16) into this chapter — the shelf tells the story
+# and takes the ransom figure for the half-shekel from 20:39 (BLIND_CANDIDATES_search_2026-10-10.md section 3.9). The Targum and Radak
+# gloss "My ban" as "liable to death" — a word reading, left as a hypothesis on the owner's word 2026-10-10. The check is the book's own
+# report, typed into `text_report` and `expect` AFTER the engine's print existed.
+case: blind_1kgs_20_man_of_the_ban
+title: "The man of My ban — 1 Kings 20: Ben-Hadad defeated, pleads for his life; Ahab calls him brother, cuts a covenant and sends him away; the prophet: because you let go the man of My ban from your hand, your life for his life"
+episode: "1 Kings 20:31-32 (Ben-Hadad's servants in sackcloth: 'let my life live'; Ahab: 'is he yet alive? he is my brother'); 20:34 (the cities restored, the covenant cut, 'and he sent him away'); 20:35-41 (the prophet's parable: the prisoner let slip, 'your life for his life or a talent of silver', 'so is your judgment, you have decided it'); 20:42 ('because you let go the man of My ban from your hand, your life shall be for his life and your people for his people')"
+compiled_laws_the_plan_named: "the devoted person (law_temurah's `thing_devoted` with case `person`, Leviticus 27:29: 'every devoted person from among men shall not be ransomed, he shall surely be put to death'); the release of a devoted person by the one holding him — no compiled cell known"
+events:
+  - kind: thing_devoted
+    subject: ben-hadad
+    devoter: god
+    case: person
+    case_source: "1 Kgs 20:42 — thus says the LORD: because you let go the man of My ban from your hand (the LORD's own word names Ben-Hadad a person under His ban)"
+    he: "כֹּה אָמַר יְהוָה (thus says the LORD) יַעַן שִׁלַּחְתָּ אֶת אִישׁ חֶרְמִי מִיָּד (because you let go the man of My ban from your hand — 1 Kings 20:42)"
+    witness: ["1Kgs 20:42 | כה אמר יהוה יען שלחת את איש חרמי מיד (thus says the LORD: because you let go the man of My ban from your hand)"]
+    label: "1 Kings 20:42 — Ben-Hadad a person under the LORD's ban, by the LORD's own word through the prophet (the devoting act itself is not narrated; the word names the standing)"
+  - kind: sent_away
+    subject: ben-hadad
+    sender: ahab
+    case_source: "1 Kgs 20:34 — and he cut a covenant with him and sent him away; 20:32 — is he yet alive? he is my brother"
+    he: "וַיִּכְרָת לוֹ בְרִית וַיְשַׁלְּחֵהוּ (and he cut a covenant with him and sent him away — 1 Kings 20:34); הַעוֹדֶנּוּ חַי אָחִי הוּא (is he yet alive? he is my brother — 20:32)"
+    witness: ["1Kgs 20:34 | ויכרת לו ברית וישלחהו (and he cut a covenant with him and sent him away)", "1Kgs 20:32 | העודנו חי אחי הוא (is he yet alive? he is my brother)"]
+    label: "1 Kings 20:34 — Ahab released the man under the ban with a covenant"
+closes: []
+untyped_acts:
+  - "1 Kgs 20:31-32 — the servants' plea in sackcloth and ropes, 'let my life live': no registered kind for a plea for life"
+  - "1 Kgs 20:34 — the covenant cut between the two kings (the cities restored, the streets in Damascus): the registered covenant kinds are Genesis's (the patriarchs' covenants) and were not typed"
+  - "1 Kgs 20:35-41 — the prophet's parable and the king's own sentence 'so is your judgment, you have decided it': speech, not an act"
+  - "1 Kgs 20:42 — 'your life for his life and your people for his people': the text's own verdict on Ahab, not an event"
+text_report:
+  filled_after_the_run: true   # filled 2026-10-10 AFTER the engine's print existed — prints/blind/blind_1kgs_20_man_of_the_ban.json existed
+  report: >
+    The book reports that Ben-Hadad was NOT put to death — Ahab called him brother, cut a covenant and sent him away (20:32-34) — and
+    then gives its own verdict through the prophet (20:42): "because you let go the man of My ban from your hand, your life shall be for
+    his life and your people for his people." The premise of that verdict is that the man under the ban owed his life; the sentence
+    falls on the one who released him. 1 Kings 22:34-38 reports Ahab's death in the war with Aram, which the book ties to this word.
+expect:
+  - {entity: ben-hadad, effect: put_to_death, present: true, text_reported: true, note: "Leviticus 27:29 on a devoted person — the engine's write is the prophet's premise: the man of My ban owed his life (20:42 'your life for his life' presumes it); the text reports he was spared, which is the breach the verdict punishes"}
+  - {entity: ahab, effect: life_for_life, present: true, coverage_gap: true, text_reported: true, note: "20:42 — the releaser's liability, 'your life for his life': no compiled cell and no registered kind for releasing a devoted person — SILENCE by coverage"}
+ungraded_notes:
+  - "THE PRINT: `sent_away` fired no daemon — the release of a devoted person has no law in the engine (the ban law's one cell writes on the devoted person, not on the one who lets him go); the preface's own covenant_barred on Israel (Exodus 23:32, 34:12 — the land's seven nations) does not reach Aram"
+  - "the kind `sent_away` is a registered narrative act (Genesis's seats); whether any daemon wrote on it is part of what this case shows — the ban law has no cell for the release"

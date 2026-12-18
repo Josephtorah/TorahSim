@@ -20,13 +20,13 @@ Every judgment here is read from `prints/story_under_law_census_2026-10-06.out`,
 | 3 | Melchizedek "priest of God Most High," 14:18 | Leviticus 21 | CANNOT-TELL | the office exists; the later law gives Israel's priesthood to Aaron and does not deny other priests |
 | 5 | Noah's clean beasts by sevens, 7:2 | Leviticus 11 | CONFORMS-BY-NAME | no list in the story; Rashi 7:2 "those which will in future be permitted"; Zevachim 116a:9 asks the question itself |
 | 6 | Noah's burnt offerings "of every clean fowl," 8:20; Abel's fat, 4:4 | Leviticus 1:14; 3:16 | PARTLY | the fat conforms; "every clean fowl" is broader than two birds — Zevachim 115b:18: before the Tabernacle all were fit |
-| 7 | Abraham's turtledove and pigeon, 15:9; Cain's offering of fruit, 4:3 | Leviticus 1:14; 2 | PARTLY | the two birds exact; Cain's "offering" is the story's general word for a gift |
+| 7 | Abraham's turtledove and nestling, 15:9; Cain's offering of fruit, 4:3 | Leviticus 1:14; 2 | PARTLY | the turtledove exact; the nestling is the general word for a young bird, the tradition's pigeon; Cain's "offering" is the story's general word for a gift |
 | 9 | Jacob's vow of a tenth, 28:22 | Leviticus 27:30 | CONFORMS | |
 | 10 | the ram as a burnt offering, 22:13; Jacob's sacrifice eaten with kin, 31:54 | Leviticus 1:10; 3 | CONFORMS | a male of the flock; the peace offering's shape (Zevachim 116a:13-20 debates whether the sons of Noah brought peace offerings) |
 | 11 | "my sister, the daughter of my father," 20:12; all to Isaac, 25:5-6 | Leviticus 18:9; Deuteronomy 21:17 | CLASHES | Rashi 20:12: the paternal sister permitted to the sons of Noah — a different law before Sinai |
 | 12 | Judah: "raise up seed to thy brother," 38:8 | Deuteronomy 25:5-6 | CONFORMS | Bereshit Rabbah 85:5: Judah the first to perform the levirate |
 | 13 | Joseph's later sons "in their inheritance," 48:6 | Numbers 27:8 | CANNOT-TELL | an order assumed, not stated |
-| 15 | Ephraim set before Manasseh, 48:14-19; Joseph before Reuben | Deuteronomy 21:16-17 | CLASHES | the text gives its reason (49:4; 1 Chronicles 5:1) and shows the crossing as deliberate |
+| 15 | Reuben, the firstborn of Leah who was "hated" (29:31, the law's own word), displaced by Rachel's Joseph; Ephraim before Manasseh (48:14-19) the pattern again | Deuteronomy 21:15-17 | CLASHES | the clash on the law's own word; the text gives its reason (49:4; 1 Chronicles 5:1) |
 | 16 | Jacob's sacrifices, 46:1; his libation on a pillar, 35:14 | Leviticus 3; Deuteronomy 16:22 | PARTLY | the sacrifice conforms; the pillar — Sifrei Devarim 146: cherished by the fathers, hateful to the sons |
 | 18 | Shechem's bride-price, 34:12 | Exodus 22:15-16 | CONFORMS | the seducer's remedy |
 | 19 | the steward: the thief alone my slave, 44:10 | Exodus 22:2 | CONFORMS | enslaved, not killed; the brothers' over-offer corrected |
@@ -44,9 +44,9 @@ Every judgment here is read from `prints/story_under_law_census_2026-10-06.out`,
 | Jacob marries two sisters, Genesis 29:28 | Leviticus 18:18 | CLASHES | none | Ramban on Leviticus 18:25: "he married them only outside the Land"; Rachel dies on entering |
 | Amram marries his aunt, Exodus 6:20 | Leviticus 18:12 | CLASHES | none | OPEN |
 | Judah and Tamar, Genesis 38:26 | Leviticus 18:15; Deuteronomy 25:5 | CLASHES | "she is more righteous than I"; "he knew her again no more" | Bereshit Rabbah 85:5 (the levirate's start) |
-| Reuben and Bilhah, 35:22 | Leviticus 18:8 | CLASHES | condemned, 49:4 | |
+| Reuben and Bilhah, 35:22 | Leviticus 18:8 | CLASHES | condemned, 49:4 | the law says the father's wife, the story the father's concubine; the text's own judgment supplies the match |
 | Jacob's pillars, 28:18, 35:14 | Deuteronomy 16:22 | CLASHES | none | Sifrei Devarim 146: cherished by the Patriarchs, hateful to their descendants |
-| Abraham's five animals, 15:9 | Leviticus 1-3 | CONFORMS | | the law's five species and no other |
+| Abraham's five animals, 15:9 | Leviticus 1-3 | CONFORMS | | four of the law's species exactly; the fifth a nestling, the tradition's young pigeon |
 | the Sabbath before Sinai, Exodus 16:23-30 | Exodus 20:8-11 | CONFORMS | | |
 | the sale of Joseph, Genesis 37:28 | Exodus 21:16 | CLASHES | condemned, 42:21-22; 50:17 | |
 

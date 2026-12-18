@@ -6,6 +6,8 @@ the chapter that defines it, and for every one that is an ACT in the story (or a
 later law — CONFORMS / PARTLY / CLASHES / CANNOT-TELL (HAND, with the reason). Eight famous cases outside the forty added.
 The teachers of the idea read whole from the shelf and quoted live. Read-only. English is the JPS 1917 on the shelf."""
 import json, re, os, collections
+import importlib.util as _ilu, os as _os
+_hf_spec=_ilu.spec_from_file_location('hebrew_first', _os.path.join(_os.path.dirname(_os.path.abspath(__file__)),'hebrew_first.py')); hebrew_first=_ilu.module_from_spec(_hf_spec); _hf_spec.loader.exec_module(hebrew_first)
 T=['Gen','Exod','Lev','Num','Deut']; EN={'Gen':'Genesis','Exod':'Exodus','Lev':'Leviticus','Num':'Numbers','Deut':'Deuteronomy'}
 JPS={b:'genesis exodus leviticus numbers deuteronomy'.split()[i] for i,b in enumerate(T)}; _j={}
 ENGLISH_NUMBERING={'Exod 20:24':'Exod 20:21'}   # the JPS 1917 numbers the Decalogue chapter differently; the verse is the same
@@ -25,7 +27,7 @@ FORTY=[
  (4,'primeval -> sanctions','Gen 15:2','Lev 20:20','WORD','-',"'I go childless' — the penalty's word in Abram's mouth; no act under the law"),
  (5,'primeval -> shemini','Gen 7:2','Lev 11:3','STORY-ACT','CONFORMS-BY-NAME',"Noah takes the CLEAN beasts by sevens; the text gives no list, so the match is to the word. Rashi on 7:2: those 'which will in future be permitted to Israel; we thus learn that Noah studied the Torah.' Zevachim 116a:9 asks the very question — were there pure and impure species in Noah's day? — and answers"),
  (6,'primeval -> offerings','Gen 8:20','Lev 1:14','STORY-ACT','PARTLY',"Abel's FAT (4:4) as Leviticus 3:16 says all fat is the LORD's — conforms; Noah's 'every clean fowl' is broader than Leviticus 1:14's turtledoves and pigeons. Zevachim 115b:18: 'before the Tabernacle was established, all animals were fit' — a different phase, not a breach"),
- (7,'primeval -> minchah','Gen 15:9','Lev 1:14','STORY-ACT','PARTLY',"Abraham's turtledove and young pigeon are exactly Leviticus 1:14's two birds — conforms; Cain's 'offering' (minchah) of fruit (4:3) is not Leviticus 2's fine flour, but the story's word is the general word for a gift (Jacob's present to Esau, 32:14), so it cannot be judged"),
+ (7,'primeval -> minchah','Gen 15:9','Lev 1:14','STORY-ACT','PARTLY',"Abraham's turtledove (tor) is Leviticus 1:14's bird exactly; his second bird is a gozal, a nestling, the general word for a young bird, which the tradition reads as the young pigeon — conforms with that reading; Cain's 'offering' (minchah) of fruit (4:3) is not Leviticus 2's fine flour, but the story's word is the general word for a gift (Jacob's present to Esau, 32:14), so it cannot be judged (sharpened from the Hebrew, 2026-10-07)"),
  (8,'primeval -> family','Gen 16:3','Deut 24:1','WORD','-',"the marriage formula 'to him as a wife'; a formula, not conduct under a rule"),
  (9,'mamre -> temurah','Gen 28:22','Lev 27:30','STORY-ACT','CONFORMS',"Jacob vows: 'of all that Thou shalt give me I will surely give the tenth unto Thee'"),
  (10,'mamre -> offerings','Gen 22:13','Lev 1:10','STORY-ACT','CONFORMS',"a ram, a male of the flock, offered up as a burnt offering; Jacob's sacrifice eaten with his kin (31:54) has the peace offering's shape — Zevachim 116a:13-20 debates whether the sons of Noah brought peace offerings at all"),
@@ -33,7 +35,7 @@ FORTY=[
  (12,'family -> persons_poor_court','Gen 38:8','Deut 25:5','STORY-ACT','CONFORMS',"'go in unto thy brother's wife, and perform the duty of a husband's brother unto her, and raise up seed to thy brother' — the levirate's duty and purpose as Deuteronomy 25:5-6 states them. Bereshit Rabbah 85:5: 'Judah was the first to initiate the mitzva of levirate marriage'"),
  (13,'family -> zelophehad','Gen 48:6','Num 27:8','STORY-ACT','CANNOT-TELL',"Joseph's later sons 'called after the name of their brethren in their inheritance': an inheritance order is assumed; which order, the verse does not say"),
  (14,'family -> incense_shekel','Gen 23:15','Exod 30:13','WORD','-',"four hundred shekels 'current money with the merchant': the story names its own standard; a unit, not conduct"),
- (15,'family -> pesach','Gen 48:14','Deut 21:16','STORY-ACT','CLASHES',"Jacob sets Ephraim before Manasseh the firstborn (48:14-19), as Joseph was set before Reuben; Deuteronomy 21:16 forbids making the loved wife's son firstborn over the firstborn. The text itself gives the reason for Reuben's loss (49:4; 1 Chronicles 5:1) and shows the crossing as deliberate (48:19)"),
+ (15,'family -> pesach','Gen 48:14','Deut 21:16','STORY-ACT','CLASHES',"Deuteronomy 21:15-17 speaks of two wives, one loved and one HATED (senuah), and forbids setting the loved one's son over the hated one's firstborn; Genesis 29:31 says in the same word that Leah was HATED (senuah), and her firstborn Reuben lost the birthright to Rachel's Joseph — the clash on the law's own word. Ephraim set before Manasseh (48:14-19) is not under this law, both being sons of one mother; it is the same pattern told again. The text gives the reason for Reuben's loss (49:4; 1 Chronicles 5:1) (sharpened from the Hebrew, 2026-10-07)"),
  (16,'joseph -> offerings','Gen 35:14','Deut 16:22','STORY-ACT','PARTLY',"Jacob's sacrifices at Beer-sheba (46:1) conform in kind; his libation on a PILLAR (35:14, 28:18) clashes with Deuteronomy 16:22's ban. Sifrei Devarim 146: 'the pillar was cherished by the Patriarchs but hateful to their descendants' — a law that changed sign"),
  (17,'joseph -> vestments','Gen 37:31','Exod 28:4','WORD','-',"the coat dipped in the goat's blood; the vestments law is the priests' garments; no act under it"),
  (18,'joseph -> mishpatim_2','Gen 34:12','Exod 22:15','STORY-ACT','CONFORMS',"Shechem: 'ask me never so much dowry and gift' for the girl he lay with — Exodus 22:15-16's remedy for the seducer: pay the bride-price and marry"),
@@ -64,9 +66,9 @@ OUTSIDE=[
  ('O1','Jacob marries two sisters','Gen 29:28','Lev 18:18','STORY-ACT','CLASHES',"unmarked by the text. Ramban on Leviticus 18:25, read from the shelf: Jacob 'married them only outside the Land,' and Rachel died 'on the way when they started coming into the Land' — the law of the land binds in the land"),
  ('O2','Amram marries his aunt','Exod 6:20','Lev 18:12','STORY-ACT','CLASHES',"unmarked by the text; the tradition's 'before the law was given' not read today — OPEN"),
  ('O3','Judah and Tamar','Gen 38:26','Lev 18:15','STORY-ACT','CLASHES',"the father-in-law, where Deuteronomy 25:5 gives the duty to the brother; the text marks it: 'she is more righteous than I' and 'he knew her again no more' (38:26). Bereshit Rabbah 85:5 reads the levirate's start here"),
- ('O4','Reuben and Bilhah','Gen 35:22','Lev 18:8','STORY-ACT','CLASHES',"condemned by the text itself: 49:4 'thou wentest up to thy father's bed'"),
+ ('O4','Reuben and Bilhah','Gen 35:22','Lev 18:8','STORY-ACT','CLASHES',"the law's word is the father's WIFE (eshet avikha); the story's is the father's CONCUBINE (pilegesh aviv) — not the same word; the match is supplied by the text's own judgment, 49:4 'thou wentest up to thy father's bed' (sharpened from the Hebrew, 2026-10-07)"),
  ('O5',"Jacob's pillars",'Gen 28:18','Deut 16:22','STORY-ACT','CLASHES',"Sifrei Devarim 146: cherished by the Patriarchs, hateful to their descendants — the law changed sign between the fathers and the sons"),
- ('O6',"Abraham's five animals",'Gen 15:9','Lev 1:2','STORY-ACT','CONFORMS',"a heifer, a she-goat, a ram, a turtledove, a young pigeon: the law's five offering species and no other"),
+ ('O6',"Abraham's five animals",'Gen 15:9','Lev 1:2','STORY-ACT','CONFORMS',"a heifer (of the herd), a she-goat and a ram (of the flock), a turtledove — four of the law's species exactly; the fifth, a gozal, is the general word for a nestling, read by the tradition as the young pigeon (sharpened from the Hebrew, 2026-10-07)"),
  ('O7','The Sabbath before Sinai','Exod 16:23','Exod 20:8','STORY-ACT','CONFORMS',"the double portion, the rest, 'let no man go out of his place' — the law kept before it is spoken at Sinai"),
  ('O8','The sale of Joseph','Gen 37:28','Exod 21:16','STORY-ACT','CLASHES',"'he that stealeth a man, and selleth him ... shall surely be put to death'; condemned by the text itself (42:21-22; 50:17)"),
 ]
@@ -75,7 +77,9 @@ def rows(title, rows_):
     for r in rows_:
         n,link,sv,lv,kind,verd,note=r
         print('%-4s %-32s %-14s | %-14s | %-16s | %-16s' % (str(n), link, name(sv), name(lv), kind, verd))
-        print('        story: %s' % eng(sv)[:170]); print('        law:   %s' % eng(lv)[:170]); print('        note:  %s' % note)
+        def _he(ref):
+            m=re.match(r'(\w+) (\d+):(\d+)', ref); return hebrew_first.verse_hebrew(m.group(1),int(m.group(2)),int(m.group(3)))[:600]
+        print('        story HE: %s' % _he(sv)); print('        story EN: %s' % eng(sv)[:170]); print('        law   HE: %s' % _he(lv)); print('        law   EN: %s' % eng(lv)[:170]); print('        note:  %s' % note)
     kinds=collections.Counter(r[4] for r in rows_); acts=[r for r in rows_ if r[4] in ('STORY-ACT','RUN-ACT')]
     verd=collections.Counter(r[5] for r in acts)
     print('   kinds: %s' % dict(kinds)); print('   acts: %d — verdicts: %s' % (len(acts), dict(verd)))

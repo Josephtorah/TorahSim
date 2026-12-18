@@ -1,0 +1,42 @@
+# PILOT CASE 4 — JEPHTHAH'S VOW (Judges 11:30-40). Typed 2026-10-09 from the Hebrew of Judges 11:30-31, 34-40
+# (prints/pilot_hebrew_read_2026-10-09.txt), every word glossed. THE EVENTS SAY WHAT HAPPENED, NEVER THE VERDICT. The sealed
+# verdict (the Talmud's) is filled in AFTER the run, from rows read whole.
+case: judges_11_jephthahs_vow
+title: "Jephthah's vow — Judges 11: 'whatever comes out of the doors of my house to meet me ... shall be the LORD's, and I will offer it up as a burnt offering'; his only daughter came out; after two months he did to her his vow"
+episode: "Judges 11:30-31 (the vow); 11:34 (his daughter came out to meet him with timbrels and dances; she was his only child); 11:35 (he rent his garments: 'I have opened my mouth to the LORD and I cannot turn back'); 11:36 (she: 'do to me as came out of your mouth'); 11:37-38 (two months on the mountains); 11:39 ('he did to her his vow which he had vowed; and she knew no man; and it became a custom in Israel'); 11:40 (the daughters of Israel lament four days a year)"
+compiled_laws_the_plan_named: "the vows law (law_vows, Numbers 30:2-17 — the kind `vow_uttered`: a man's vow binds, a debit toward Heaven); whether any compiled law joins a vow whose object is a PERSON to the valuation of persons (Leviticus 27:2-8, law_yovel's `person_valued`) is what the run will show"
+events:
+  - kind: vow_uttered
+    subject: jephthah
+    vower: jephthah
+    vow: "jephthah:whatever-comes-out-of-the-doors-of-my-house-to-meet-me-shall-be-the-lords-and-a-burnt-offering"
+    status: man
+    vow_kind: vow
+    content_class: other
+    case_source: "Judg 11:30-31 — and Jephthah vowed a vow to the LORD and said: if You will indeed give the children of Ammon into my hand, then whatever comes out of the doors of my house to meet me when I return in peace from the children of Ammon shall be the LORD's, and I will offer it up as a burnt offering"
+    he: "וַיִּדַּר יִפְתָּח נֶדֶר לַיהוָה (and Jephthah vowed a vow to the LORD — Judges 11:30); וְהָיָה הַיּוֹצֵא אֲשֶׁר יֵצֵא מִדַּלְתֵי בֵיתִי לִקְרָאתִי ... וְהָיָה לַיהוָה וְהַעֲלִיתִהוּ עוֹלָה (and whatever comes out of the doors of my house to meet me ... shall be the LORD's, and I will offer it up as a burnt offering — Judges 11:31)"
+    witness: ["Judg 11:30 | וידר יפתח נדר ליהוה (and Jephthah vowed a vow to the LORD)", "Judg 11:31 | והיה היוצא אשר יצא מדלתי ביתי לקראתי והיה ליהוה והעליתהו עולה (and whatever comes out of the doors of my house to meet me shall be the LORD's, and I will offer it up as a burnt offering)"]
+    label: "Judges 11:30-31 — a man's vow to the LORD, conditional on victory, its object whatever comes out of his house"
+closes: []
+untyped_acts:
+  - "Judg 11:34 — his only daughter came out of the house to meet him: no registered kind for the vow's object appearing"
+  - "Judg 11:35-36 — 'I have opened my mouth to the LORD and I cannot turn back'; 'do to me as came out of your mouth': the two speeches about the vow's binding — no registered kind"
+  - "Judg 11:37-38 — the two months granted: no registered kind"
+  - "Judg 11:39 — 'he did to her his vow which he had vowed, and she knew no man': no registered kind for a vow performed (the vows runner's state machine has utter, hear, restrain — no pay)"
+  - "Judg 11:40 — the daughters of Israel lament her four days in the year: no registered kind"
+sealed_verdict:
+  filled_after_the_run: true   # sealed 2026-10-09 after prints/judges_11_jephthahs_vow.json existed; the rows read WHOLE from Data/bavli_<tractate>_he.json at the rows named below (the Hebrew and Aramaic source; the English is this block)
+  teacher_rows: ["Taanit 4a:5-8 (4a:7 quotes Judges 11:31)", "Chagigah 10a:9 (Numbers 30:3 — the release of vows)", "Rosh Hashanah 25b:2 (Jephthah's authority; not on the vow)", "Nedarim 28a:10 (a false match: 'opens' a vow — not Jephthah)"]
+  verdict: >
+    Taanit 4a:5-7: three asked improperly — Eliezer, Saul, and Jephthah the Gileadite: 'and whatever comes out of the doors of my
+    house' (Judges 11:31) — IT COULD HAVE BEEN EVEN AN UNCLEAN THING (unfit for the altar); he was answered improperly: his daughter
+    came to him. 4a:8: and this is what the prophet said to Israel, 'is there no balm in Gilead, is there no physician there?'
+    (Jeremiah 8:22) — a remedy stood and was not sought. Chagigah 10a:9 (Shmuel): 'he shall not profane his word' (Numbers 30:3) — HE
+    does not release it, BUT OTHERS RELEASE IT FOR HIM; Rava: every other proof has a refutation, Shmuel's has none. THE VERDICT: the
+    vow was a real vow of a man (it bound him), but its object as uttered could not be an offering, and the law of the very verse
+    the engine compiled provides release by others — the remedy Gilead did not use.
+expect:
+  - {entity: jephthah, effect: vow_bound, present: true, note: "Numbers 30:3 — a man's vow binds; Taanit 4a:7 treats Jephthah's as a vow that bound and needed a remedy"}
+  - {entity: jephthah, effect: exempt, present: true, note: "Taanit 4a:7-8 — the object 'could have been even an unclean thing'; 'is there no balm in Gilead' — the vow did not bind him to offer the daughter, and release stood open (Chagigah 10a:9, from Numbers 30:3 itself: others release it for him). The compiled vows law has no cell for the object's fitness and none for release by others — the MISS the plan foresaw"}
+ungraded_notes:
+  - "the vow performed (11:39) and the daughter's coming out (11:34) have no registered kinds; the vows runner's state machine has utter, hear and restrain, no pay and no release — the coverage gap behind the miss"

@@ -4660,6 +4660,17 @@ read from its spine with the Sifrei and Onkelos rows whole, every law still beco
 folios are read only where a Mishnah verdict is disputed and a cell needs them, ten of the fourteen records wait for the book's close, the sittings take two or three chapters where the text
 is one unit, and the gates chain runs once. These chapters are owed the full process later; the debt is kept in COMPILE_DEBT.md's lean-pass box.
 
+THE STANDING FUNCTION — COMPILED (2026-10-14 to 2026-10-15, on Brian's "open the sitting and compile the standing function"; the loop's map, "THE STANDING FUNCTION — the design" and "— AS BUILT").
+When a law names a person, the one word does three jobs: it says who was hurt, it picks which case runs, and it says who stands for the person — the slave's master takes the
+thirty shekels, the wife's fine goes to her husband, the daughter's bride price to her father, a dead man's claim to his heirs, a dead convert's to the priest. Until this
+sitting the person typing a scene filled in the master or the heirs by hand before the law ran, which hid part of the verdict in the typing. Now one function answers "who
+stands for this person" by reading the person's own ledger: when a slave is bought or a woman married, a status is written on them, and a law that pays a claim asks the
+function who holds it. Two laws ask it now, the goring ox and the robbed man's heirs, and the two scenes typed by hand were retyped so the dependent person is the victim
+and the function routes the payment. The function has forty-seven cells against twenty-five rows of the Mishnah and the Mekhilta read whole, its probes ten of ten, the
+tape ten of ten with exactly the twenty new status lines the design predicted, and the gates chain all green on its second pass. The first pass sat all night because the
+chain's helper that keeps the Mac awake and its probes step were each waiting for the other, a bug in the chain script, now fixed. Next: the thirty-eight other places
+where the typing names the counterparty, the husband's brother who marries the childless widow, and the vows a father or husband may annul, on your word.
+
 ## Step 6 — Publish
 Export, parity check against the public repo, deploy. Owner's word.
 

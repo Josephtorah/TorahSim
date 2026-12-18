@@ -390,7 +390,10 @@ def status():
     blobs = os.path.join(CACHE, 'blobs'); nb = len(os.listdir(blobs)) if os.path.isdir(blobs) else 0
     size = sum(os.path.getsize(os.path.join(blobs, f)) for f in os.listdir(blobs)) if os.path.isdir(blobs) else 0
     key = shared_key()
-    current = sum(1 for n in idx if json.load(open(_index_path(n), encoding='utf-8')).get('key', '').endswith(key))
+    # THE COUNT READ (2026-10-09): a runner's key is <its source's sha>|<the shared key>[|<cold_run_sequence.py's sha> when it reads that file]
+    # (exec_module) — the thirty-eight runners that read the tape's file end with THAT sha, so `endswith(key)` counted them stale while they
+    # were current ("41 current" on every status since 2026-10-08, the third pass's clean harvest included). The shared key is the second piece.
+    current = sum(1 for n in idx if (json.load(open(_index_path(n), encoding='utf-8')).get('key', '').split('|') + ['', ''])[1] == key)
 
     print('INK CACHE: %d runners stamped (%d current under the shared key %s…), %d blobs, %.1f MB; enabled=%s; cache dir %s' % (len(idx), current, key[:12], nb, size / 1e6, ENABLED, CACHE))
 

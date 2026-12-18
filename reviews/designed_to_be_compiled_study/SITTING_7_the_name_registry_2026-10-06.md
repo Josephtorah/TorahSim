@@ -36,4 +36,6 @@ The tape keys people by hand and does what the text does: Abram's key stops at t
 
 **SUPPORTS the registry, AGAINST the retirement.** The Torah writes names explicitly, half of them with a reason, commands some before the fact and reports the write after, and keeps a cross-reference of old and new names. It does not delete: a renaming retires the old name in four cases of nine, keeps it in four, and in one the new name is the one dropped. The tradition noticed and ruled on exactly this split, from the text's own words. Names are stable identifiers with an alias table, not identifiers with deletion. The site's claim should be narrowed to Abram.
 
+**The Hebrew-first review (2026-10-07).** All eighty-two kinds were re-made from the Hebrew; none changed. The record is `HEBREW_FIRST_REVIEW_2026-10-07.md`.
+
 **The honest limit.** The eighty-two were found by one grammatical shape and the sixteen more by reading a second print; a naming phrased some third way would be missed, so eighty-seven is a floor. Israel and Edom name a people as well as a man, so their "after" counts are not the man's alone. The sorts are by hand and printed.

@@ -54,3 +54,12 @@ logic/gork/
 
 # THE PUBLIC REPO (2026-09-15): a copyrighted book once sat here; it left the tree and the history and never returns
 Data/reference_books/
+
+# THE SITE KIT (2026-10-01): website/ holds torahsimulation.org's builder (website/tools/export_site.py) and
+# the inputs it reads, brought over from the old public checkout. The build output and wrangler's cache never commit.
+website/site/
+website/.wrangler/
+# the kit's recital text is the public snapshot the builder renders, not the top-level Disclosure/ scratch — re-included
+!website/Disclosure/
+# wrangler run from the repo root leaves the same cache at the top; it never commits either (2026-12-18)
+/.wrangler/

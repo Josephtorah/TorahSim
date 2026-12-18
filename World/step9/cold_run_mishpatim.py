@@ -197,7 +197,8 @@ def scene():
     """THE SCENE — the recorded cases replayed on the world engine (THE COUNT EPOCH — the day the base unit, the year derived; the answer sheet's rows as the tape)."""
     with contextlib.redirect_stdout(io.StringIO()):
         w = WE.World(era='Mishpatim: Kiddushin 1:2 and Bava Kamma 1-8 on the engine (the count epoch: the day the base unit, the year derived)', epoch='count')
-        w.laws = [WE.law_slave_term, WE.law_goring_ox, law_mishpatim]
+        import cold_run_standing as ST          # THE EDGE (mishpatim -> standing CALL, reference — Exod 21:32 'to his master': the master read from the slave's ledger, 2026-10-14)
+        w.laws = [WE.law_slave_term, WE.law_goring_ox, ST.law_standing, law_mishpatim]
         w.advance(w.clock.at_year(1))
         w.submit({'kind': 'acquire_hebrew_slave', 'subject': 'the-master', 'master': 'the-master', 'slave': 'the-slave', 'case_source': 'Mishnah Kiddushin 1:2 — acquires himself by years'})
         w.advance(w.clock.at_year(3))
@@ -206,7 +207,8 @@ def scene():
         for i in (1, 2, 3):
             w.submit({'kind': 'ox_gores', 'subject': 'the-ox', 'ox': 'the-ox', 'owner': 'reuben', 'victim': 'simeon', 'victim_kind': 'animal', 'damage': 100, 'case_source': 'Mishnah Bava Kamma 2:4 — goring #%d' % i})
         w.submit({'kind': 'ox_gores', 'subject': 'the-ox', 'ox': 'the-ox', 'owner': 'reuben', 'victim': 'simeon', 'victim_kind': 'animal', 'damage': 100, 'case_source': 'Mishnah Bava Kamma 1:4 — the forewarned pays full'})
-        w.submit({'kind': 'ox_gores', 'subject': 'the-ox', 'ox': 'the-ox', 'owner': 'reuben', 'victim': 'the-slaves-master', 'victim_kind': 'slave', 'case_source': 'Mishnah Bava Kamma 4:5 — the slave gored: thirty sela, the ox stoned'})
+        w.submit({'kind': 'slave_bought', 'subject': 'the-master', 'whom': 'the-gored-slave', 'case_source': 'Mishnah Bava Kamma 4:5 — the case presupposes a master (Gen 39:1 the kind; the standing function, 2026-10-14)'})
+        w.submit({'kind': 'ox_gores', 'subject': 'the-ox', 'ox': 'the-ox', 'owner': 'reuben', 'victim': 'the-gored-slave', 'victim_kind': 'slave', 'case_source': 'Mishnah Bava Kamma 4:5 — the slave gored: thirty sela to his master (read from the slave\'s ledger), the ox stoned'})
         w.advance(w.clock.at_year(5))
         w.submit({'kind': 'men_quarrel', 'subject': 'levi', 'striker': 'levi', 'victim': 'judah', 'medical': 10, 'idleness': 5, 'blemish': 'eye', 'case_source': 'Mishnah Bava Kamma 8:1 — the five indemnities'})
         w.submit({'kind': 'pit_opened', 'subject': 'dan', 'owner': 'dan', 'victim': 'naphtali', 'damage': 40, 'case_source': 'Mishnah Bava Kamma 1:1 — the pit'})
